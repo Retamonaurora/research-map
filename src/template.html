@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="2012–2026 前沿科研演进图谱：深空极光毛玻璃一屏高密度学术演化地图，覆盖基础大模型、AI Infra、2D/3D 视觉与空间重建（COLMAP/NeRF/3DGS/VGGT）、具身智能与前沿科学。">
+  <meta name="theme-color" content="#0b1120">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="科研图谱">
+  <title>前沿科研演进图谱 · Research Atlas 2012–2026</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Crect x='12' y='12' width='232' height='232' rx='54' fill='%23FAFAFA' stroke='%23E2E4E9' stroke-width='6'/%3E%3Crect x='58' y='156' width='52' height='26' rx='13' fill='%23141518'/%3E%3Crect x='92' y='114' width='76' height='26' rx='13' fill='%23141518'/%3E%3Crect x='126' y='72' width='72' height='26' rx='13' fill='%23141518'/%3E%3Crect x='58' y='72' width='26' height='110' rx='13' fill='%23141518'/%3E%3Ccircle cx='185' cy='169' r='16' fill='%231D4ED8'/%3E%3C/svg%3E">
+  <style>
+/*__INLINE_CSS__*/
+  </style>
+</head>
+<body>
+  <!-- Ambient Aurora Background (Zero-Blur Pre-Feathered Radial Gradients) -->
+  <div class="aurora-backdrop" aria-hidden="true">
+    <div class="aurora-grid"></div>
+  </div>
+
+  <div id="app" class="app-shell" data-view="timeline">
+    <!-- Single-Row Floating Frosted-Glass Top Bar -->
+    <header class="glass-topbar" role="banner">
+      <div class="topbar-left">
+        <div class="brand-chip" title="前沿科研演进图谱 2012–2026">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 256 256" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
+              <rect x="12" y="12" width="232" height="232" rx="54" fill="#FAFAFA" stroke="#E2E4E9" stroke-width="6"/>
+              <rect x="58" y="156" width="52" height="26" rx="13" fill="#141518"/>
+              <rect x="92" y="114" width="76" height="26" rx="13" fill="#141518"/>
+              <rect x="126" y="72" width="72" height="26" rx="13" fill="#141518"/>
+              <rect x="58" y="72" width="26" height="110" rx="13" fill="#141518"/>
+              <circle cx="185" cy="169" r="16" fill="#1D4ED8"/>
+            </svg>
+          </span>
+          <span class="brand-name">科研演进图谱</span>
+        </div>
+
+        <!-- 3 Pillar Tabs -->
+        <nav id="pillar-tabs" class="glass-tabs" role="tablist" aria-label="三大科研板块"></nav>
+      </div>
+
+      <div class="topbar-center">
+        <div class="search-anchor">
+          <div class="glass-search">
+            <svg class="search-ico" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <circle cx="7" cy="7" r="4.5"/><line x1="10.5" y1="10.5" x2="14" y2="14"/>
+            </svg>
+            <input id="search-input" type="text" placeholder="全局检索论文 / 作者 / 机构 / 奖项…" autocomplete="off" spellcheck="false" aria-label="全局检索论文">
+            <kbd id="search-kbd" class="kbd-tag" aria-hidden="true">Ctrl K</kbd>
+            <button id="search-clear" class="search-clear is-hidden" type="button" aria-label="清空搜索">×</button>
+          </div>
+          <!-- Cross-Pillar Command-K Instant Search Results -->
+          <div id="search-results" class="search-results is-hidden" role="listbox" aria-label="跨板块搜索结果"></div>
+        </div>
+
+        <div class="tier-pills" role="group" aria-label="重要度筛选">
+          <button id="tier-btn-1" class="g-pill tier-1 is-active" data-tier="1" type="button" title="L1 奠基里程碑">L1</button>
+          <button id="tier-btn-2" class="g-pill tier-2 is-active" data-tier="2" type="button" title="L2 核心突破">L2</button>
+          <button id="tier-btn-3" class="g-pill tier-3 is-active" data-tier="3" type="button" title="L3 前沿进展">L3</button>
+          <button id="btn-award-only" class="g-pill award-pill" type="button" title="仅显示 Best Paper / 时间检验奖 / 诺奖等获奖论文">🏆 获奖</button>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div id="timeline-zoom-cluster" class="glass-cluster" role="group" aria-label="时间轴缩放">
+          <button id="btn-zoom-out" class="icon-btn" type="button" title="缩小 (−)">−</button>
+          <button id="btn-zoom-fit" class="zoom-readout" type="button" title="重置一屏全览 (按 0)">100%</button>
+          <button id="btn-zoom-in" class="icon-btn" type="button" title="放大 (+)">+</button>
+        </div>
+
+        <!-- Curated Reading Paths Popover Trigger -->
+        <div class="popover-anchor">
+          <button id="btn-paths-popover" class="glass-btn" type="button" aria-expanded="false" aria-controls="paths-popover" title="经典学习主线 / 专题阅读路线">
+            <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="3.5" cy="12.5" r="1.7"/><circle cx="8" cy="8" r="1.7"/><circle cx="12.5" cy="3.5" r="1.7"/>
+              <path d="M4.8 11.2 L6.7 9.3 M9.3 6.7 L11.2 4.8"/>
+            </svg>
+            <span class="hide-sm">路线</span>
+            <span id="path-active-dot" class="filter-dot is-hidden"></span>
+          </button>
+
+          <div id="paths-popover" class="glass-popover paths-popover is-hidden" role="dialog" aria-label="专题阅读路线">
+            <div class="pop-header-row">
+              <span class="pop-label" style="margin:0;">经典学习主线（按序点亮 1→N）</span>
+              <button id="btn-clear-path" class="pop-mini-clear is-hidden" type="button">退出路线</button>
+            </div>
+            <div id="paths-list" class="paths-list"></div>
+          </div>
+        </div>
+
+        <!-- Compact Filter Popover Trigger -->
+        <div class="popover-anchor">
+          <button id="btn-filter-popover" class="glass-btn" type="button" aria-expanded="false" aria-controls="filter-popover" title="更多筛选、标尺与连线设置">
+            <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <line x1="2" y1="4" x2="14" y2="4"/><circle cx="5.5" cy="4" r="1.4" fill="currentColor"/>
+              <line x1="2" y1="8" x2="14" y2="8"/><circle cx="10.5" cy="8" r="1.4" fill="currentColor"/>
+              <line x1="2" y1="12" x2="14" y2="12"/><circle cx="6.5" cy="12" r="1.4" fill="currentColor"/>
+            </svg>
+            <span class="hide-sm">设置</span>
+            <span id="filter-badge" class="filter-dot is-hidden"></span>
+          </button>
+
+          <!-- Floating Frosted Glass Filter & Control Popover -->
+          <div id="filter-popover" class="glass-popover is-hidden" role="dialog" aria-label="高级筛选与显示设置">
+            <div class="pop-section">
+              <div class="pop-label">年份区间</div>
+              <div class="pop-row">
+                <select id="year-start" class="glass-select" aria-label="起始年份"></select>
+                <span class="pop-sep">至</span>
+                <select id="year-end" class="glass-select" aria-label="结束年份"></select>
+              </div>
+            </div>
+
+            <div class="pop-section">
+              <div class="pop-label">研读状态</div>
+              <select id="status-filter" class="glass-select full" aria-label="研读状态">
+                <option value="all">全部研读状态</option>
+                <option value="bookmarked">★ 已收藏</option>
+                <option value="unread">○ 未读</option>
+                <option value="read">✓ 已读</option>
+              </select>
+            </div>
+
+            <div class="pop-section" id="pop-timeline-opts">
+              <div class="pop-label">时间标尺</div>
+              <div class="pop-seg" role="group">
+                <button id="btn-scale-nonlinear" class="pop-seg-btn is-active" data-scale="nonlinear" type="button">智能非线性</button>
+                <button id="btn-scale-linear" class="pop-seg-btn" data-scale="linear" type="button">均匀线性</button>
+              </div>
+
+              <div class="pop-label" style="margin-top:10px;">演化连线</div>
+              <div class="pop-seg" role="group">
+                <button id="btn-lineage-all" class="pop-seg-btn is-active" data-lineage="all" type="button">微光常显</button>
+                <button id="btn-lineage-selected" class="pop-seg-btn" data-lineage="selected" type="button">悬停/选中</button>
+                <button id="btn-lineage-hidden" class="pop-seg-btn" data-lineage="hidden" type="button">隐藏</button>
+              </div>
+            </div>
+
+            <div class="pop-section is-hidden" id="pop-list-opts">
+              <div class="pop-label">列表排序</div>
+              <div class="pop-seg" role="group">
+                <button class="pop-seg-btn is-active" data-list-mode="tree" type="button">学科分组</button>
+                <button class="pop-seg-btn" data-list-mode="year-desc" type="button">最新优先</button>
+                <button class="pop-seg-btn" data-list-mode="year-asc" type="button">演进正序</button>
+              </div>
+            </div>
+
+            <div class="pop-footer">
+              <button id="btn-export-png" class="pop-export-btn" type="button" title="导出当前图谱视图为 2× 高清 PNG 海报">导出高清 PNG</button>
+              <button id="btn-reset-filters" class="pop-reset-btn" type="button">重置筛选</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- View Switcher -->
+        <div class="glass-cluster view-seg" role="tablist" aria-label="视图切换">
+          <button id="btn-view-timeline" class="seg-icon-btn is-active" role="tab" aria-selected="true" data-view-target="timeline" title="一屏演化图谱">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5">
+              <line x1="2" y1="4" x2="14" y2="4"/><rect x="3.5" y="2.5" width="4" height="3" rx="1" fill="currentColor" stroke="none"/>
+              <line x1="2" y1="8.5" x2="14" y2="8.5"/><rect x="7.5" y="7" width="4.5" height="3" rx="1" fill="currentColor" stroke="none"/>
+              <line x1="2" y1="13" x2="14" y2="13"/><rect x="4.5" y="11.5" width="4.5" height="3" rx="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </button>
+          <button id="btn-view-list" class="seg-icon-btn" role="tab" aria-selected="false" data-view-target="list" title="分级列表阅读">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <line x1="5" y1="4" x2="14" y2="4"/><circle cx="2.5" cy="4" r="1" fill="currentColor" stroke="none"/>
+              <line x1="5" y1="8" x2="14" y2="8"/><circle cx="2.5" cy="8" r="1" fill="currentColor" stroke="none"/>
+              <line x1="5" y1="12" x2="14" y2="12"/><circle cx="2.5" cy="12" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </button>
+        </div>
+
+        <button id="btn-open-add" class="glass-btn icon-sq" type="button" title="添加论文 / 导入导出数据" aria-label="添加与管理数据">
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+            <line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/>
+          </svg>
+        </button>
+
+        <button id="btn-theme-toggle" class="glass-btn icon-sq" type="button" title="切换深空极光毛玻璃 / 浅色液态毛玻璃" aria-label="切换主题">
+          <svg id="icon-theme-sun" class="theme-icon" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <circle cx="8" cy="8" r="3"/>
+            <line x1="8" y1="1.5" x2="8" y2="3"/><line x1="8" y1="13" x2="8" y2="14.5"/>
+            <line x1="1.5" y1="8" x2="3" y2="8"/><line x1="13" y1="8" x2="14.5" y2="8"/>
+            <line x1="3.4" y1="3.4" x2="4.5" y2="4.5"/><line x1="11.5" y1="11.5" x2="12.6" y2="12.6"/>
+            <line x1="12.6" y1="3.4" x2="11.5" y2="4.5"/><line x1="4.5" y1="11.5" x2="3.4" y2="12.6"/>
+          </svg>
+          <svg id="icon-theme-moon" class="theme-icon is-hidden" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13.2 9.9A5.5 5.5 0 0 1 6.1 2.8a5.5 5.5 0 1 0 7.1 7.1Z"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Workspace (fills remaining 100vh with ZERO vertical scroll in timeline view) -->
+    <main class="workspace" role="main">
+      <!-- View 1: Single-Viewport Zero-Scroll Frosted-Glass Evolution Matrix -->
+      <div id="timeline-viewport" class="timeline-viewport" tabindex="0" aria-label="一屏前沿科研演进图谱">
+        <div id="timeline-stage" class="timeline-stage">
+          <!-- Ruler Row -->
+          <div id="timeline-header" class="timeline-header">
+            <div class="corner-cell">
+              <div class="corner-top">
+                <span class="corner-title" id="corner-title">基础模型与系统</span>
+                <button id="btn-exit-focus" class="exit-focus-btn is-hidden" type="button" title="退出单领域聚焦 (Esc)">返回</button>
+              </div>
+              <div class="corner-bottom">
+                <div class="corner-sub" id="live-count">0 / 0 篇</div>
+                <button id="btn-reset-year-focus" class="year-focus-chip is-hidden" type="button" title="点击还原 2012–2026 全时间轴 (Esc)"></button>
+              </div>
+            </div>
+            <div id="timeline-ruler" class="timeline-ruler" role="toolbar" aria-label="年份时间标尺（点击年份可聚焦展开）"></div>
+          </div>
+
+          <!-- Adaptive 100%-Height Domain Swimlanes -->
+          <div id="timeline-body" class="timeline-body">
+            <svg id="lineage-svg-base" class="lineage-svg lineage-svg-base" aria-hidden="true"></svg>
+            <div id="timeline-rows" class="timeline-rows"></div>
+            <svg id="lineage-svg-active" class="lineage-svg lineage-svg-active" aria-hidden="true"></svg>
+          </div>
+        </div>
+
+        <div id="timeline-empty" class="empty-state is-hidden">
+          <div class="empty-card">
+            <div class="empty-title">当前筛选条件下暂无匹配论文</div>
+            <p class="empty-desc">尝试切换板块 Tab、放宽筛选条件或清空关键词检索。</p>
+            <button id="btn-empty-reset" class="primary-btn" type="button">重置所有筛选</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- View 2: Longitudinal List / Tree Reading View -->
+      <div id="list-viewport" class="list-viewport is-hidden" aria-label="分级论文阅读列表">
+        <div class="list-topbar">
+          <div class="list-mode-pills">
+            <button class="g-pill is-active" data-list-mode="tree" type="button">按学科领域分组</button>
+            <button class="g-pill" data-list-mode="year-desc" type="button">按年份倒序</button>
+            <button class="g-pill" data-list-mode="year-asc" type="button">按演进正序</button>
+          </div>
+          <div class="list-summary-hint" id="list-summary-hint">点击任意卡片展开右侧详情与演化脉络</div>
+        </div>
+        <div id="list-container" class="list-container"></div>
+      </div>
+
+      <!-- Floating Reading Path Stepper Bar (shown only when a Reading Path is active) -->
+      <div id="path-stepper-bar" class="path-stepper-bar is-hidden" role="region" aria-label="专题路线导航"></div>
+
+      <!-- Floating Cross-Pillar Lineage Bridge Pill (shown when selected paper has cross-pillar links) -->
+      <div id="cross-pillar-bridge" class="cross-pillar-bridge is-hidden" role="region" aria-label="跨板块血缘直达"></div>
+
+      <!-- Hover Preview Glass Popover -->
+      <div id="hover-tooltip" class="hover-tooltip is-hidden" role="tooltip" aria-hidden="true"></div>
+    </main>
+
+    <!-- Right Slide-Over Frosted Glass Detail Drawer -->
+    <div id="drawer-backdrop" class="drawer-backdrop is-hidden" aria-hidden="true"></div>
+    <aside id="detail-drawer" class="detail-drawer" role="dialog" aria-modal="false" aria-labelledby="drawer-title-zh" aria-hidden="true">
+      <div class="drawer-header">
+        <div class="drawer-header-meta" id="drawer-breadcrumb"></div>
+        <button id="drawer-close" class="icon-close-btn" type="button" aria-label="关闭详情面板 (Esc)">×</button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+    </aside>
+
+    <!-- Custom Paper & Data Import/Export Frosted Glass Modal -->
+    <div id="modal-backdrop" class="modal-backdrop is-hidden" aria-hidden="true">
+      <div id="data-modal" class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+        <div class="modal-header">
+          <div class="modal-tabs" role="tablist">
+            <button id="tab-add-paper" class="modal-tab is-active" role="tab" aria-selected="true" data-modal-tab="add" type="button">添加自定义论文</button>
+            <button id="tab-io-data" class="modal-tab" role="tab" aria-selected="false" data-modal-tab="io" type="button">数据导入与导出</button>
+          </div>
+          <button id="modal-close" class="icon-close-btn" type="button" aria-label="关闭弹窗 (Esc)">×</button>
+        </div>
+        <div class="modal-content">
+          <form id="add-paper-form" class="modal-panel" novalidate>
+            <h2 id="modal-heading" class="sr-only">添加自定义论文</h2>
+            <div class="form-grid">
+              <div class="form-field span-2">
+                <label for="f-track">所属领域与子方向 <span class="req">*</span></label>
+                <select id="f-track" required></select>
+              </div>
+              <div class="form-field">
+                <label for="f-tier">重要度分级 <span class="req">*</span></label>
+                <select id="f-tier" required>
+                  <option value="1">L1 · 奠基里程碑</option>
+                  <option value="2" selected>L2 · 核心突破</option>
+                  <option value="3">L3 · 前沿进展</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="f-year">发表年月 <span class="req">*</span></label>
+                <div class="inline-pair">
+                  <input id="f-year" type="number" min="2012" max="2026" value="2026" required>
+                  <select id="f-month" required>
+                    <option value="1">1月</option><option value="2">2月</option><option value="3">3月</option>
+                    <option value="4">4月</option><option value="5">5月</option><option value="6">6月</option>
+                    <option value="7">7月</option><option value="8">8月</option><option value="9">9月</option>
+                    <option value="10">10月</option><option value="11">11月</option><option value="12">12月</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-field span-2">
+                <label for="f-title-zh">中文标题 / 核心概述 <span class="req">*</span></label>
+                <input id="f-title-zh" type="text" placeholder="例如：3D 高斯泼溅：实时辐射场渲染范式" required>
+              </div>
+              <div class="form-field span-2">
+                <label for="f-title">英文原题 <span class="req">*</span></label>
+                <input id="f-title" type="text" placeholder="Exact English Paper Title" required>
+              </div>
+              <div class="form-field">
+                <label for="f-short-label">图谱芯片简称 <span class="req">*</span></label>
+                <input id="f-short-label" type="text" placeholder="例如：3DGS" required>
+              </div>
+              <div class="form-field">
+                <label for="f-venue">期刊 / 会议</label>
+                <input id="f-venue" type="text" placeholder="例如：SIGGRAPH 2023 / CVPR 2025">
+              </div>
+              <div class="form-field">
+                <label for="f-authors">作者</label>
+                <input id="f-authors" type="text" placeholder="例如：B. Kerbl, G. Kopanas, et al.">
+              </div>
+              <div class="form-field">
+                <label for="f-org">机构</label>
+                <input id="f-org" type="text" placeholder="例如：Inria / UC Berkeley">
+              </div>
+              <div class="form-field span-2">
+                <label for="f-award">荣誉奖项（可选）</label>
+                <input id="f-award" type="text" placeholder="例如：CVPR 2025 最佳论文奖 (Best Paper) / NeurIPS 时间检验奖">
+              </div>
+              <div class="form-field span-2">
+                <label for="f-url">论文原文链接 (https://) <span class="req">*</span></label>
+                <input id="f-url" type="url" placeholder="https://arxiv.org/abs/..." required>
+              </div>
+              <div class="form-field span-2">
+                <label for="f-summary">核心突破摘要 <span class="req">*</span></label>
+                <textarea id="f-summary" rows="3" placeholder="简明概括该方法/发现的核心技术创新与实验结论…" required></textarea>
+              </div>
+              <div class="form-field span-2">
+                <label for="f-impact">里程碑意义</label>
+                <input id="f-impact" type="text" placeholder="该工作对学科演进或产业落地的深远影响">
+              </div>
+              <div class="form-field">
+                <label for="f-tags">关键词标签 (逗号分隔)</label>
+                <input id="f-tags" type="text" placeholder="例如：3DGS, 神经渲染, 实时重建">
+              </div>
+              <div class="form-field">
+                <label for="f-parents-search">关联上游先驱论文</label>
+                <div class="parent-picker">
+                  <input id="f-parents-search" type="text" placeholder="输入关键词搜索已有论文…" autocomplete="off">
+                  <div id="f-parents-suggestions" class="parent-suggestions is-hidden"></div>
+                  <div id="f-parents-selected" class="selected-parents"></div>
+                </div>
+              </div>
+            </div>
+            <div id="add-paper-error" class="form-error is-hidden" role="alert"></div>
+            <div class="modal-footer">
+              <button type="button" class="secondary-btn" id="btn-cancel-add">取消</button>
+              <button type="submit" class="primary-btn">保存并定位至图谱</button>
+            </div>
+          </form>
+
+          <div id="io-data-panel" class="modal-panel is-hidden">
+            <div class="io-card">
+              <div class="io-card-title">导出数据</div>
+              <p class="io-card-desc">导出包含内置论文、自定义论文以及收藏、已读状态和个人笔记的完整 JSON 备份。</p>
+              <div class="io-stats" id="io-stats"></div>
+              <div class="io-actions">
+                <button id="btn-export-backup" class="primary-btn" type="button">导出完整备份 JSON</button>
+                <button id="btn-export-papers" class="secondary-btn" type="button">仅导出合并论文集</button>
+              </div>
+            </div>
+
+            <div class="io-card">
+              <div class="io-card-title">导入 JSON</div>
+              <p class="io-card-desc">支持导入完整备份文件或论文数组 JSON（安全合并，不覆盖内置条目）。</p>
+              <div class="io-actions">
+                <label class="secondary-btn file-input-label">
+                  <span>选择 JSON 文件导入</span>
+                  <input id="input-import-file" type="file" accept=".json,application/json" hidden>
+                </label>
+              </div>
+              <div id="io-feedback" class="io-feedback is-hidden" role="status"></div>
+            </div>
+
+            <div class="io-card io-danger">
+              <div class="io-card-title">重置本地个人数据</div>
+              <p class="io-card-desc">清除浏览器本地存储中的自定义论文、收藏标记、已读记录与笔记。内置论文库不受影响。</p>
+              <div class="io-actions">
+                <button id="btn-reset-local" class="danger-btn" type="button">清空本地自定义与笔记</button>
+                <span id="reset-confirm-wrap" class="reset-confirm is-hidden">
+                  <span>确认清空？</span>
+                  <button id="btn-reset-confirm" class="danger-btn" type="button">确认</button>
+                  <button id="btn-reset-cancel" class="secondary-btn" type="button">取消</button>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast is-hidden" role="status" aria-live="polite"></div>
+  </div>
+
+  <!-- Embedded Offline Dataset -->
+  <script id="research-timeline-data" type="application/json">/*__INLINE_DATA__*/</script>
+  <script>
+/*__INLINE_JS__*/
+  </script>
+  <script>
+    if (
+      'serviceWorker' in navigator &&
+      (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')
+    ) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

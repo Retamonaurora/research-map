@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+          <rect x="12" y="12" width="232" height="232" rx="54" fill="#113C3B"/>
+          <!-- Classic editorial open-atlas geometric silhouette in warm ivory -->
+          <path d="M56 80 C56 72 62 66 70 66 H112 C121 66 128 73 128 82 V188 C128 180 120 174 110 174 H70 C62 174 56 168 56 160 Z" fill="#F6F3EB"/>
+          <path d="M200 80 C200 72 194 66 186 66 H144 C135 66 128 73 128 82 V188 C128 180 136 174 146 174 H186 C194 174 200 168 200 160 Z" fill="#F6F3EB" fill-opacity="0.82"/>
+          <!-- Clean spine cutout + editorial bookmark ribbon -->
+          <rect x="124" y="76" width="8" height="114" rx="4" fill="#113C3B"/>
+          <path d="M156 66 H178 V124 L167 114 L156 124 Z" fill="#D97736"/>
+        </svg>

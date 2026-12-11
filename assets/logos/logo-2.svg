@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+          <rect x="12" y="12" width="232" height="232" rx="54" fill="#121316"/>
+          <rect x="14" y="14" width="228" height="228" rx="52" fill="none" stroke="#2A2D35" stroke-width="3"/>
+          <!-- Crisp monochrome architectural mark: rising evolution ribbon -->
+          <path d="M58 176 L108 126 L138 156 L198 96" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M158 96 L198 96 L198 136" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Subtle secondary baseline bar -->
+          <line x1="58" y1="196" x2="198" y2="196" stroke="#525866" stroke-width="10" stroke-linecap="round"/>
+        </svg>

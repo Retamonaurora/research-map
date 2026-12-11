@@ -1,0 +1,1500 @@
+[
+  {
+    "id": "rcnn-2013",
+    "title": "Rich feature hierarchies for accurate object detection and semantic segmentation",
+    "titleZh": "R-CNN：区域提议与卷积特征开启深度目标检测时代",
+    "shortLabel": "R-CNN",
+    "year": 2013,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 1,
+    "authors": "Ross Girshick, Jeff Donahue, Trevor Darrell, Jitendra Malik",
+    "org": "UC Berkeley",
+    "venue": "CVPR 2014",
+    "summary": "首次将自底向上候选区域提议与 ImageNet 预训练深度卷积特征结合，并提出大规模监督预训练加小样本领域微调范式，在 PASCAL VOC 检测基准上实现逾 30% 相对精度跃升。",
+    "impact": "终结手工特征主导的目标检测旧范式，奠定两阶段检测器演进主线",
+    "tags": [
+      "目标检测",
+      "区域提议",
+      "迁移微调"
+    ],
+    "url": "https://arxiv.org/abs/1311.2524",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1311.2524",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alexnet-2012"
+    ]
+  },
+  {
+    "id": "vggnet-2014",
+    "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+    "titleZh": "VGGNet：极简 3×3 堆叠验证网络深度核心价值",
+    "shortLabel": "VGGNet",
+    "year": 2014,
+    "month": 9,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "authors": "Karen Simonyan, Andrew Zisserman",
+    "org": "University of Oxford",
+    "venue": "ICLR 2015",
+    "summary": "系统验证深度对视觉表征的决定性作用，以规整堆叠的 3×3 小卷积核将网络推进至 16 至 19 层，在减少大卷积核参数冗余的同时显著增强非线性表达与跨任务泛化能力。",
+    "impact": "确立小卷积核深层堆叠设计原则，长期作为感知损失与特征提取通用骨干",
+    "tags": [
+      "深度CNN",
+      "3x3卷积",
+      "视觉骨干"
+    ],
+    "url": "https://arxiv.org/abs/1409.1556",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1409.1556",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alexnet-2012"
+    ]
+  },
+  {
+    "id": "unet-2015",
+    "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "titleZh": "U-Net：对称编解码跳跃连接重塑像素级密集预测",
+    "shortLabel": "U-Net",
+    "year": 2015,
+    "month": 5,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 1,
+    "authors": "Olaf Ronneberger, Philipp Fischer, Thomas Brox",
+    "org": "University of Freiburg",
+    "venue": "MICCAI 2015",
+    "summary": "提出 U 形对称收缩-扩张全卷积网络，通过同分辨率跳跃连接融合高层语义与浅层空间细节，配合弹性形变数据增强，在极少标注医学图像上实现亚像素级精准分割。",
+    "impact": "跨越医学分割成为通用密集预测与早期扩散去噪网络的核心骨干架构",
+    "tags": [
+      "图像分割",
+      "跳跃连接",
+      "编解码架构"
+    ],
+    "url": "https://arxiv.org/abs/1505.04597",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1505.04597",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vggnet-2014"
+    ]
+  },
+  {
+    "id": "faster-rcnn-2015",
+    "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+    "titleZh": "Faster R-CNN：区域提议网络统一端到端两阶段检测",
+    "shortLabel": "Faster R-CNN",
+    "year": 2015,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 1,
+    "award": "NeurIPS 2025 时间检验奖 (Test of Time)",
+    "authors": "Shaoqing Ren, Kaiming He, Ross Girshick, Jian Sun",
+    "org": "Microsoft Research Asia",
+    "venue": "NeurIPS 2015",
+    "summary": "提出与检测头共享全图卷积特征的区域提议网络 (RPN) 与多尺度锚框机制，彻底取代耗时的外部选择性搜索，首次将候选框生成与目标识别统一为端到端可训练实时检测框架。",
+    "impact": "确立现代两阶段检测黄金范式，荣获 NeurIPS 2025 时间检验奖",
+    "tags": [
+      "RPN",
+      "锚框检测",
+      "时间检验奖"
+    ],
+    "url": "https://arxiv.org/abs/1506.01497",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1506.01497",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "rcnn-2013",
+      "vggnet-2014"
+    ]
+  },
+  {
+    "id": "yolo-2015",
+    "title": "You Only Look Once: Unified, Real-Time Object Detection",
+    "titleZh": "YOLO：单次全局回归开创实时一阶段目标检测",
+    "shortLabel": "YOLO",
+    "year": 2015,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 1,
+    "authors": "Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi",
+    "org": "University of Washington / AllenAI / FAIR",
+    "venue": "CVPR 2016",
+    "summary": "将目标检测重构为从整图直接到边界框坐标与类别概率的单一回归问题，单次前向推理即可达到 45 FPS 实时速度，并凭借全局上下文显著降低背景误检率。",
+    "impact": "开创工业界影响最深远的实时一阶段检测家族，广泛落地边缘与自动驾驶",
+    "tags": [
+      "实时检测",
+      "一阶段检测",
+      "全局回归"
+    ],
+    "url": "https://arxiv.org/abs/1506.02640",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1506.02640",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "rcnn-2013"
+    ]
+  },
+  {
+    "id": "densenet-2016",
+    "title": "Densely Connected Convolutional Networks",
+    "titleZh": "DenseNet：全层密集连接最大化特征复用与梯度流",
+    "shortLabel": "DenseNet",
+    "year": 2016,
+    "month": 8,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "award": "CVPR 2017 最佳论文奖 (Best Paper)",
+    "authors": "Gao Huang, Zhuang Liu, Laurens van der Maaten, Kilian Q. Weinberger",
+    "org": "Cornell University / Tsinghua / FAIR",
+    "venue": "CVPR 2017",
+    "summary": "提出块内任意两层前馈直连的密集连接机制，每层将所有前驱特征图按通道拼接作为输入，大幅缓解梯度消失、强化跨层特征复用并以更少参数取得更优识别精度。",
+    "impact": "与 ResNet 并列经典深度网络拓扑范式，摘得 CVPR 2017 最佳论文奖",
+    "tags": [
+      "密集连接",
+      "特征复用",
+      "CVPR最佳论文"
+    ],
+    "url": "https://arxiv.org/abs/1608.06993",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1608.06993",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "resnet-2015"
+    ]
+  },
+  {
+    "id": "fpn-2016",
+    "title": "Feature Pyramid Networks for Object Detection",
+    "titleZh": "FPN 特征金字塔：自顶向下横向融合破解多尺度检测",
+    "shortLabel": "FPN 特征金字塔",
+    "year": 2016,
+    "month": 12,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "authors": "Tsung-Yi Lin, Piotr Dollár, Ross Girshick, Kaiming He, Bharath Hariharan, Serge Belongie",
+    "org": "FAIR (Meta) / Cornell University",
+    "venue": "CVPR 2017",
+    "summary": "利用深度卷积网络固有的分层尺度结构，设计自顶向下路径与横向连接构建全尺度强语义特征金字塔，在几乎不增加推理开销的前提下大幅提升小目标检测性能。",
+    "impact": "成为几乎所有现代目标检测、实例分割与密集视觉感知的标准颈部组件",
+    "tags": [
+      "特征金字塔",
+      "多尺度检测",
+      "横向连接"
+    ],
+    "url": "https://arxiv.org/abs/1612.03144",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1612.03144",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "resnet-2015",
+      "faster-rcnn-2015"
+    ]
+  },
+  {
+    "id": "mask-rcnn-2017",
+    "title": "Mask R-CNN",
+    "titleZh": "Mask R-CNN：RoIAlign 与并行掩码分支统领实例分割",
+    "shortLabel": "Mask R-CNN",
+    "year": 2017,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 1,
+    "award": "ICCV 2017 最佳论文奖 (Marr Prize)",
+    "authors": "Kaiming He, Georgia Gkioxari, Piotr Dollár, Ross Girshick",
+    "org": "FAIR (Meta)",
+    "venue": "ICCV 2017",
+    "summary": "在 Faster R-CNN 基础上并行引入轻量像素掩码预测分支，并提出双线性插值的 RoIAlign 消除量化对齐误差，优雅统一目标检测、实例分割与人体关键点估计任务。",
+    "impact": "树立实例分割简洁通用标杆，荣获 ICCV 2017 最高荣誉马尔奖",
+    "tags": [
+      "实例分割",
+      "RoIAlign",
+      "马尔奖"
+    ],
+    "url": "https://arxiv.org/abs/1703.06870",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1703.06870",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "faster-rcnn-2015",
+      "fpn-2016"
+    ]
+  },
+  {
+    "id": "simclr-2020",
+    "title": "A Simple Framework for Contrastive Learning of Visual Representations",
+    "titleZh": "SimCLR：极简对比学习拉平自监督与有监督视觉鸿沟",
+    "shortLabel": "SimCLR",
+    "year": 2020,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "authors": "Ting Chen, Simon Kornblith, Mohammad Norouzi, Geoffrey Hinton",
+    "org": "Google Research, Brain Team",
+    "venue": "ICML 2020",
+    "summary": "无需专门记忆库或复杂架构，系统揭示强数据增强组合、非线性投影头与大批量对比损失的协同效应，使无标签自监督表征在 ImageNet 线性评估上首次追平监督 ResNet-50。",
+    "impact": "点燃视觉自监督对比学习热潮，直接启发 CLIP 等大规模图文对比预训练",
+    "tags": [
+      "自监督学习",
+      "对比学习",
+      "表征学习"
+    ],
+    "url": "https://arxiv.org/abs/2002.05709",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2002.05709",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "resnet-2015"
+    ]
+  },
+  {
+    "id": "detr-2020",
+    "title": "End-to-End Object Detection with Transformers",
+    "titleZh": "DETR：集合预测与二分图匹配消除检测手工先验",
+    "shortLabel": "DETR",
+    "year": 2020,
+    "month": 5,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "authors": "Nicolas Carion, Francisco Massa, Gabriel Synnaeve, Nicolas Usunier, Alexander Kirillov, Sergey Zagoruyko",
+    "org": "FAIR (Meta)",
+    "venue": "ECCV 2020",
+    "summary": "将目标检测重新定义为基于 Transformer 编解码器与可学习对象查询的直接集合预测问题，结合匈牙利二分图匹配损失，彻底去除锚框生成与非极大值抑制 (NMS) 等手工后处理。",
+    "impact": "开创端到端 Transformer 视觉感知新流派，孕育 Deformable DETR 与 Grounding DINO",
+    "tags": [
+      "端到端检测",
+      "二分图匹配",
+      "Object Queries"
+    ],
+    "url": "https://arxiv.org/abs/2005.12872",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2005.12872",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "faster-rcnn-2015"
+    ]
+  },
+  {
+    "id": "swin-transformer-2021",
+    "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+    "titleZh": "Swin Transformer：移位窗口层次架构成就通用视觉主干",
+    "shortLabel": "Swin 层次ViT",
+    "year": 2021,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 1,
+    "award": "ICCV 2021 最佳论文奖 (Marr Prize)",
+    "authors": "Ze Liu, Yutong Lin, Yue Cao, Han Hu, Yixuan Wei, Zheng Zhang, Stephen Lin, Baining Guo",
+    "org": "Microsoft Research Asia",
+    "venue": "ICCV 2021",
+    "summary": "提出层次化特征图与局部移位窗口自注意力机制，将视觉 Transformer 计算复杂度由图像尺寸平方降至线性并支持跨窗口信息交互，全面刷新分类、检测与语义分割多项纪录。",
+    "impact": "攻克 ViT 难以直接适配高分辨率密集视觉任务的痛点，斩获 ICCV 2021 马尔奖",
+    "tags": [
+      "层次ViT",
+      "移位窗口",
+      "马尔奖"
+    ],
+    "url": "https://arxiv.org/abs/2103.14030",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2103.14030",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vit-2020",
+      "fpn-2016"
+    ]
+  },
+  {
+    "id": "dino-2021",
+    "title": "Emerging Properties in Self-Supervised Vision Transformers",
+    "titleZh": "DINO：自蒸馏 ViT 无监督涌现清晰物体语义分割边界",
+    "shortLabel": "DINO",
+    "year": 2021,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "authors": "Mathilde Caron, Hugo Touvron, Ishan Misra, Hervé Jégou, Julien Mairal, Piotr Bojanowski, Armand Joulin",
+    "org": "FAIR (Meta) / Inria",
+    "venue": "ICCV 2021",
+    "summary": "提出无标签师生自蒸馏框架 DINO，发现自监督训练的 ViT 注意力图无需任何像素标注便自然涌现显式物体边界与场景布局，且其冻结特征仅凭 k-NN 即可取得极高分类精度。",
+    "impact": "揭示自监督 ViT 独特的语义涌现特性，奠定 DINOv2 与 DINOv3 视觉基础模型谱系",
+    "tags": [
+      "自蒸馏",
+      "ViT涌现",
+      "自监督视觉"
+    ],
+    "url": "https://arxiv.org/abs/2104.14294",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2104.14294",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vit-2020",
+      "simclr-2020"
+    ]
+  },
+  {
+    "id": "mae-2021",
+    "title": "Masked Autoencoders Are Scalable Vision Learners",
+    "titleZh": "MAE：高比例像素掩码重建实现可扩展视觉自监督预训练",
+    "shortLabel": "MAE 掩码自编码",
+    "year": 2021,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "authors": "Kaiming He, Xinlei Chen, Saining Xie, Yanghao Li, Piotr Dollár, Ross Girshick",
+    "org": "FAIR (Meta)",
+    "venue": "CVPR 2022",
+    "summary": "针对视觉信号高度空间冗余，设计随机掩码 75% 图像块与非对称编解码架构，编码器仅处理可见图块并由轻量解码器重建原始像素，将大参数 ViT 预训练加速 3 倍以上并显著增强下游迁移。",
+    "impact": "打通类 BERT 掩码建模在视觉与视频领域的规模化预训练路径，直接支撑 SAM 视觉编码器",
+    "tags": [
+      "掩码自编码",
+      "视觉预训练",
+      "可扩展SSL"
+    ],
+    "url": "https://arxiv.org/abs/2111.06377",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2111.06377",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vit-2020",
+      "bert-2018"
+    ]
+  },
+  {
+    "id": "siglip-2023",
+    "title": "Sigmoid Loss for Language Image Pre-Training",
+    "titleZh": "SigLIP：成对 Sigmoid 损失打破图文对比学习全局批大小束缚",
+    "shortLabel": "SigLIP",
+    "year": 2023,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "mm-vlm",
+    "tier": 2,
+    "authors": "Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, Lucas Beyer",
+    "org": "Google Research",
+    "venue": "ICCV 2023",
+    "summary": "以独立成对二元 Sigmoid 损失替代 CLIP 的全局 Softmax 归一化对比损失，解耦跨设备全局通信与超大批量依赖，在小批量下显著提效并在大批量扩展中取得更优零样本图文对齐性能。",
+    "impact": "成为 PaliGemma、Gemma 3 及众多开源多模态大模型首选视觉编码器底座",
+    "tags": [
+      "Sigmoid损失",
+      "图文预训练",
+      "视觉编码器"
+    ],
+    "url": "https://arxiv.org/abs/2303.15343",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2303.15343",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "clip-2021"
+    ]
+  },
+  {
+    "id": "sam-2023",
+    "title": "Segment Anything",
+    "titleZh": "SAM 分割一切：十亿掩码数据引擎开启视觉提示分割基础模型",
+    "shortLabel": "SAM 分割一切",
+    "year": 2023,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 1,
+    "award": "ICCV 2023 最佳论文荣誉提名 (Honorable Mention)",
+    "authors": "Alexander Kirillov, Eric Mintun, Nikhila Ravi, Hanzi Mao, Chloe Rolland, Laura Gustafson, Tete Xiao, Spencer Whitehead, Alexander C. Berg, Wan-Yen Lo, Piotr Dollár, Ross Girshick",
+    "org": "Meta AI Research (FAIR)",
+    "venue": "ICCV 2023",
+    "summary": "定义可提示图像分割任务并构建闭环数据引擎与 SA-1B 逾 10 亿掩码数据集，以 MAE 预训练 ViT 编码器加轻量实时提示解码器，实现点、框与粗掩码驱动的强零样本通用分割。",
+    "impact": "首次为像素级视觉分割带来类似 LLM 的基础模型范式与提示交互体验",
+    "tags": [
+      "视觉基础模型",
+      "提示分割",
+      "SA-1B"
+    ],
+    "url": "https://arxiv.org/abs/2304.02643",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2304.02643",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "mae-2021",
+      "mask-rcnn-2017"
+    ]
+  },
+  {
+    "id": "dinov2-2023",
+    "title": "DINOv2: Learning Robust Visual Features without Supervision",
+    "titleZh": "DINOv2：自动化数据策展铸就开箱即用的通用视觉表征底座",
+    "shortLabel": "DINOv2",
+    "year": 2023,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "authors": "Maxime Oquab, Timothée Darcet, Théo Moutakanni, Huy Vo, Marc Szafraniec, Vasil Khalidov, et al.",
+    "org": "Meta AI Research (FAIR)",
+    "venue": "TMLR 2024",
+    "summary": "构建去重策展的 1.42 亿高质量无标注图像集 LVD-142M，融合图像级自蒸馏与图块级掩码建模并蒸馏至 ViT-g，产出的冻结通用特征在深度估计、分割与检索任务上匹敌全量微调模型。",
+    "impact": "证明纯视觉自监督表征在细粒度几何与密集感知上远超弱监督文本对齐模型",
+    "tags": [
+      "通用视觉特征",
+      "数据策展",
+      "自监督基础模型"
+    ],
+    "url": "https://arxiv.org/abs/2304.07193",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2304.07193",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "dino-2021",
+      "mae-2021"
+    ]
+  },
+  {
+    "id": "sam2-2024",
+    "title": "SAM 2: Segment Anything in Images and Videos",
+    "titleZh": "SAM 2：流式记忆机制统一实时图像与视频分割跟踪",
+    "shortLabel": "SAM 2",
+    "year": 2024,
+    "month": 8,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "authors": "Nikhila Ravi, Valentin Gabeur, Yuan-Ting Hu, Ronghang Hu, Chaitanya Ryali, Tengyu Ma, Haitham Khedr, Roman Rädle, Chloe Rolland, Laura Gustafson, Eric Mintun, Junting Pan, Kalyan Vasudev Alwala, Nicolas Carion, Chao-Yuan Wu, Ross Girshick, Piotr Dollár, Christoph Feichtenhofer",
+    "org": "Meta FAIR",
+    "venue": "ICLR 2025",
+    "summary": "将可提示分割从静态图像统一拓展至实时视频流，引入分层视觉编码器与流式记忆注意力库处理遮挡与物体重现，并发布大规模 SA-V 视频分割数据集，交互点击次数较前代减少 3 倍。",
+    "impact": "统一图像分割与视频目标跟踪范式，成为视频编辑、具身标注与空间重建基建",
+    "tags": [
+      "视频分割",
+      "流式记忆",
+      "实时跟踪"
+    ],
+    "url": "https://arxiv.org/abs/2408.00714",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2408.00714",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "sam-2023"
+    ]
+  },
+  {
+    "id": "qwen25-vl-2025",
+    "title": "Qwen2.5-VL Technical Report",
+    "titleZh": "Qwen2.5-VL：原生动态分辨率与长视频时序定位开源 VLM",
+    "shortLabel": "Qwen2.5-VL",
+    "year": 2025,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "mm-vlm",
+    "tier": 2,
+    "authors": "Shuai Bai, Keqin Chen, Xuejing Liu, Jialin Wang, Wenbin Ge, Sibo Song, Kai Dang, Peng Wang, et al.",
+    "org": "Qwen Team, Alibaba Group",
+    "venue": "arXiv 2025",
+    "summary": "引入带窗口注意力的原生动态分辨率 ViT 与动态帧率绝对时间编码，支持小时级长视频秒级事件定位、结构化文档解析以及基于精确坐标框与点定位的跨平台 GUI 代理操控。",
+    "impact": "成为 2025 年最具影响力的开源视觉语言模型之一，广泛驱动文档理解与 GUI 智能体",
+    "tags": [
+      "动态分辨率",
+      "长视频理解",
+      "GUI定位"
+    ],
+    "url": "https://arxiv.org/abs/2502.13923",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2502.13923",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "llava-2023",
+      "vit-2020"
+    ]
+  },
+  {
+    "id": "dinov3-2025",
+    "title": "DINOv3",
+    "titleZh": "DINOv3：70 亿参数与 Gram 锚定突破自监督密集表征规模极限",
+    "shortLabel": "DINOv3",
+    "year": 2025,
+    "month": 8,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 3,
+    "authors": "Oriane Siméoni, Huy V. Vo, Maximilian Seitzer, Federico Baldassarre, Maxime Oquab, Cijo Jose, Vasil Khalidov, et al.",
+    "org": "Meta AI Research (FAIR)",
+    "venue": "arXiv 2025",
+    "summary": "将纯视觉自监督训练扩展至 17 亿策展图像与 70 亿参数巨型模型，并创新提出 Gram 锚定技术根治长周期训练中的密集特征退化，使冻结表征在检测、分割、深度与遥感任务全面超越弱监督模型。",
+    "impact": "验证视觉自监督学习迈入数十亿参数规模化时代，刷新无微调密集视觉上限",
+    "tags": [
+      "Gram锚定",
+      "7B视觉骨干",
+      "大规模SSL"
+    ],
+    "url": "https://arxiv.org/abs/2508.10104",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2508.10104",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "dinov2-2023"
+    ]
+  },
+  {
+    "id": "internvl35-2025",
+    "title": "InternVL3.5: Advancing Open-Source Multimodal Models in Versatility, Reasoning, and Efficiency",
+    "titleZh": "InternVL3.5：级联 RL 与视觉路由升级开源 MLLM",
+    "shortLabel": "InternVL3.5",
+    "year": 2025,
+    "month": 8,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "mm-vlm",
+    "tier": 3,
+    "authors": "Weiyun Wang, Zhangwei Gao, Lixin Gu, Hengjun Pu, Long Cui, Xingguang Wei, Zhaoyang Liu, et al.",
+    "org": "OpenGVLab / Shanghai AI Laboratory",
+    "venue": "arXiv 2025",
+    "summary": "融合离线与在线级联强化学习框架显著提升复杂多模态推理能力，同时提出视觉分辨率路由器 (ViR) 动态压缩视觉词元与解耦视觉-语言部署加速，以开源形态逼近顶级闭源多模态旗舰。",
+    "impact": "引领开源多模态大模型向深度视觉推理、GUI 与具身感知全能化演进",
+    "tags": [
+      "开源MLLM",
+      "多模态推理",
+      "视觉路由"
+    ],
+    "url": "https://arxiv.org/abs/2508.18265",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2508.18265",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "llava-2023",
+      "qwen25-vl-2025"
+    ]
+  },
+  {
+    "id": "sam3-2025",
+    "title": "SAM 3: Segment Anything with Concepts",
+    "titleZh": "SAM 3：可提示概念分割统一开放词汇检测、分割与视频跟踪",
+    "shortLabel": "SAM 3",
+    "year": 2025,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 3,
+    "authors": "Nicolas Carion, Laura Gustafson, Yuan-Ting Hu, Shoubhik Debnath, Ronghang Hu, Dídac Surís, Chaitanya Ryali, et al.",
+    "org": "Meta Superintelligence Labs (FAIR)",
+    "venue": "arXiv 2025",
+    "summary": "突破几何点框提示局限，提出可提示概念分割 (PCS)，支持短文本名词短语与图像示例联合提示以同步检测、分割并跨帧跟踪所有匹配实例，结合存在性解耦头与 400 万概念 SA-Co 数据引擎大幅领先前代。",
+    "impact": "实现像素级分割基础模型向开放语义概念理解与全实例视频跟踪的关键跃迁",
+    "tags": [
+      "概念分割",
+      "开放词汇感知",
+      "SA-Co"
+    ],
+    "url": "https://arxiv.org/abs/2511.16719",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2511.16719",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "sam2-2024",
+      "detr-2020"
+    ]
+  },
+  {
+    "id": "qwen3-vl-2025",
+    "title": "Qwen3-VL Technical Report",
+    "titleZh": "Qwen3-VL：原生 256K 与 DeepStack 多模态基座",
+    "shortLabel": "Qwen3-VL",
+    "year": 2025,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "mm-vlm",
+    "tier": 3,
+    "authors": "Qwen Team (Shuai Bai, Yuxuan Cai, Ruizhe Chen, Keqin Chen, Xionghui Chen, Zesen Cheng, et al.)",
+    "org": "Qwen Team, Alibaba Group",
+    "venue": "arXiv 2025",
+    "summary": "发布稠密与 MoE 全系列多模态模型，原生支持 256K 图文视频交错上下文，升级交错多维旋转位置编码 (Interleaved-MRoPE)、多层视觉融合 DeepStack 与文本时间戳对齐，大幅增强 3D 空间与长视频推理。",
+    "impact": "确立开源多模态长上下文、空间推理与代理视觉理解的新一代架构基线",
+    "tags": [
+      "256K多模态",
+      "DeepStack",
+      "MoE VLM"
+    ],
+    "url": "https://arxiv.org/abs/2511.21631",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2511.21631",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "qwen25-vl-2025",
+      "qwen3-2025"
+    ]
+  },
+  {
+    "id": "vae-2013",
+    "title": "Auto-Encoding Variational Bayes",
+    "titleZh": "VAE 变分自编码器：重参数化技巧打通深度潜变量生成",
+    "shortLabel": "VAE 变分自编码",
+    "year": 2013,
+    "month": 12,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 1,
+    "award": "ICLR 2024 时间检验奖 (Test of Time)",
+    "authors": "Diederik P. Kingma, Max Welling",
+    "org": "University of Amsterdam",
+    "venue": "ICLR 2014",
+    "summary": "提出随机梯度变分贝叶斯框架与经典重参数化技巧，使连续潜变量概率图模型可通过标准反向传播端到端高效优化变分下界 (ELBO)，创立变分自编码器 (VAE) 家族。",
+    "impact": "成为现代潜在扩散与视频大模型连续视觉压缩编解码器的基石组件，获 ICLR 2024 时间检验奖",
+    "tags": [
+      "VAE",
+      "重参数化",
+      "时间检验奖"
+    ],
+    "url": "https://arxiv.org/abs/1312.6114",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1312.6114",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "dcgan-2015",
+    "title": "Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks",
+    "titleZh": "DCGAN：全卷积架构准则稳健扩展深度对抗图像生成",
+    "shortLabel": "DCGAN",
+    "year": 2015,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "authors": "Alec Radford, Luke Metz, Soumith Chintala",
+    "org": "indico Research / FAIR",
+    "venue": "ICLR 2016",
+    "summary": "总结跨步卷积替代池化、批归一化与特定激活函数等一套稳定训练深度卷积 GAN 的架构准则，并展示隐空间向量语义算术运算能力，首次让 GAN 稳定合成清晰自然场景图像。",
+    "impact": "化解早期 GAN 训练崩溃难题，开启高分辨率对抗图像合成工程繁荣期",
+    "tags": [
+      "DCGAN",
+      "卷积生成",
+      "隐空间算术"
+    ],
+    "url": "https://arxiv.org/abs/1511.06434",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1511.06434",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gan-2014",
+      "alexnet-2012"
+    ]
+  },
+  {
+    "id": "pix2pix-2016",
+    "title": "Image-to-Image Translation with Conditional Adversarial Networks",
+    "titleZh": "Pix2Pix：条件对抗网络与 PatchGAN 统一成对图像翻译",
+    "shortLabel": "Pix2Pix",
+    "year": 2016,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "authors": "Phillip Isola, Jun-Yan Zhu, Tinghui Zhou, Alexei A. Efros",
+    "org": "UC Berkeley",
+    "venue": "CVPR 2017",
+    "summary": "提出基于 U-Net 生成器与局部纹理判别器 PatchGAN 的通用条件对抗框架，用统一的对抗加 L1 损失自动学习从语义标签、线稿到写实照片的跨模态成对像素映射。",
+    "impact": "确立通用图像到图像翻译范式，极大拓展条件生成在设计、上色与编辑中的应用",
+    "tags": [
+      "条件GAN",
+      "图像翻译",
+      "PatchGAN"
+    ],
+    "url": "https://arxiv.org/abs/1611.07004",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1611.07004",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gan-2014",
+      "unet-2015"
+    ]
+  },
+  {
+    "id": "cyclegan-2017",
+    "title": "Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks",
+    "titleZh": "CycleGAN：循环一致性约束实现无配对跨风格图像转换",
+    "shortLabel": "CycleGAN",
+    "year": 2017,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "authors": "Jun-Yan Zhu, Taesung Park, Phillip Isola, Alexei A. Efros",
+    "org": "UC Berkeley",
+    "venue": "ICCV 2017",
+    "summary": "针对现实中难以获取成对标注图像的瓶颈，引入双向映射生成器与循环一致性损失，确保图像跨域转换后再逆映射可还原原貌，实现马与斑马、油画与照片等无配对风格迁移。",
+    "impact": "解除图像翻译对成对训练数据的强依赖，深刻影响域适应与无监督视觉合成",
+    "tags": [
+      "循环一致性",
+      "无配对翻译",
+      "风格迁移"
+    ],
+    "url": "https://arxiv.org/abs/1703.10593",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1703.10593",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "pix2pix-2016"
+    ]
+  },
+  {
+    "id": "stylegan-2018",
+    "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+    "titleZh": "StyleGAN：解耦风格映射空间缔造照片级可控人脸合成巅峰",
+    "shortLabel": "StyleGAN",
+    "year": 2018,
+    "month": 12,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 1,
+    "authors": "Tero Karras, Samuli Laine, Timo Aila",
+    "org": "NVIDIA Research",
+    "venue": "CVPR 2019",
+    "summary": "借鉴风格迁移重构生成器，通过非线性映射网络将随机潜码投射至高度解耦的中间 W 空间，并以自适应实例归一化逐层注入多尺度风格与随机细节噪声，实现逼真可控的高清人脸合成。",
+    "impact": "将 GAN 图像质量与属性编辑推至历史巅峰，开启高保真数字内容合成时代",
+    "tags": [
+      "风格生成器",
+      "解耦潜空间",
+      "高清合成"
+    ],
+    "url": "https://arxiv.org/abs/1812.04948",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1812.04948",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "dcgan-2015"
+    ]
+  },
+  {
+    "id": "ddim-2020",
+    "title": "Denoising Diffusion Implicit Models",
+    "titleZh": "DDIM：非马尔可夫确定性隐式过程将扩散采样提速数十倍",
+    "shortLabel": "DDIM",
+    "year": 2020,
+    "month": 10,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "authors": "Jiaming Song, Chenlin Meng, Stefano Ermon",
+    "org": "Stanford University",
+    "venue": "ICLR 2021",
+    "summary": "将 DDPM 推广至共享相同训练目标的非马尔可夫前向过程，推导出确定性逆向采样方程，无需重训即可在 10 至 50 步内生成高质量样本，并赋予扩散模型可逆语义插值与反演能力。",
+    "impact": "扫除扩散模型千步采样慢的落地障碍，并成为图像编辑反演的核心数学工具",
+    "tags": [
+      "加速采样",
+      "确定性反演",
+      "隐式扩散"
+    ],
+    "url": "https://arxiv.org/abs/2010.02502",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2010.02502",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ddpm-2020"
+    ]
+  },
+  {
+    "id": "score-sde-2020",
+    "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
+    "titleZh": "Score SDE：随机微分方程大一统扩散模型与得分生成理论",
+    "shortLabel": "Score SDE",
+    "year": 2020,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 1,
+    "award": "ICLR 2021 杰出论文奖 (Outstanding Paper)",
+    "authors": "Yang Song, Jascha Sohl-Dickstein, Diederik P. Kingma, Abhishek Kumar, Stefano Ermon, Ben Poole",
+    "org": "Stanford University / Google Brain",
+    "venue": "ICLR 2021",
+    "summary": "以连续时间随机微分方程 (SDE) 统一 DDPM 与得分匹配生成模型，推导出等价的确定性概率流常微分方程 (Probability Flow ODE)，同时支持精确似然计算、预测-校正采样与可控条件生成。",
+    "impact": "奠定现代扩散与流匹配连续时间统一数学底座，荣获 ICLR 2021 杰出论文奖",
+    "tags": [
+      "SDE扩散",
+      "概率流ODE",
+      "ICLR杰出论文"
+    ],
+    "url": "https://arxiv.org/abs/2011.13456",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2011.13456",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ddpm-2020"
+    ]
+  },
+  {
+    "id": "dalle2-2022",
+    "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+    "titleZh": "DALL-E 2：CLIP 潜空间先验与扩散解码引爆文生图出圈浪潮",
+    "shortLabel": "DALL-E 2",
+    "year": 2022,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "authors": "Aditya Ramesh, Prafulla Dhariwal, Alex Nichol, Casey Chu, Mark Chen",
+    "org": "OpenAI",
+    "venue": "arXiv 2022",
+    "summary": "提出两阶段 unCLIP 架构：先由先验模型根据文本生成 CLIP 图像嵌入，再以条件扩散解码器还原高分辨率像素，展现出前所未有的跨概念组合创造力、局部重绘与语义变体合成能力。",
+    "impact": "将文本生成图像带入全球公众视野，引爆 AIGC 视觉创作与产业投资浪潮",
+    "tags": [
+      "文生图",
+      "unCLIP",
+      "分层扩散"
+    ],
+    "url": "https://arxiv.org/abs/2204.06125",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2204.06125",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ddpm-2020",
+      "clip-2021"
+    ]
+  },
+  {
+    "id": "cfg-2022",
+    "title": "Classifier-Free Diffusion Guidance",
+    "titleZh": "无分类器引导 CFG：零额外分类器成就文生图强语义对齐",
+    "shortLabel": "CFG 无分类引导",
+    "year": 2022,
+    "month": 7,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 1,
+    "authors": "Jonathan Ho, Tim Salimans",
+    "org": "Google Research",
+    "venue": "NeurIPS 2021 Workshop / arXiv 2022",
+    "summary": "训练时以一定概率随机丢弃条件标签，使单一扩散模型同时学习条件与无条件得分估计，采样时对两者线性外推即可在保真度与多样性间自由权衡，彻底摆脱外接噪声分类器。",
+    "impact": "成为几乎所有文生图、文生视频与音频扩散模型的标配核心推理机制",
+    "tags": [
+      "CFG引导",
+      "条件扩散",
+      "推理控制"
+    ],
+    "url": "https://arxiv.org/abs/2207.12598",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2207.12598",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ddpm-2020",
+      "score-sde-2020"
+    ]
+  },
+  {
+    "id": "controlnet-2023",
+    "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+    "titleZh": "ControlNet：零卷积锁定分支赋予扩散模型精准空间操控",
+    "shortLabel": "ControlNet",
+    "year": 2023,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 1,
+    "award": "ICCV 2023 最佳论文奖 (Marr Prize)",
+    "authors": "Lvmin Zhang, Anyi Rao, Maneesh Agrawala",
+    "org": "Stanford University",
+    "venue": "ICCV 2023",
+    "summary": "冻结数十亿参数预训练扩散底座并复制可训练编码器分支，以零初始化卷积层安全接入边缘、深度图、人体姿态与分割图等空间条件，在不破坏原模型画质的前提下实现细粒度结构可控生成。",
+    "impact": "彻底解锁 AI 绘图工业级可控生产工作流，荣获 ICCV 2023 马尔奖",
+    "tags": [
+      "可控生成",
+      "零卷积",
+      "马尔奖"
+    ],
+    "url": "https://arxiv.org/abs/2302.05543",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2302.05543",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ldm-2022",
+      "cfg-2022"
+    ]
+  },
+  {
+    "id": "consistency-models-2023",
+    "title": "Consistency Models",
+    "titleZh": "一致性模型：沿概率流轨迹自洽映射实现单步极速生成",
+    "shortLabel": "一致性模型",
+    "year": 2023,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "authors": "Yang Song, Prafulla Dhariwal, Mark Chen, Ilya Sutskever",
+    "org": "OpenAI",
+    "venue": "ICML 2023",
+    "summary": "提出将概率流 ODE 同一轨迹上任意时刻噪声点直接映射回原始数据的自一致性生成模型家族，既可从预训练扩散模型蒸馏也可独立从零训练，原生支持单步极速采样与少步迭代提质。",
+    "impact": "开创一步/少步快速扩散蒸馏新赛道，催生 LCM、sCM 等实时生成技术",
+    "tags": [
+      "单步生成",
+      "扩散蒸馏",
+      "概率流轨迹"
+    ],
+    "url": "https://arxiv.org/abs/2303.01469",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2303.01469",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "score-sde-2020",
+      "ddim-2020"
+    ]
+  },
+  {
+    "id": "sdxl-2023",
+    "title": "SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis",
+    "titleZh": "SDXL：双文本编码器与多纵横比微条件重塑开源高清生图",
+    "shortLabel": "SDXL",
+    "year": 2023,
+    "month": 7,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "authors": "Dustin Podell, Zion English, Kyle Lacey, Andreas Blattmann, Tim Dockhorn, Jonas Müller, Joe Penna, Robin Rombach",
+    "org": "Stability AI",
+    "venue": "ICLR 2024",
+    "summary": "将潜在扩散 U-Net 参数扩容至 3 倍并引入双文本编码器、图像尺寸与裁剪微条件及多纵横比分桶训练，辅以独立潜空间精修模型，将开源文生图原生推上 1024×1024 高审美写实水准。",
+    "impact": "奠定开源文生图社区黄金生态基座，直接孕育海量微调、LoRA 与工业工作流",
+    "tags": [
+      "开源文生图",
+      "潜在扩散",
+      "高清合成"
+    ],
+    "url": "https://arxiv.org/abs/2307.01952",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2307.01952",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ldm-2022",
+      "cfg-2022"
+    ]
+  },
+  {
+    "id": "sd3-2024",
+    "title": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
+    "titleZh": "SD3：MMDiT 矫正流变压器刷新文生图架构",
+    "shortLabel": "SD3 / MMDiT",
+    "year": 2024,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "authors": "Patrick Esser, Sumith Kulal, Andreas Blattmann, Rahim Entezari, Jonas Müller, Harry Saini, Yam Levi, Dominik Lorenz, Axel Sauer, Frederic Boesel, Dustin Podell, Tim Dockhorn, Zion English, Kyle Lacey, Alex Goodwin, Yannik Marek, Robin Rombach",
+    "org": "Stability AI",
+    "venue": "ICML 2024",
+    "summary": "系统验证矫正流 (Rectified Flow) 配对 Logit-Normal 时间步采样在大规模图像生成上的优势，并首创文本与图像双流独立权重、双向联合注意力的 MMDiT 架构，大幅跃升多主体构图与文字排版能力。",
+    "impact": "确立 MMDiT + Rectified Flow 为新一代文生图与文生视频主力标准架构",
+    "tags": [
+      "MMDiT",
+      "矫正流",
+      "文字排版生图"
+    ],
+    "url": "https://arxiv.org/abs/2403.03206",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2403.03206",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "dit-2022",
+      "flow-matching-2023",
+      "sdxl-2023"
+    ]
+  },
+  {
+    "id": "movie-gen-2024",
+    "title": "Movie Gen: A Cast of Media Foundation Models",
+    "titleZh": "Movie Gen：300 亿参数流匹配媒体基座贯通视频、编辑与音效",
+    "shortLabel": "Movie Gen",
+    "year": 2024,
+    "month": 10,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 2,
+    "authors": "Adam Polyak, Amit Zohar, Andrew Brown, Andros Tjandra, Animesh Sinha, Ann Lee, Apoorv Vyas, Bowen Shi, Chih-Yao Ma, Ching-Yao Chuang, et al.",
+    "org": "Meta AI (GenAI)",
+    "venue": "arXiv 2024",
+    "summary": "系统公开 30B 参数视频生成与 13B 参数音频生成流匹配 Transformer 家族全流程技术细节，支持 1080p 高清视频合成、指令式精准视频编辑、个性化人物一致性定制与同步环境配乐生成。",
+    "impact": "首次完整披露超大规模音视频生成基座的架构、数据与训练配方，加速行业对标演进",
+    "tags": [
+      "视频基础模型",
+      "视频编辑",
+      "音画同步"
+    ],
+    "url": "https://arxiv.org/abs/2410.13720",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2410.13720",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "sora-2024",
+      "flow-matching-2023"
+    ]
+  },
+  {
+    "id": "genie2-2024",
+    "title": "Genie 2: A large-scale foundation world model",
+    "titleZh": "Genie 2：单图生成可玩 3D 交互世界并保持跨视角持久记忆",
+    "shortLabel": "Genie 2",
+    "year": 2024,
+    "month": 12,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 2,
+    "authors": "Jack Parker-Holder, Philip Ball, Jake Bruce, Tim Rocktäschel, et al. (Google DeepMind)",
+    "org": "Google DeepMind",
+    "venue": "Google DeepMind Technical Blog 2024",
+    "summary": "基于大规模视频训练的自回归潜在扩散世界模型，仅凭单张概念图即可生成丰富多样的 3D 可游玩交互环境，响应键鼠动作长达一分钟，并涌现物体恒常性、重力物理、水体烟雾与 NPC 交互能力。",
+    "impact": "将交互世界模型从 2D 平台跨越至开放 3D 仿真，为通用具身智能体提供无限虚拟考场",
+    "tags": [
+      "3D世界模型",
+      "动作可控",
+      "具身仿真"
+    ],
+    "url": "https://deepmind.google/discover/blog/genie-2-a-large-scale-foundation-world-model/",
+    "links": [
+      {
+        "label": "DeepMind 官方博客",
+        "url": "https://deepmind.google/discover/blog/genie-2-a-large-scale-foundation-world-model/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "genie-2024"
+    ]
+  },
+  {
+    "id": "wan21-2025",
+    "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
+    "titleZh": "Wan 2.1：开源时空 DiT 刷新消费级视频生成标杆",
+    "shortLabel": "Wan 2.1",
+    "year": 2025,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 2,
+    "authors": "Wan Team (Ang Wang, Baole Ai, Bin Wen, Chaojie Mao, Chen-Wei Xie, Di Chen, Feiwu Yu, Haiming Zhao, et al.)",
+    "org": "Alibaba Group (Wan Team)",
+    "venue": "arXiv 2025",
+    "summary": "推出基于 3D 因果时空变分自编码器 Wan-VAE 与流匹配 DiT 的开源视频基础模型套件，14B 旗舰在复杂运动物理与中英文视觉文字生成上全面领跑，1.3B 版本仅需 8.2 GB 显存即可在消费级显卡本地运行。",
+    "impact": "显著拉平开源与闭源视频生成代差，成为全球最活跃的开源视频生成与二次开发生态底座",
+    "tags": [
+      "开源视频模型",
+      "Wan-VAE",
+      "消费级部署"
+    ],
+    "url": "https://arxiv.org/abs/2503.20314",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2503.20314",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码库",
+        "url": "https://github.com/Wan-Video/Wan2.1",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "dit-2022",
+      "flow-matching-2023",
+      "movie-gen-2024"
+    ]
+  },
+  {
+    "id": "flux-kontext-2025",
+    "title": "FLUX.1 Kontext: Flow Matching for In-Context Image Generation and Editing in Latent Space",
+    "titleZh": "FLUX.1 Kontext：潜空间上下文流匹配统一图像生成与多轮编辑",
+    "shortLabel": "FLUX.1 Kontext",
+    "year": 2025,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 3,
+    "authors": "Stephen Batifol, Andreas Blattmann, Frederic Boesel, Saksham Consul, Cyril Diagne, Tim Dockhorn, Jack English, Zion English, Patrick Esser, Sumith Kulal, et al.",
+    "org": "Black Forest Labs",
+    "venue": "arXiv 2025",
+    "summary": "将文本与参考图像词元在潜空间统一序列拼接，基于流匹配 Transformer 实现文生图与指令式上下文图像编辑大一统，在多轮迭代修改中保持角色外观、光照与场景一致性，同时支持极速推理。",
+    "impact": "引领图像生成模型从单次静态出图全面演进为一致性上下文交互编辑范式",
+    "tags": [
+      "上下文编辑",
+      "流匹配",
+      "角色一致性"
+    ],
+    "url": "https://arxiv.org/abs/2506.15742",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2506.15742",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "sd3-2024",
+      "flow-matching-2023"
+    ]
+  },
+  {
+    "id": "genie3-2025",
+    "title": "Genie 3: A new frontier for world models",
+    "titleZh": "Genie 3：720p 24fps 实时交互通用世界模型",
+    "shortLabel": "Genie 3",
+    "year": 2025,
+    "month": 8,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 1,
+    "authors": "Philip J. Ball, Jack Parker-Holder, Tim Rocktäschel, et al. (Google DeepMind)",
+    "org": "Google DeepMind",
+    "venue": "Google DeepMind Technical Blog 2025",
+    "summary": "首次实现由文本实时生成 720p、24fps 持续数分钟高度物理一致的交互虚拟世界，支持分钟级视觉空间记忆与运行中“可提示世界事件”动态改变天气、物体与剧情。",
+    "impact": "标志实时神经世界仿真跨越可用性临界点，为通用具身智能与虚拟世界引擎铺平道路",
+    "tags": [
+      "实时世界模型",
+      "可提示事件",
+      "长期空间记忆"
+    ],
+    "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+    "links": [
+      {
+        "label": "DeepMind 官方博客",
+        "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "genie2-2024"
+    ]
+  },
+  {
+    "id": "veo3-reasoning-2025",
+    "title": "Video models are zero-shot learners and reasoners",
+    "titleZh": "Veo 3 零样本推理：帧链揭示视频模型视觉推理涌现",
+    "shortLabel": "Veo 3 零样本推理",
+    "year": 2025,
+    "month": 9,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 3,
+    "authors": "Thaddäus Wiedemer, Yuxuan Li, Paul Vicol, Shixiang Shane Gu, Nick Matarese, Kevin Swersky, Been Kim, Priyank Jaini, Robert Geirhos",
+    "org": "Google DeepMind",
+    "venue": "arXiv 2025",
+    "summary": "系统评测 Veo 3 等音视频基础模型，证明大规模视频生成无需任务微调即可通过“帧链 (Chain-of-Frames)”涌现分割、边缘提取、物理直觉、迷宫路径规划与视觉类比等通用零样本推理能力。",
+    "impact": "首次从实证层面揭示视频模型正成为视觉领域类似 LLM 思维链的通用推理基座",
+    "tags": [
+      "Veo 3",
+      "帧链推理",
+      "零样本视觉"
+    ],
+    "url": "https://arxiv.org/abs/2509.20328",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2509.20328",
+        "type": "paper"
+      },
+      {
+        "label": "Google Veo 官网",
+        "url": "https://deepmind.google/models/veo/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "sora-2024",
+      "genie2-2024"
+    ]
+  },
+  {
+    "id": "sora2-2025",
+    "title": "Sora 2 is here",
+    "titleZh": "Sora 2：原生音画同步与强物理规律升级视频世界模拟体验",
+    "shortLabel": "Sora 2",
+    "year": 2025,
+    "month": 9,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 3,
+    "authors": "OpenAI Sora Team",
+    "org": "OpenAI",
+    "venue": "OpenAI Research Release 2025",
+    "summary": "在前代基础上大幅提升刚体碰撞、动量守恒与失败物理结果的真实模拟能力，原生融合同步人声对白、环境音效与多镜头叙事可控性，并推出可授权人物形象置入的交互式创作生态。",
+    "impact": "加速视频生成从“无声视觉片段”全面迈向原生音画一体化叙事与物理模拟阶段",
+    "tags": [
+      "原生音画同步",
+      "物理模拟",
+      "多镜头叙事"
+    ],
+    "url": "https://openai.com/index/sora-2/",
+    "links": [
+      {
+        "label": "OpenAI 官方发布",
+        "url": "https://openai.com/index/sora-2/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "sora-2024",
+      "movie-gen-2024"
+    ]
+  },
+  {
+    "id": "world-labs-marble-2025",
+    "title": "Marble: A Multimodal World Model",
+    "titleZh": "Marble：多模态生成可编辑持久 3D 空间世界",
+    "shortLabel": "Marble 3D世界",
+    "year": 2025,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 3,
+    "authors": "World Labs Team (Fei-Fei Li, Justin Johnson, Christoph Lassner, Ben Mildenhall, et al.)",
+    "org": "World Labs",
+    "venue": "World Labs Technical Release 2025",
+    "summary": "突破 2D 视频模型视角切换易漂移的几何局限，将文本、单/多图、视频与粗粒度 3D 布局统一生成持久连贯的可探索 3D 场景，支持局部编辑、世界拼接与高斯泼溅及三角网格资产导出。",
+    "impact": "开辟面向空间智能与游戏/机器人管线的显式持久 3D 世界生成商业新范式",
+    "tags": [
+      "空间智能",
+      "持久3D世界",
+      "高斯泼溅导出"
+    ],
+    "url": "https://worldlabs.ai/blog/marble-world-model",
+    "links": [
+      {
+        "label": "World Labs 官方博客",
+        "url": "https://worldlabs.ai/blog/marble-world-model",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "genie2-2024",
+      "sora-2024"
+    ]
+  },
+  {
+    "id": "seedance15-2025",
+    "title": "Seedance 1.5 pro: A Native Audio-Visual Joint Generation Foundation Model",
+    "titleZh": "Seedance 1.5 pro：双分支 DiT 原生音画联合生成",
+    "shortLabel": "Seedance 1.5",
+    "year": 2025,
+    "month": 12,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 3,
+    "authors": "ByteDance Seed Team (Heyi Chen, Siyan Chen, Xin Chen, Yan-Fei Chen, Ying Chen, Zhuo Chen, et al.)",
+    "org": "ByteDance Seed",
+    "venue": "arXiv 2025",
+    "summary": "提出原生音视频联合生成双分支扩散 Transformer 架构，配合跨模态联合注意模块、音画联合多阶段强化学习与蒸馏加速，实现多语言与方言毫秒级口型同步、逼真拟音音效及电影级运镜调度。",
+    "impact": "公开原生音画联合生成基础模型的核心架构与 RLHF 训练方案，树立影视级音画生成新标杆",
+    "tags": [
+      "音画联合生成",
+      "精准口型同步",
+      "双分支DiT"
+    ],
+    "url": "https://arxiv.org/abs/2512.13507",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2512.13507",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "wan21-2025",
+      "sora2-2025"
+    ]
+  }
+]

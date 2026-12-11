@@ -1,0 +1,5967 @@
+[
+  {
+    "id": "transformer-2017",
+    "title": "Attention Is All You Need",
+    "titleZh": "注意力机制即一切：Transformer 架构奠基",
+    "shortLabel": "Transformer",
+    "year": 2017,
+    "month": 6,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 1,
+    "authors": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, et al.",
+    "org": "Google Brain / Google Research",
+    "venue": "NeurIPS 2017",
+    "summary": "提出完全基于多头自注意力机制的 Transformer 架构，彻底摒弃循环与卷积结构，实现序列建模的高度并行化与长程依赖捕捉，成为现代大语言模型与多模态基础模型的统一底层架构。",
+    "impact": "奠定现代生成式 AI 统一架构范式，引爆大模型时代",
+    "tags": [
+      "Self-Attention",
+      "架构范式",
+      "序列建模"
+    ],
+    "url": "https://arxiv.org/abs/1706.03762",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1706.03762",
+        "type": "paper"
+      },
+      {
+        "label": "NeurIPS 2017",
+        "url": "https://papers.neurips.cc/paper/7181-attention-is-all-you-need.pdf",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "resnet-2015"
+    ],
+    "award": "现代大模型统一底座 · 引用超 15 万次"
+  },
+  {
+    "id": "roformer-2021",
+    "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+    "titleZh": "旋转位置编码 RoPE：大模型位置建模标准",
+    "shortLabel": "RoFormer / RoPE",
+    "year": 2021,
+    "month": 4,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "authors": "Jianlin Su, Yu Lu, Shengfeng Pan, Ahmed Murtadha, Bo Wen, Yunfeng Liu",
+    "org": "Zhuiyi Technology",
+    "venue": "Neurocomputing 2024 / arXiv 2021",
+    "summary": "提出旋转位置编码（RoPE），通过复数旋转矩阵将绝对位置编码转化为内积中的相对位置依赖，兼顾灵活序列长度外推性与随距离自然衰减的注意力特性，成为主流大语言模型的标准位置编码方案。",
+    "impact": "成为 LLaMA、Qwen 等几乎所有现代 LLM 的标配位置编码",
+    "tags": [
+      "RoPE",
+      "位置编码",
+      "长上下文"
+    ],
+    "url": "https://arxiv.org/abs/2104.09864",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2104.09864",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "flashattention-2022",
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "titleZh": "FlashAttention：IO 感知的高效精确注意力算子",
+    "shortLabel": "FlashAttention",
+    "year": 2022,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "authors": "Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré",
+    "org": "Stanford University / University at Buffalo",
+    "venue": "NeurIPS 2022",
+    "summary": "从 GPU 显存层级（HBM 与片上 SRAM）带宽瓶颈出发，利用分块计算与在线 Softmax 重计算实现零近似误差的精确注意力，将显存复杂度由二次降至线性并大幅提升训练与推理吞吐。",
+    "impact": "彻底解除自注意力显存墙，成为大模型系统底层必备算子",
+    "tags": [
+      "IO-Aware",
+      "系统优化",
+      "长序列"
+    ],
+    "url": "https://arxiv.org/abs/2205.14135",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2205.14135",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "ring-attention-2023",
+    "title": "Ring Attention with Blockwise Transformers for Near-Infinite Context",
+    "titleZh": "Ring Attention：多卡环形通信突破百万级上下文",
+    "shortLabel": "Ring Attention",
+    "year": 2023,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 3,
+    "authors": "Hao Liu, Matei Zaharia, Pieter Abbeel",
+    "org": "UC Berkeley",
+    "venue": "ICLR 2024",
+    "summary": "将超长序列分块分布于多张计算卡，在环形拓扑中同步传递键值块并与本地分块注意力计算完全重叠隐藏通信开销，使 Transformer 上下文长度可随设备数量近乎线性扩展至百万级 Token。",
+    "impact": "确立超长上下文分布式序列并行标准，支撑百万 Token 模型训练",
+    "tags": [
+      "序列并行",
+      "百万上下文",
+      "分布式训练"
+    ],
+    "url": "https://arxiv.org/abs/2310.01889",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2310.01889",
+        "type": "paper"
+      },
+      {
+        "label": "ICLR 2024",
+        "url": "https://openreview.net/forum?id=WsRHpHH4s0",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "flashattention-2022"
+    ]
+  },
+  {
+    "id": "mamba-2023",
+    "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+    "titleZh": "Mamba：选择性状态空间模型挑战注意力霸权",
+    "shortLabel": "Mamba 状态空间",
+    "year": 2023,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "authors": "Albert Gu, Tri Dao",
+    "org": "Carnegie Mellon University / Princeton University",
+    "venue": "COLM 2024 / arXiv 2023",
+    "summary": "提出输入依赖的选择性状态空间机制（SSM），使模型可动态筛选或遗忘上下文信息，并结合硬件感知并行扫描算法实现线性时间复杂度与 5 倍推理吞吐，成为 Transformer 最具代表性的后继架构路线。",
+    "impact": "引领线性序列建模与混合注意力架构复兴，拓展长序列效率边界",
+    "tags": [
+      "SSM",
+      "线性复杂度",
+      "非Transformer架构"
+    ],
+    "url": "https://arxiv.org/abs/2312.00752",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2312.00752",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/state-spaces/mamba",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "flashattention-2022"
+    ]
+  },
+  {
+    "id": "mixtral-2024",
+    "title": "Mixtral of Experts",
+    "titleZh": "Mixtral 8x7B：稀疏混合专家开源架构里程碑",
+    "shortLabel": "Mixtral 8x7B",
+    "year": 2024,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "authors": "Albert Q. Jiang, Alexandre Sablayrolles, Antoine Roux, Arthur Mensch, et al.",
+    "org": "Mistral AI",
+    "venue": "arXiv 2024",
+    "summary": "开源稀疏混合专家模型 Mixtral 8x7B，每层由路由器为每个 Token 动态激活 8 个前馈专家中的 2 个，仅以 13B 激活参数便在推理、代码与多语言基准上超越 70B 稠密模型，验证 MoE 高性价比范式。",
+    "impact": "推动开源大模型全面迈入稀疏 MoE 时代，重塑算力效率比",
+    "tags": [
+      "MoE",
+      "稀疏激活",
+      "开源模型"
+    ],
+    "url": "https://arxiv.org/abs/2401.04088",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2401.04088",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "llama-2023"
+    ]
+  },
+  {
+    "id": "deepseek-v3-2024",
+    "title": "DeepSeek-V3 Technical Report",
+    "titleZh": "DeepSeek-V3：MLA、细粒度 MoE 与 FP8 训练范式",
+    "shortLabel": "DeepSeek-V3",
+    "year": 2024,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "authors": "DeepSeek-AI",
+    "org": "DeepSeek-AI",
+    "venue": "arXiv 2024",
+    "summary": "推出 671B 总参、37B 激活的开源 MoE 大模型，集成 MLA 压缩 KV Cache、无辅助损失均衡、多 Token 预测与原生 FP8 训练，仅耗 278.8 万 GPU 小时即逼近闭源旗舰。",
+    "impact": "以极致架构与系统协同大幅拉低前沿大模型训练门槛，震撼全球产业",
+    "tags": [
+      "MLA",
+      "细粒度MoE",
+      "FP8训练"
+    ],
+    "url": "https://arxiv.org/abs/2412.19437",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2412.19437",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "roformer-2021",
+      "mixtral-2024",
+      "llama3-2024"
+    ]
+  },
+  {
+    "id": "titans-2025",
+    "title": "Titans: Learning to Memorize at Test Time",
+    "titleZh": "Titans：测试时神经长期记忆架构",
+    "shortLabel": "Titans 神经记忆",
+    "year": 2025,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 3,
+    "authors": "Ali Behrouz, Peilin Zhong, Vahab Mirrokni",
+    "org": "Google Research",
+    "venue": "arXiv 2025",
+    "summary": "将注意力视为短期工作记忆，并引入可在推理阶段基于输入“惊奇度”梯度在线更新权重的深度神经长期记忆模块，实现高效并行训练与超 200 万上下文窗口扩展，探索超越静态权重的新一代记忆架构。",
+    "impact": "开创测试时参数化记忆与注意力融合范式，突破超长上下文瓶颈",
+    "tags": [
+      "测试时记忆",
+      "神经记忆",
+      "超长上下文"
+    ],
+    "url": "https://arxiv.org/abs/2501.00663",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2501.00663",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "mamba-2023"
+    ]
+  },
+  {
+    "id": "flashattention4-2026",
+    "title": "FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling",
+    "titleZh": "FlashAttention-4：Blackwell 非对称算子协同",
+    "shortLabel": "FlashAttention-4",
+    "year": 2026,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 3,
+    "authors": "Ted Zadouri, Markus Hoehnerbach, Jay Shah, Timmy Liu, Vijay Thakkar, Tri Dao",
+    "org": "Princeton University / Together AI / NVIDIA / Meta",
+    "venue": "MLSys 2026",
+    "summary": "针对 Blackwell GPU 矩阵算力倍增但指数单元与带宽滞后的瓶颈，设计全异步流水线、软件模拟指数与条件重缩放，并以 CuTe-DSL 在 B200 实测达 1613 TFLOPs/s。",
+    "impact": "确立下一代 Blackwell 架构大模型注意力算子标杆，引领软硬协同",
+    "tags": [
+      "FlashAttention",
+      "Blackwell",
+      "内核协同设计"
+    ],
+    "url": "https://arxiv.org/abs/2603.05451",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2603.05451",
+        "type": "paper"
+      },
+      {
+        "label": "MLSys 2026",
+        "url": "https://proceedings.mlsys.org/paper_files/paper/2026/file/ae8b0b5838ba510daff1198474e7b984-Paper-Conference.pdf",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "flashattention-2022"
+    ]
+  },
+  {
+    "id": "word2vec-2013",
+    "title": "Efficient Estimation of Word Representations in Vector Space",
+    "titleZh": "Word2Vec：分布式词向量表征学习奠基",
+    "shortLabel": "Word2Vec 词向量",
+    "year": 2013,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "authors": "Tomas Mikolov, Kai Chen, Greg Corrado, Jeffrey Dean",
+    "org": "Google",
+    "venue": "ICLR 2013 Workshop",
+    "summary": "提出 CBOW 与 Skip-gram 两种极简高效的浅层神经网络架构，在数十亿词规模语料上无监督学习稠密词向量，首次大规模展现语义空间的线性类比运算特性，开启自然语言表征学习浪潮。",
+    "impact": "奠定自然语言稠密向量表征基石，推动 NLP 迈向深度学习",
+    "tags": [
+      "词嵌入",
+      "表征学习",
+      "无监督预训练"
+    ],
+    "url": "https://arxiv.org/abs/1301.3781",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1301.3781",
+        "type": "paper"
+      }
+    ],
+    "parents": [],
+    "award": "NeurIPS 2023 时间检验奖 (Test of Time)"
+  },
+  {
+    "id": "bert-2018",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "titleZh": "BERT：深度双向预训练开启 NLP 迁移学习时代",
+    "shortLabel": "BERT 双向预训练",
+    "year": 2018,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 1,
+    "authors": "Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova",
+    "org": "Google AI Language",
+    "venue": "NAACL 2019",
+    "summary": "创新提出掩码语言建模（MLM）与下一句预测任务，在大规模无标注语料上预训练深度双向 Transformer 编码器，仅需少量微调即横扫 11 项自然语言理解基准，确立“预训练+微调”范式。",
+    "impact": "引爆预训练语言模型浪潮，彻底改写自然语言理解研究范式",
+    "tags": [
+      "预训练微调",
+      "掩码语言模型",
+      "双向编码"
+    ],
+    "url": "https://arxiv.org/abs/1810.04805",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1810.04805",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "word2vec-2013",
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "scaling-laws-2020",
+    "title": "Scaling Laws for Neural Language Models",
+    "titleZh": "神经语言模型扩展定律：揭示算力、数据与参数幂律",
+    "shortLabel": "Scaling Laws",
+    "year": 2020,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 1,
+    "authors": "Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, et al.",
+    "org": "OpenAI / Johns Hopkins University",
+    "venue": "arXiv 2020",
+    "summary": "系统量化交叉熵损失与模型参数量、数据集规模及训练算力之间跨越七个数量级的平滑幂律关系，证明持续扩大规模可带来可预测的性能跃升，为千亿级大模型算力投资提供定量理论指南。",
+    "impact": "确立大模型时代第一性原理，驱动全球基础模型规模化竞赛",
+    "tags": [
+      "扩展定律",
+      "幂律关系",
+      "算力缩放"
+    ],
+    "url": "https://arxiv.org/abs/2001.08361",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2001.08361",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "bert-2018"
+    ]
+  },
+  {
+    "id": "gpt3-2020",
+    "title": "Language Models are Few-Shot Learners",
+    "titleZh": "GPT-3：1750 亿参数涌现上下文少样本学习",
+    "shortLabel": "GPT-3 175B",
+    "year": 2020,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 1,
+    "authors": "Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, et al.",
+    "org": "OpenAI",
+    "venue": "NeurIPS 2020",
+    "summary": "将自回归语言模型扩展至 1750 亿参数，首次展示无需梯度更新、仅凭提示词与少量示例即可泛化解决多样任务的上下文学习（In-Context Learning）涌现能力，确立生成式通用基座路线。",
+    "impact": "验证暴力缩放与上下文学习威力，开启通用大模型时代",
+    "tags": [
+      "上下文学习",
+      "少样本学习",
+      "能力涌现"
+    ],
+    "url": "https://arxiv.org/abs/2005.14165",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2005.14165",
+        "type": "paper"
+      },
+      {
+        "label": "NeurIPS 2020",
+        "url": "https://papers.nips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "scaling-laws-2020"
+    ]
+  },
+  {
+    "id": "chinchilla-2022",
+    "title": "Training Compute-Optimal Large Language Models",
+    "titleZh": "Chinchilla 定律：算力最优预训练的数据与参数配比",
+    "shortLabel": "Chinchilla 定律",
+    "year": 2022,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "authors": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, et al.",
+    "org": "DeepMind",
+    "venue": "NeurIPS 2022",
+    "summary": "通过训练超 400 个不同尺度模型修正早期扩展律，指出既有大模型普遍训练不足，参数与训练 Token 应等比例缩放（约每参数 20 Token），70B 模型即全面超越 280B 基线。",
+    "impact": "重构大模型预训练算力分配准则，催生高质量海量数据缩放浪潮",
+    "tags": [
+      "算力最优",
+      "数据缩放",
+      "预训练准则"
+    ],
+    "url": "https://arxiv.org/abs/2203.15556",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2203.15556",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "scaling-laws-2020",
+      "gpt3-2020"
+    ]
+  },
+  {
+    "id": "llama-2023",
+    "title": "LLaMA: Open and Efficient Foundation Language Models",
+    "titleZh": "LLaMA：高效公开权重引爆开源大模型生态",
+    "shortLabel": "LLaMA 开源基座",
+    "year": 2023,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "authors": "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, et al.",
+    "org": "Meta AI",
+    "venue": "arXiv 2023",
+    "summary": "采用公开语料进行万亿级 Token 充分预训练，结合 RMSNorm、SwiGLU 与 RoPE 架构改良，使 13B 参数模型即可在多数基准超越 175B 的 GPT-3，证明小模型过训练在推理成本上的巨大优势。",
+    "impact": "点燃全球开源大模型生态爆发，确立现代开源 LLM 架构模板",
+    "tags": [
+      "开源权重",
+      "推理最优",
+      "架构标准"
+    ],
+    "url": "https://arxiv.org/abs/2302.13971",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2302.13971",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "roformer-2021",
+      "chinchilla-2022"
+    ]
+  },
+  {
+    "id": "gpt4-2023",
+    "title": "GPT-4 Technical Report",
+    "titleZh": "GPT-4 技术报告：跨模态通用智能与可预测缩放",
+    "shortLabel": "GPT-4 技术报告",
+    "year": 2023,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 1,
+    "authors": "OpenAI",
+    "org": "OpenAI",
+    "venue": "arXiv 2023",
+    "summary": "发布支持图文多模态输入的大规模基础模型 GPT-4，在律师资格考试等人类专业评测中跻身前 10%，并展示基于千分之一算力小模型即可精准预测最终性能的可预测缩放基础设施与系统化安全对齐。",
+    "impact": "树立通用人工智能能力里程碑，开启各行业大模型原生应用潮",
+    "tags": [
+      "通用基础模型",
+      "可预测缩放",
+      "多模态理解"
+    ],
+    "url": "https://arxiv.org/abs/2303.08774",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2303.08774",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gpt3-2020",
+      "scaling-laws-2020",
+      "instructgpt-2022"
+    ]
+  },
+  {
+    "id": "llama3-2024",
+    "title": "The Llama 3 Herd of Models",
+    "titleZh": "Llama 3 族群：15 万亿 Token 预训练追平闭源旗舰",
+    "shortLabel": "Llama 3 405B",
+    "year": 2024,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "authors": "Llama Team, AI @ Meta",
+    "org": "Meta AI",
+    "venue": "arXiv 2024",
+    "summary": "详尽公开 8B 至 405B 稠密基础模型的全栈工程细节，在 15 万亿高质量多语言 Token 上训练并原生支持 128K 上下文、代码与工具调用，成为首个在综合能力上与顶级闭源旗舰正面对标的开源权重模型。",
+    "impact": "将开源基座模型推至前沿闭源水准，成为学术与工业界工程教科书",
+    "tags": [
+      "15T预训练",
+      "405B稠密",
+      "全栈工程"
+    ],
+    "url": "https://arxiv.org/abs/2407.21783",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2407.21783",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "llama-2023",
+      "gpt4-2023",
+      "dpo-2023"
+    ]
+  },
+  {
+    "id": "qwen3-2025",
+    "title": "Qwen3 Technical Report",
+    "titleZh": "Qwen3：全谱系开源与统一思考/非思考双模范式",
+    "shortLabel": "Qwen3 混合思考",
+    "year": 2025,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 3,
+    "authors": "An Yang, Anfeng Li, Baosong Yang, Beichen Zhang, et al.",
+    "org": "Alibaba Qwen Team",
+    "venue": "arXiv 2025",
+    "summary": "发布覆盖 0.6B 至 235B 稠密与 MoE 的 Apache 2.0 开源模型家族，在 36 万亿多语言语料上预训练，首创在单一模型内融合深度思考与快速对话双模式及可控思考预算，并覆盖 119 种语言与方言。",
+    "impact": "引领开源大模型走向思考与对话一体化及跨语种全尺寸普惠",
+    "tags": [
+      "混合思考",
+      "思考预算",
+      "全尺寸开源"
+    ],
+    "url": "https://arxiv.org/abs/2505.09388",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2505.09388",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "llama3-2024",
+      "deepseek-v3-2024",
+      "deepseek-r1-2025"
+    ]
+  },
+  {
+    "id": "ppo-2017",
+    "title": "Proximal Policy Optimization Algorithms",
+    "titleZh": "近端策略优化 PPO：稳定高效的强化学习基石",
+    "shortLabel": "PPO 策略优化",
+    "year": 2017,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "authors": "John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, Oleg Klimov",
+    "org": "OpenAI",
+    "venue": "arXiv 2017",
+    "summary": "提出基于概率比裁剪目标函数的近端策略优化算法（PPO），以极简的一阶优化替代复杂的信赖域约束，在采样效率、训练稳定性与实现简洁性间取得绝佳平衡，后来成为 RLHF 对齐的核心优化引擎。",
+    "impact": "成为深度强化学习与大模型 RLHF 对齐时代最通用的策略优化算法",
+    "tags": [
+      "强化学习",
+      "策略梯度",
+      "裁剪目标"
+    ],
+    "url": "https://arxiv.org/abs/1707.06347",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1707.06347",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "flan-2021",
+    "title": "Finetuned Language Models Are Zero-Shot Learners",
+    "titleZh": "FLAN 指令微调：解锁语言模型零样本跨任务泛化",
+    "shortLabel": "FLAN 指令微调",
+    "year": 2021,
+    "month": 9,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "authors": "Jason Wei, Maarten Bosma, Vincent Y. Zhao, Kelvin Guu, et al.",
+    "org": "Google Research",
+    "venue": "ICLR 2022",
+    "summary": "将 60 余类自然语言处理数据集改写为自然语言指令模板并对 137B 语言模型进行多任务指令微调（Instruction Tuning），大幅提升模型在未见新任务上的零样本泛化能力，证明指令微调的关键价值。",
+    "impact": "确立指令微调（SFT）作为大模型后训练核心环节的范式地位",
+    "tags": [
+      "指令微调",
+      "零样本泛化",
+      "后训练"
+    ],
+    "url": "https://arxiv.org/abs/2109.01652",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2109.01652",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gpt3-2020"
+    ]
+  },
+  {
+    "id": "instructgpt-2022",
+    "title": "Training language models to follow instructions with human feedback",
+    "titleZh": "InstructGPT：RLHF 三阶段对齐范式催生 ChatGPT",
+    "shortLabel": "InstructGPT / RLHF",
+    "year": 2022,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 1,
+    "authors": "Long Ouyang, Jeff Wu, Xu Jiang, Diogo Almeida, et al.",
+    "org": "OpenAI",
+    "venue": "NeurIPS 2022",
+    "summary": "提出“有监督指令微调 + 人类偏好奖励建模 + PPO 强化学习”的完整 RLHF 对齐管线，使 1.3B 参数模型的输出在人类偏好评估中全面胜过 175B 的原生 GPT-3，并显著降低幻觉与有害内容生成。",
+    "impact": "确立人类意图对齐标准流程，奠定 ChatGPT 爆发技术底座",
+    "tags": [
+      "RLHF",
+      "人类对齐",
+      "奖励模型"
+    ],
+    "url": "https://arxiv.org/abs/2203.02155",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2203.02155",
+        "type": "paper"
+      },
+      {
+        "label": "NeurIPS 2022",
+        "url": "https://proceedings.neurips.cc/paper/2022/hash/b1efde53be364a73914f58805a001731-Abstract-Conference.html",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "gpt3-2020",
+      "ppo-2017",
+      "flan-2021"
+    ]
+  },
+  {
+    "id": "constitutional-ai-2022",
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "titleZh": "宪法 AI：以明确原则与 RLAIF 实现可扩展安全对齐",
+    "shortLabel": "Constitutional AI",
+    "year": 2022,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "authors": "Yuntao Bai, Saurav Kadavath, Sandipan Kundu, Amanda Askell, et al.",
+    "org": "Anthropic",
+    "venue": "arXiv 2022",
+    "summary": "提出基于显式文本“宪法”原则的自我批判修订与 AI 反馈强化学习（RLAIF）框架，无需海量人工有害性标注即可训练出既乐于助人又无害的对话助手，将安全准则由隐式标注转为透明可审计规范。",
+    "impact": "开创 RLAIF 与原则驱动对齐范式，成为 Claude 核心安全基石",
+    "tags": [
+      "RLAIF",
+      "宪法对齐",
+      "可扩展监督"
+    ],
+    "url": "https://arxiv.org/abs/2212.08073",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2212.08073",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "instructgpt-2022"
+    ]
+  },
+  {
+    "id": "dpo-2023",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "titleZh": "DPO 直接偏好优化：免奖励模型的简洁对齐革命",
+    "shortLabel": "DPO 偏好优化",
+    "year": 2023,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "authors": "Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, Chelsea Finn",
+    "org": "Stanford University",
+    "venue": "NeurIPS 2023",
+    "summary": "推导出 KL 约束下奖励函数与最优策略间的闭式映射，将复杂的 RLHF 双阶段奖励建模与强化学习采样化简为单一的二元交叉熵分类损失，极大降低偏好对齐的显存开销与超参调试门槛。",
+    "impact": "迅速普及离线偏好对齐，成为开源社区最广泛采用的后训练算法",
+    "tags": [
+      "DPO",
+      "离线对齐",
+      "无奖励模型"
+    ],
+    "url": "https://arxiv.org/abs/2305.18290",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2305.18290",
+        "type": "paper"
+      },
+      {
+        "label": "NeurIPS 2023",
+        "url": "https://papers.nips.cc/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "instructgpt-2022"
+    ]
+  },
+  {
+    "id": "deepseekmath-grpo-2024",
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "titleZh": "DeepSeekMath 与 GRPO：免价值网络的组相对策略优化",
+    "shortLabel": "GRPO / DeepSeekMath",
+    "year": 2024,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "authors": "Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, et al.",
+    "org": "DeepSeek-AI",
+    "venue": "arXiv 2024",
+    "summary": "在构建高质量数学预训练语料的同时提出组相对策略优化算法（GRPO），利用同一问题多条采样输出的组内均值与方差估算基线优势，彻底移除与策略同规模的价值网络，大幅节省大规模强化学习显存。",
+    "impact": "奠定大规模 RLVR 核心算法，直接支撑 DeepSeek-R1 突破",
+    "tags": [
+      "GRPO",
+      "无Critic",
+      "数学强化学习"
+    ],
+    "url": "https://arxiv.org/abs/2402.03300",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2402.03300",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ppo-2017",
+      "instructgpt-2022"
+    ]
+  },
+  {
+    "id": "deliberative-alignment-2024",
+    "title": "Deliberative Alignment: Reasoning Enables Safer Language Models",
+    "titleZh": "深思对齐：利用思维链推理显式遵循安全规范",
+    "shortLabel": "Deliberative Align",
+    "year": 2024,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 3,
+    "authors": "Melody Y. Guan, Manas Joglekar, Eric Wallace, Saachi Jain, et al.",
+    "org": "OpenAI",
+    "venue": "arXiv 2024",
+    "summary": "将测试时慢思考能力引入安全对齐，直接向模型教授显式安全政策文本并训练其在作答前于思维链中逐步对照推演，在不增加过度拒绝的前提下显著增强对复杂越狱与分布外风险的防御鲁棒性。",
+    "impact": "开创推理驱动安全对齐新范式，推进帕累托安全-有用边界",
+    "tags": [
+      "深思对齐",
+      "推理安全",
+      "抗越狱"
+    ],
+    "url": "https://arxiv.org/abs/2412.16339",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2412.16339",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "constitutional-ai-2022",
+      "openai-o1-2024"
+    ]
+  },
+  {
+    "id": "constitutional-classifiers-pp-2026",
+    "title": "Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks",
+    "titleZh": "Constitutional Classifiers++：高效抗越狱防线",
+    "shortLabel": "Constitutional Cls++",
+    "year": 2026,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 3,
+    "authors": "Hoagy Cunningham, Jerry Wei, Zihan Wang, Ethan Perez, Mrinank Sharma, et al.",
+    "org": "Anthropic",
+    "venue": "arXiv 2026",
+    "summary": "提出基于完整对话上下文的交互分类器、两阶段级联筛选与内部表征线性探针集成防御体系，将计算成本大幅降低 40 倍且线上误拒率压至 0.05%，在超 1700 小时红队攻防中成功抵御通用越狱攻击。",
+    "impact": "将前沿模型防越狱安全护栏推进至低开销生产级可用阶段",
+    "tags": [
+      "安全护栏",
+      "抗通用越狱",
+      "线性探针"
+    ],
+    "url": "https://arxiv.org/abs/2601.04603",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2601.04603",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "constitutional-ai-2022",
+      "deliberative-alignment-2024"
+    ]
+  },
+  {
+    "id": "cot-2022",
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "titleZh": "思维链提示 CoT：激发大语言模型多步推理潜能",
+    "shortLabel": "CoT 思维链",
+    "year": 2022,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 1,
+    "authors": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, et al.",
+    "org": "Google Research",
+    "venue": "NeurIPS 2022",
+    "summary": "发现通过在提示词中提供包含中间推理步骤的少量示范，可显著激发百亿级以上大语言模型在算术、常识与符号推理上的多步推演能力，在 GSM8K 等数学基准上实现跨越式精度提升。",
+    "impact": "开启大模型推理研究浪潮，奠定后续慢思考与测试时扩展的思想源头",
+    "tags": [
+      "思维链",
+      "多步推理",
+      "能力涌现"
+    ],
+    "url": "https://arxiv.org/abs/2201.11903",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2201.11903",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gpt3-2020"
+    ]
+  },
+  {
+    "id": "tot-2023",
+    "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+    "titleZh": "思维树 ToT：将启发式树搜索引入大模型推理",
+    "shortLabel": "ToT 思维树",
+    "year": 2023,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 2,
+    "authors": "Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Thomas L. Griffiths, Yuan Cao, Karthik Narasimhan",
+    "org": "Princeton University / Google DeepMind",
+    "venue": "NeurIPS 2023",
+    "summary": "将线性思维链拓展为可分支探索与回溯的树状推理结构，使模型能够自主生成候选思维步骤、自我评估中间状态并结合广度与深度优先搜索进行全局规划，大幅提升组合规划与创意写作表现。",
+    "impact": "打通符号搜索与神经网络推理，启发系统化测试时搜索范式",
+    "tags": [
+      "思维树",
+      "树搜索",
+      "慢思考"
+    ],
+    "url": "https://arxiv.org/abs/2305.10601",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2305.10601",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "cot-2022",
+      "gpt4-2023"
+    ]
+  },
+  {
+    "id": "prm-verify-2023",
+    "title": "Let's Verify Step by Step",
+    "titleZh": "过程奖励模型 PRM：逐步验证显著优于结果监督",
+    "shortLabel": "PRM 过程监督",
+    "year": 2023,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 2,
+    "authors": "Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, et al.",
+    "org": "OpenAI",
+    "venue": "ICLR 2024",
+    "summary": "在竞赛级 MATH 数据集上系统对比过程监督（PRM）与结果监督（ORM），开源 80 万步人工标注数据集 PRM800K，证明对推理每一步正确性提供细粒度反馈能大幅提升多步数学验证准确率与对齐可靠性。",
+    "impact": "奠定过程奖励验证与推理时重排序基石，成为推理扩展关键组件",
+    "tags": [
+      "PRM",
+      "过程监督",
+      "数学验证"
+    ],
+    "url": "https://arxiv.org/abs/2305.20050",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2305.20050",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "cot-2022",
+      "instructgpt-2022",
+      "gpt4-2023"
+    ]
+  },
+  {
+    "id": "test-time-compute-2024",
+    "title": "Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters",
+    "titleZh": "最优测试时计算扩展：推理算力可超越参数规模缩放",
+    "shortLabel": "Test-Time Scaling",
+    "year": 2024,
+    "month": 8,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 2,
+    "authors": "Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar",
+    "org": "UC Berkeley / Google DeepMind",
+    "venue": "ICLR 2025",
+    "summary": "系统研究基于过程验证器搜索与迭代自我修正的测试时计算分配策略，发现根据问题难度自适应调度推理算力，可使小模型在同等计算预算下击败参数量大 14 倍的模型，揭示“算力最优推理缩放律”。",
+    "impact": "定量确立测试时计算扩展律，推动 AI 算力重心向推理侧延伸",
+    "tags": [
+      "测试时计算",
+      "算力最优搜索",
+      "推理缩放律"
+    ],
+    "url": "https://arxiv.org/abs/2408.03314",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2408.03314",
+        "type": "paper"
+      },
+      {
+        "label": "ICLR 2025",
+        "url": "https://openreview.net/forum?id=4FWAwZtd2n",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "scaling-laws-2020",
+      "tot-2023",
+      "prm-verify-2023"
+    ]
+  },
+  {
+    "id": "openai-o1-2024",
+    "title": "OpenAI o1 System Card",
+    "titleZh": "OpenAI o1：大规模强化学习开启慢思考推理模型纪元",
+    "shortLabel": "OpenAI o1",
+    "year": 2024,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 1,
+    "authors": "OpenAI",
+    "org": "OpenAI",
+    "venue": "arXiv 2024",
+    "summary": "正式确立通过大规模强化学习内化长思维链的推理模型新范式，使模型学会在作答前自主规划、试错、反思与修正，在 AIME 数学竞赛、Codeforces 编程与博士级科学评测中实现代际跃升。",
+    "impact": "引爆全球推理大模型范式迁移，开启训练与推理双轴缩放新时代",
+    "tags": [
+      "推理模型",
+      "慢思考",
+      "长思维链RL"
+    ],
+    "url": "https://arxiv.org/abs/2412.16720",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2412.16720",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gpt4-2023",
+      "prm-verify-2023",
+      "test-time-compute-2024"
+    ]
+  },
+  {
+    "id": "deepseek-r1-2025",
+    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+    "titleZh": "DeepSeek-R1：纯强化学习激励推理涌现与开源普惠",
+    "shortLabel": "DeepSeek-R1",
+    "year": 2025,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 1,
+    "authors": "DeepSeek-AI",
+    "org": "DeepSeek-AI",
+    "venue": "Nature 2025 / arXiv 2025",
+    "summary": "首次通过 DeepSeek-R1-Zero 证明仅靠可验证结果奖励的纯强化学习（无需监督微调）即可自发涌现反思与回溯等高级推理行为，并经多阶段冷启动 RL 训练与蒸馏开源出比肩 o1 的全系列推理模型。",
+    "impact": "以开放 RLVR 路线登顶 Nature，彻底引爆开源推理模型浪潮",
+    "tags": [
+      "RLVR",
+      "纯强化学习",
+      "推理蒸馏"
+    ],
+    "url": "https://arxiv.org/abs/2501.12948",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2501.12948",
+        "type": "paper"
+      },
+      {
+        "label": "Nature 2025",
+        "url": "https://doi.org/10.1038/s41586-025-09422-z",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "deepseek-v3-2024",
+      "deepseekmath-grpo-2024",
+      "openai-o1-2024"
+    ]
+  },
+  {
+    "id": "s1-2025",
+    "title": "s1: Simple test-time scaling",
+    "titleZh": "s1 预算强制：千条精选样本复现可控测试时扩展",
+    "shortLabel": "s1 预算强制",
+    "year": 2025,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 3,
+    "authors": "Niklas Muennighoff, Zitong Yang, Weijia Shi, Xiang Lisa Li, Li Fei-Fei, Percy Liang, Tatsunori Hashimoto, et al.",
+    "org": "Stanford University / University of Washington",
+    "venue": "arXiv 2025",
+    "summary": "基于难度、多样性与质量筛选仅 1000 条推理轨迹微调 32B 模型，并提出“预算强制”解码控制——在模型欲结束思考时插入 Wait 促其复核，显著提升竞赛数学表现。",
+    "impact": "揭示极简数据筛选与推理预算控制威力，加速学术界测试时缩放研究",
+    "tags": [
+      "Budget Forcing",
+      "数据高效",
+      "测试时扩展"
+    ],
+    "url": "https://arxiv.org/abs/2501.19393",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2501.19393",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "test-time-compute-2024",
+      "openai-o1-2024"
+    ]
+  },
+  {
+    "id": "dapo-2025",
+    "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+    "titleZh": "DAPO：全开源大规模大模型强化学习算法与系统",
+    "shortLabel": "DAPO 开源RL",
+    "year": 2025,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 3,
+    "authors": "Qiying Yu, Zheng Zhang, Ruofei Zhu, Yufeng Yuan, et al.",
+    "org": "ByteDance Seed / Tsinghua AIR",
+    "venue": "NeurIPS 2025",
+    "summary": "针对推理 RL 的熵坍缩与长尾噪声，提出 Clip-Higher、动态采样、Token 级损失与过长奖励塑形四项技术，全开源代码与数据并在 32B 基座上高效超越 R1-Zero-32B。",
+    "impact": "破解前沿推理 RL 训练黑箱，成为开源社区大规模 RLVR 标准基线",
+    "tags": [
+      "DAPO",
+      "RLVR",
+      "开源RL系统"
+    ],
+    "url": "https://arxiv.org/abs/2503.14476",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2503.14476",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "deepseekmath-grpo-2024",
+      "deepseek-r1-2025"
+    ]
+  },
+  {
+    "id": "gspo-2025",
+    "title": "Group Sequence Policy Optimization",
+    "titleZh": "GSPO：序列级重要性采样攻克 MoE 大规模 RL 稳定性",
+    "shortLabel": "GSPO 序列RL",
+    "year": 2025,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 3,
+    "authors": "Chujie Zheng, Shixuan Liu, Mingze Li, Xiong-Hui Chen, Bowen Yu, et al.",
+    "org": "Alibaba Qwen Team",
+    "venue": "arXiv 2025",
+    "summary": "揭示 GRPO 的 Token 级重要性比率与序列级奖励错配在超长输出及稀疏 MoE 模型中易引发训练崩溃，提出基于序列似然定义的组序列策略优化（GSPO），大幅提升 MoE 推理强化学习的收敛稳定性与样本效率。",
+    "impact": "攻克 MoE 大模型 RLVR 稳定性难题，驱动新一代推理模型跃升",
+    "tags": [
+      "GSPO",
+      "MoE强化学习",
+      "训练稳定性"
+    ],
+    "url": "https://arxiv.org/abs/2507.18071",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2507.18071",
+        "type": "paper"
+      },
+      {
+        "label": "技术博客",
+        "url": "https://qwenlm.github.io/blog/gspo/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "deepseekmath-grpo-2024",
+      "dapo-2025",
+      "qwen3-2025"
+    ]
+  },
+  {
+    "id": "alexnet-2012",
+    "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+    "titleZh": "AlexNet：GPU 深度卷积网络引爆现代深度学习革命",
+    "shortLabel": "AlexNet CNN",
+    "year": 2012,
+    "month": 12,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 1,
+    "authors": "Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton",
+    "org": "University of Toronto",
+    "venue": "NeurIPS 2012",
+    "summary": "设计 8 层深度卷积网络，结合 ReLU 激活、Dropout 正则化、数据增强与双 GPU 并行训练，在 ImageNet 竞赛中将 Top-5 错误率骤降逾 10 个百分点，震动整个计算机界。",
+    "impact": "点燃现代深度学习革命第一把火，开启 GPU 驱动的 AI 十年爆发",
+    "tags": [
+      "CNN",
+      "GPU训练",
+      "深度学习起点"
+    ],
+    "url": "https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks",
+    "links": [
+      {
+        "label": "NeurIPS 2012",
+        "url": "https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks",
+        "type": "venue"
+      },
+      {
+        "label": "论文 PDF",
+        "url": "https://proceedings.neurips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf",
+        "type": "paper"
+      }
+    ],
+    "parents": [],
+    "award": "NeurIPS 2022 时间检验奖 (Test of Time)"
+  },
+  {
+    "id": "resnet-2015",
+    "title": "Deep Residual Learning for Image Recognition",
+    "titleZh": "ResNet 残差网络：恒等捷径突破百层深网退化瓶颈",
+    "shortLabel": "ResNet 残差网",
+    "year": 2015,
+    "month": 12,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 1,
+    "authors": "Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun",
+    "org": "Microsoft Research Asia",
+    "venue": "CVPR 2016",
+    "summary": "创新提出残差学习框架与跨层恒等跳跃连接，彻底化解极深神经网络的梯度消失与优化退化难题，成功训练超 152 层以至千层网络，在 ImageNet 上首次将识别错误率降至人类水平以下。",
+    "impact": "残差连接成为现代深度架构与 Transformer 的核心设计原语",
+    "tags": [
+      "残差连接",
+      "深度视觉骨干",
+      "CVPR最佳论文"
+    ],
+    "url": "https://arxiv.org/abs/1512.03385",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1512.03385",
+        "type": "paper"
+      },
+      {
+        "label": "CVPR 2016",
+        "url": "https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "alexnet-2012"
+    ],
+    "award": "CVPR 2016 最佳论文奖 (Best Paper)"
+  },
+  {
+    "id": "vit-2020",
+    "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+    "titleZh": "Vision Transformer (ViT)：统一视觉与语言架构",
+    "shortLabel": "ViT 视觉变换器",
+    "year": 2020,
+    "month": 10,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 1,
+    "authors": "Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov, Dirk Weissenborn, et al.",
+    "org": "Google Research, Brain Team",
+    "venue": "ICLR 2021",
+    "summary": "摒弃卷积归纳偏置，直接将图像切分为固定尺寸图块序列输入标准 Transformer 编码器，证明在大规模数据预训练下纯注意力架构不仅在视觉识别上全面超越 ResNet，更彻底打通视觉与语言底层架构。",
+    "impact": "打破卷积十年主导地位，实现视觉与语言基础架构的大一统",
+    "tags": [
+      "ViT",
+      "Patch嵌入",
+      "跨模态统一架构"
+    ],
+    "url": "https://arxiv.org/abs/2010.11929",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2010.11929",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "resnet-2015",
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "clip-2021",
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "titleZh": "CLIP：4 亿图文对对比学习打通视觉与自然语言空间",
+    "shortLabel": "CLIP 图文对比",
+    "year": 2021,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "mm-vlm",
+    "tier": 1,
+    "authors": "Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, et al.",
+    "org": "OpenAI",
+    "venue": "ICML 2021",
+    "summary": "在 4 亿互联网图文对上以对称对比学习联合训练图像与文本编码器，突破固定类别标签束缚，实现媲美有监督模型的零样本开放词汇识别，成为后续多模态理解与文生图模型不可或缺的视觉语义桥梁。",
+    "impact": "建立视觉-语言共享语义空间，成为 VLM 与扩散生成的核心编码器基石",
+    "tags": [
+      "对比学习",
+      "零样本视觉",
+      "图文对齐"
+    ],
+    "url": "https://arxiv.org/abs/2103.00020",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2103.00020",
+        "type": "paper"
+      },
+      {
+        "label": "ICML 2021",
+        "url": "https://proceedings.mlr.press/v139/radford21a/radford21a.pdf",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "vit-2020",
+      "gpt3-2020"
+    ]
+  },
+  {
+    "id": "flamingo-2022",
+    "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+    "titleZh": "Flamingo：桥接冻结视觉与语言模型的少样本多模态架构",
+    "shortLabel": "Flamingo VLM",
+    "year": 2022,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "mm-vlm",
+    "tier": 2,
+    "authors": "Jean-Baptiste Alayrac, Jeff Donahue, Pauline Luc, Antoine Miech, et al.",
+    "org": "DeepMind",
+    "venue": "NeurIPS 2022",
+    "summary": "提出 Perceiver Resampler 与门控交叉注意力桥接模块，将冻结的大规模预训练视觉编码器与 70B 语言模型无缝融合，支持任意交错图文与视频输入并展现出强大的多模态上下文少样本学习能力。",
+    "impact": "确立桥接预训练视觉编码器与大语言模型的现代 VLM 经典架构范式",
+    "tags": [
+      "交错图文",
+      "Perceiver",
+      "少样本VLM"
+    ],
+    "url": "https://arxiv.org/abs/2204.14198",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2204.14198",
+        "type": "paper"
+      },
+      {
+        "label": "NeurIPS 2022",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/960a172bc7fbf0177ccccbb411a7d800-Abstract-Conference.html",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "clip-2021",
+      "chinchilla-2022"
+    ]
+  },
+  {
+    "id": "llava-2023",
+    "title": "Visual Instruction Tuning",
+    "titleZh": "LLaVA 视觉指令微调：极简投影架构引爆开源多模态",
+    "shortLabel": "LLaVA 视觉指令",
+    "year": 2023,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "mm-vlm",
+    "tier": 2,
+    "authors": "Haotian Liu, Chunyuan Li, Qingyang Wu, Yong Jae Lee",
+    "org": "UW–Madison / Microsoft Research / Columbia University",
+    "venue": "NeurIPS 2023",
+    "summary": "仅用轻量线性投影层连接 CLIP 视觉编码器与开源大语言模型，并借助 GPT-4 构造高质量多模态视觉指令微调数据，以极低训练成本赋予开源模型流畅的视觉对话与复杂图像推理能力。",
+    "impact": "确立 ViT+投影层+LLM 极简开源 VLM 范式，引爆多模态生态",
+    "tags": [
+      "视觉指令微调",
+      "开源VLM",
+      "图文对齐"
+    ],
+    "url": "https://arxiv.org/abs/2304.08485",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2304.08485",
+        "type": "paper"
+      },
+      {
+        "label": "NeurIPS 2023",
+        "url": "https://papers.nips.cc/paper_files/paper/2023/hash/6dcf277ea32ce3288914faf369fe6de0-Abstract-Conference.html",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "clip-2021",
+      "llama-2023",
+      "flamingo-2022"
+    ]
+  },
+  {
+    "id": "chameleon-2024",
+    "title": "Chameleon: Mixed-Modal Early-Fusion Foundation Models",
+    "titleZh": "Chameleon：原生早期融合的统一图文理解与生成底座",
+    "shortLabel": "Chameleon 早期融合",
+    "year": 2024,
+    "month": 5,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "mm-vlm",
+    "tier": 3,
+    "authors": "Chameleon Team",
+    "org": "Meta FAIR",
+    "venue": "arXiv 2024",
+    "summary": "将图像与文本统一编码为离散 Token 序列并在单一 Transformer 中从零进行早期融合预训练，结合 QK-Norm 等架构稳定化改进，实现任意交错图文的理解与端到端生成，迈出原生多模态统一关键一步。",
+    "impact": "验证全模态早期融合统一 Token 建模，启发原生多模态模型",
+    "tags": [
+      "早期融合",
+      "统一Token",
+      "理解生成一体"
+    ],
+    "url": "https://arxiv.org/abs/2405.09818",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2405.09818",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/facebookresearch/chameleon",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "vit-2020",
+      "llava-2023"
+    ]
+  },
+  {
+    "id": "bagel-2025",
+    "title": "Emerging Properties in Unified Multimodal Pretraining",
+    "titleZh": "BAGEL：万亿级统一多模态预训练展现跨模态能力涌现",
+    "shortLabel": "BAGEL 统一多模态",
+    "year": 2025,
+    "month": 5,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "mm-vlm",
+    "tier": 3,
+    "authors": "Chaorui Deng, Deyao Zhu, Kunchang Li, Chenhui Gou, et al.",
+    "org": "ByteDance Seed",
+    "venue": "arXiv 2025",
+    "summary": "提出开源混合专家 Transformer 模型 BAGEL，在数万亿交错图文与视频 Token 上进行统一多模态预训练，集成视觉理解、扩散生成与自由形式图像编辑，首次系统揭示大规模统一多模态中的世界建模与跨视角涌现特性。",
+    "impact": "展现统一多模态预训练的涌现规律，成为开源理解生成一体标杆",
+    "tags": [
+      "统一多模态",
+      "理解与生成",
+      "能力涌现"
+    ],
+    "url": "https://arxiv.org/abs/2505.14683",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2505.14683",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/bytedance-seed/BAGEL",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "chameleon-2024",
+      "flow-matching-2023",
+      "llava-2023"
+    ]
+  },
+  {
+    "id": "qwen35-omni-2026",
+    "title": "Qwen3.5-Omni Technical Report",
+    "titleZh": "Qwen3.5-Omni：全模态混合注意力 MoE 与实时音视频交互",
+    "shortLabel": "Qwen3.5-Omni",
+    "year": 2026,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "mm-vlm",
+    "tier": 3,
+    "authors": "Qwen Team",
+    "org": "Alibaba Qwen Team",
+    "venue": "arXiv 2026",
+    "summary": "在超 1 亿小时音视频与图文数据上训练千亿级混合注意力 MoE 全模态模型，采用 Thinker-Talker 与 ARIA 动态对齐，支持 256K 上下文、10 小时音频理解及实时交互。",
+    "impact": "推动开源全模态模型迈向超长音视频理解与低延迟自然实时交互",
+    "tags": [
+      "全模态Omni",
+      "音视频理解",
+      "流式语音"
+    ],
+    "url": "https://arxiv.org/abs/2604.15804",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2604.15804",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "qwen3-2025",
+      "bagel-2025"
+    ]
+  },
+  {
+    "id": "gan-2014",
+    "title": "Generative Adversarial Nets",
+    "titleZh": "生成对抗网络 GAN：双人博弈开启深度图像生成时代",
+    "shortLabel": "GAN 对抗生成",
+    "year": 2014,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 1,
+    "authors": "Ian J. Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, Yoshua Bengio",
+    "org": "Université de Montréal",
+    "venue": "NeurIPS 2014",
+    "summary": "创新提出生成器与判别器极小极大博弈的对抗训练框架，无需显式似然估计即可直接学习复杂高维数据分布并合成逼真图像样本，深刻改变了深度生成建模的理论与实践格局。",
+    "impact": "开创深度生成式模型黄金十年，奠定现代视觉合成核心思想基石",
+    "tags": [
+      "GAN",
+      "对抗博弈",
+      "深度生成模型"
+    ],
+    "url": "https://arxiv.org/abs/1406.2661",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1406.2661",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alexnet-2012"
+    ],
+    "award": "NeurIPS 2024 时间检验奖 (Test of Time)"
+  },
+  {
+    "id": "ddpm-2020",
+    "title": "Denoising Diffusion Probabilistic Models",
+    "titleZh": "去噪扩散概率模型 DDPM：确立现代扩散生成范式",
+    "shortLabel": "DDPM 扩散模型",
+    "year": 2020,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 1,
+    "authors": "Jonathan Ho, Ajay Jain, Pieter Abbeel",
+    "org": "UC Berkeley",
+    "venue": "NeurIPS 2020",
+    "summary": "将非平衡热力学扩散过程与去噪得分匹配相统一，提出简洁稳定的噪声预测简化目标，在无对抗训练不稳定性的前提下实现媲美并随后超越 GAN 的高保真图像合成，正式引爆扩散模型革命。",
+    "impact": "确立扩散生成数学与工程主干，直接孕育图像、视频与分子生成浪潮",
+    "tags": [
+      "扩散模型",
+      "去噪生成",
+      "得分匹配"
+    ],
+    "url": "https://arxiv.org/abs/2006.11239",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2006.11239",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gan-2014",
+      "resnet-2015"
+    ]
+  },
+  {
+    "id": "ldm-2022",
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "titleZh": "潜在扩散模型 LDM：Stable Diffusion 普惠高分辨文生图",
+    "shortLabel": "Latent Diffusion",
+    "year": 2022,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "authors": "Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, Björn Ommer",
+    "org": "LMU Munich / Runway",
+    "venue": "CVPR 2022",
+    "summary": "将扩散去噪过程从高维像素空间迁至感知压缩自编码器的低维潜在空间，并引入交叉注意力条件注入机制，大幅削减算力与显存需求，催生开源现象级文生图基座 Stable Diffusion。",
+    "impact": "将高分辨图像生成带入消费级 GPU，引爆全球 AIGC 视觉创作生态",
+    "tags": [
+      "潜在扩散",
+      "Stable Diffusion",
+      "文生图"
+    ],
+    "url": "https://arxiv.org/abs/2112.10752",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2112.10752",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ddpm-2020",
+      "clip-2021"
+    ]
+  },
+  {
+    "id": "dit-2022",
+    "title": "Scalable Diffusion Models with Transformers",
+    "titleZh": "扩散变换器 DiT：Transformer 取代 U-Net 范式",
+    "shortLabel": "DiT 扩散变换器",
+    "year": 2022,
+    "month": 12,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "authors": "William Peebles, Saining Xie",
+    "org": "UC Berkeley / New York University",
+    "venue": "ICCV 2023",
+    "summary": "首次系统用基于潜在图块的纯 Transformer 骨干取代扩散模型传统的卷积 U-Net，揭示扩散生成质量与前向计算量（Gflops）间高度一致的扩展规律，成为 Sora 等新一代视频与图像大模型的统一架构底座。",
+    "impact": "完成视觉生成与大语言模型架构大合流，开启大规模视频生成扩展",
+    "tags": [
+      "DiT",
+      "视觉缩放律",
+      "生成骨干"
+    ],
+    "url": "https://arxiv.org/abs/2212.09748",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2212.09748",
+        "type": "paper"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://www.wpeebles.com/DiT.html",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "vit-2020",
+      "ldm-2022"
+    ]
+  },
+  {
+    "id": "flow-matching-2023",
+    "title": "Flow Matching for Generative Modeling",
+    "titleZh": "流匹配 Flow Matching：直线概率流重塑高效生成范式",
+    "shortLabel": "Flow Matching",
+    "year": 2023,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "authors": "Yaron Lipman, Ricky T. Q. Chen, Heli Ben-Hamu, Maximilian Nickel, Matt Le",
+    "org": "Meta AI / Weizmann Institute of Science",
+    "venue": "ICLR 2023",
+    "summary": "提出免模拟的连续归一化流训练框架（Flow Matching），通过直接回归最优传输条件速度场，使噪声到数据的生成轨迹更平直、训练更稳定且大幅减少采样步数，成为 SD3、FLUX 等现代生成模型的核心范式。",
+    "impact": "取代经典离散扩散成为新一代图像、视频与具身策略的主流生成目标",
+    "tags": [
+      "流匹配",
+      "最优传输",
+      "高效采样"
+    ],
+    "url": "https://arxiv.org/abs/2210.02747",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2210.02747",
+        "type": "paper"
+      },
+      {
+        "label": "ICLR 2023",
+        "url": "https://openreview.net/forum?id=PqvMRDCJT9t",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "ddpm-2020"
+    ]
+  },
+  {
+    "id": "sora-2024",
+    "title": "Video generation models as world simulators",
+    "titleZh": "Sora 技术报告：时空图块 DiT 将视频生成推向世界模拟",
+    "shortLabel": "Sora 世界模拟",
+    "year": 2024,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 2,
+    "authors": "Tim Brooks, Bill Peebles, Connor Holmes, Will DePue, et al.",
+    "org": "OpenAI",
+    "venue": "OpenAI Technical Report 2024",
+    "summary": "将视频与图像统一表示为时空压缩潜在图块（Spacetime Patches）并结合大规模 DiT 训练，首次生成长达一分钟、多镜头连贯且具三维一致性与基础物理交互的视频，提出“视频生成即世界模拟器”愿景。",
+    "impact": "引爆全球视频大模型与世界模型竞赛，重塑影视创作与物理仿真想象",
+    "tags": [
+      "时空图块",
+      "长视频生成",
+      "世界模拟器"
+    ],
+    "url": "https://openai.com/research/video-generation-models-as-world-simulators",
+    "links": [
+      {
+        "label": "OpenAI 技术报告",
+        "url": "https://openai.com/research/video-generation-models-as-world-simulators",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "dit-2022",
+      "ldm-2022"
+    ]
+  },
+  {
+    "id": "genie-2024",
+    "title": "Genie: Generative Interactive Environments",
+    "titleZh": "Genie：无监督学习可逐帧操控的交互式生成世界模型",
+    "shortLabel": "Genie 交互世界",
+    "year": 2024,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 3,
+    "authors": "Jake Bruce, Michael Dennis, Ashley Edwards, Jack Parker-Holder, et al.",
+    "org": "Google DeepMind",
+    "venue": "ICML 2024 Oral",
+    "summary": "仅从 20 万小时无动作标注的互联网游戏视频中自监督训练出 110 亿参数基础世界模型，借助潜在动作模型推断帧间控制语义，使单张图像即可实时生成可供人类或智能体逐帧交互的可玩虚拟环境。",
+    "impact": "确立“可交互动作条件世界模型”范式，为通用具身智能体提供无限训练场",
+    "tags": [
+      "交互世界模型",
+      "潜在动作",
+      "视频自监督"
+    ],
+    "url": "https://arxiv.org/abs/2402.15391",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2402.15391",
+        "type": "paper"
+      },
+      {
+        "label": "ICML 2024",
+        "url": "https://proceedings.mlr.press/v235/bruce24a.html",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "vit-2020",
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "cosmos-2025",
+    "title": "Cosmos World Foundation Model Platform for Physical AI",
+    "titleZh": "NVIDIA Cosmos：面向物理 AI 的开源世界基础模型平台",
+    "shortLabel": "Cosmos 世界模型",
+    "year": 2025,
+    "month": 1,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 3,
+    "authors": "Niket Agarwal, Arslan Ali, Maciej Bala, Yogesh Balaji, Ming-Yu Liu, et al.",
+    "org": "NVIDIA",
+    "venue": "arXiv 2025",
+    "summary": "开源覆盖视频数据清洗管线、高压缩视频分词器以及扩散与自回归双路线预训练世界基础模型（WFM）的完整平台，专为自动驾驶与机器人数字孪生打造，支持下游物理场景后训练与可控多视角合成。",
+    "impact": "构建物理 AI 开源世界模型基础设施，加速机器人与智驾仿真落地",
+    "tags": [
+      "物理AI",
+      "世界基础模型",
+      "开源平台"
+    ],
+    "url": "https://arxiv.org/abs/2501.03575",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2501.03575",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "dit-2022",
+      "sora-2024",
+      "genie-2024"
+    ]
+  },
+  {
+    "id": "vjepa2-2025",
+    "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+    "titleZh": "V-JEPA 2：百万小时视频自监督预测架构赋能零样本机器人规划",
+    "shortLabel": "V-JEPA 2 世界模型",
+    "year": 2025,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 3,
+    "authors": "Mido Assran, Adrien Bardes, David Fan, Quentin Garrido, Yann LeCun, Nicolas Ballas, et al.",
+    "org": "Meta FAIR",
+    "venue": "arXiv 2025",
+    "summary": "在超 100 万小时互联网视频上预训练非像素生成的联合嵌入预测架构（JEPA），在抽象表征空间预测物理动态，仅以不足 62 小时无标注机器人视频后训练出 V-JEPA 2-AC，即可在真实机械臂实现零样本目标规划。",
+    "impact": "验证非生成式潜在预测世界模型在真实物理操控中的泛化潜力",
+    "tags": [
+      "JEPA",
+      "潜在空间预测",
+      "零样本规划"
+    ],
+    "url": "https://arxiv.org/abs/2506.09985",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2506.09985",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/facebookresearch/vjepa2",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "vit-2020",
+      "genie-2024"
+    ]
+  },
+  {
+    "id": "webgpt-2021",
+    "title": "WebGPT: Browser-assisted question-answering with human feedback",
+    "titleZh": "WebGPT：基于人类反馈的浏览器辅助问答代理",
+    "shortLabel": "WebGPT",
+    "year": 2021,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 2,
+    "authors": "Reiichiro Nakano, Jacob Hilton, Suchir Balaji, et al.",
+    "org": "OpenAI",
+    "venue": "arXiv 2021",
+    "summary": "微调 GPT-3 在文本浏览器环境中自主执行搜索、点击与引用操作，结合模仿学习与人类反馈强化学习（RLHF）显著提升开放域长问答的事实准确性，开启大模型自主调用外部检索工具的先河。",
+    "impact": "开创大模型浏览器检索与溯源引用范式，奠基搜索增强智能体",
+    "tags": [
+      "浏览器代理",
+      "RLHF",
+      "工具调用"
+    ],
+    "url": "https://arxiv.org/abs/2112.09332",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2112.09332",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gpt3-2020"
+    ]
+  },
+  {
+    "id": "react-2022",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "titleZh": "ReAct：融合思维推理与环境行动的语言智能体范式",
+    "shortLabel": "ReAct 推理行动",
+    "year": 2022,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 1,
+    "authors": "Shunyu Yao, Jeffrey Zhao, Dian Yu, et al.",
+    "org": "Princeton University / Google Research",
+    "venue": "ICLR 2023",
+    "summary": "提出将自然语言推理轨迹（Thought）与外部动作执行（Action）及环境反馈（Observation）交替耦合的统一框架，有效克服纯思维链幻觉与无规划行动脆弱问题，成为现代 AI Agent 的标准循环。",
+    "impact": "确立“推理-行动”闭环架构，成为几乎所有大模型智能体核心范式",
+    "tags": [
+      "Reasoning-Acting",
+      "智能体闭环",
+      "工具规划"
+    ],
+    "url": "https://arxiv.org/abs/2210.03629",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2210.03629",
+        "type": "paper"
+      },
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/forum?id=WE_vluYUL-X",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "gpt3-2020",
+      "cot-2022",
+      "webgpt-2021"
+    ]
+  },
+  {
+    "id": "toolformer-2023",
+    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "titleZh": "Toolformer：语言模型自监督学习自主调用外部 API",
+    "shortLabel": "Toolformer",
+    "year": 2023,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 2,
+    "authors": "Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, et al.",
+    "org": "Meta AI Research",
+    "venue": "NeurIPS 2023",
+    "summary": "提出无需大规模人工标注的自监督工具训练框架，模型自动在文本中采样并筛选能降低预测困惑度的计算器、搜索、翻译与日历 API 调用，使中小参数语言模型具备原生决策何时及如何调工具的能力。",
+    "impact": "证明语言模型可自监督学会调用外部工具，催生原生函数调用范式",
+    "tags": [
+      "自监督学习",
+      "API 调用",
+      "工具学习"
+    ],
+    "url": "https://arxiv.org/abs/2302.04761",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2302.04761",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gpt3-2020",
+      "react-2022"
+    ]
+  },
+  {
+    "id": "reflexion-2023",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "titleZh": "Reflexion：基于语言自我反思的口头强化学习代理",
+    "shortLabel": "Reflexion",
+    "year": 2023,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 2,
+    "authors": "Noah Shinn, Federico Cassano, Edward Berman, et al.",
+    "org": "Northeastern University / MIT / Princeton",
+    "venue": "NeurIPS 2023",
+    "summary": "不更新模型权重，而是将环境标量奖励与执行失败日志转化为自然语言形式的自我反思并存入情景记忆，指导下一轮试错决策，在决策、推理与代码生成基准上取得显著性能跃升。",
+    "impact": "开创“语言反思+情景记忆”的测试时自我纠错范式",
+    "tags": [
+      "自我反思",
+      "口头强化学习",
+      "情景记忆"
+    ],
+    "url": "https://arxiv.org/abs/2303.11366",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2303.11366",
+        "type": "paper"
+      },
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/forum?id=vAElhFcKW6",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "react-2022",
+      "cot-2022"
+    ]
+  },
+  {
+    "id": "swebench-2023",
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "titleZh": "SWE-bench：面向真实开源代码库缺陷修复的评估基准",
+    "shortLabel": "SWE-bench",
+    "year": 2023,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 1,
+    "authors": "Carlos E. Jimenez, John Yang, Alexander Wettig, et al.",
+    "org": "Princeton NLP",
+    "venue": "ICLR 2024",
+    "summary": "从 12 个主流 Python 开源项目中构建 2,294 个真实 GitHub Issue 与 PR 任务，要求模型在完整仓库上下文中定位故障、跨文件编写补丁并通过单元测试验证，成为衡量自主软件工程能力的黄金标尺。",
+    "impact": "定义真实软件工程代理评测黄金标准，直接牵引全球编码代理演进",
+    "tags": [
+      "软件工程基准",
+      "代码修复",
+      "仓库级推理"
+    ],
+    "url": "https://arxiv.org/abs/2310.06770",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2310.06770",
+        "type": "paper"
+      },
+      {
+        "label": "OpenReview",
+        "url": "https://openreview.net/forum?id=VTF8yNQM66",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "gpt3-2020",
+      "react-2022"
+    ]
+  },
+  {
+    "id": "swe-agent-2024",
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "titleZh": "SWE-agent：面向自主软件工程的智能体-计算机接口设计",
+    "shortLabel": "SWE-agent",
+    "year": 2024,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 2,
+    "authors": "John Yang, Carlos E. Jimenez, Alexander Wettig, et al.",
+    "org": "Princeton NLP",
+    "venue": "NeurIPS 2024",
+    "summary": "系统提出“智能体-计算机接口（ACI）”概念，为大模型量身设计带语法检查的文件查看器、搜索与行级编辑命令，取代原始 Shell 交互，在 SWE-bench 上大幅刷新端到端代码修复成功率。",
+    "impact": "确立 ACI 交互界面设计原则，推动自动化编程代理走向实用化",
+    "tags": [
+      "ACI 接口",
+      "编码智能体",
+      "自动化软件工程"
+    ],
+    "url": "https://arxiv.org/abs/2405.15793",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2405.15793",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "react-2022",
+      "swebench-2023"
+    ]
+  },
+  {
+    "id": "swe-rl-2025",
+    "title": "SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution",
+    "titleZh": "SWE-RL：基于开源软件演化数据的强化学习编码推理",
+    "shortLabel": "SWE-RL",
+    "year": 2025,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 3,
+    "authors": "Yuxiang Wei, Olivier Duchenne, Jade Copet, et al.",
+    "org": "Meta FAIR / UIUC",
+    "venue": "NeurIPS 2025",
+    "summary": "首次大规模利用海量开源 GitHub 演化历史与轻量级规则化补丁相似度奖励开展强化学习训练，在无需昂贵全套容器执行环境的条件下涌现出跨文件定位与自检推理能力，并泛化至通用代码与数学任务。",
+    "impact": "打通软件工程演化数据与 RLVR 结合路径，显著扩展编码代理训练规模",
+    "tags": [
+      "编码强化学习",
+      "软件演化",
+      "RLVR"
+    ],
+    "url": "https://arxiv.org/abs/2502.18449",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2502.18449",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/facebookresearch/swe-rl",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "swebench-2023",
+      "swe-agent-2024"
+    ]
+  },
+  {
+    "id": "search-r1-2025",
+    "title": "Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning",
+    "titleZh": "Search-R1：强化学习驱动自主多轮检索与深度推理",
+    "shortLabel": "Search-R1",
+    "year": 2025,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 3,
+    "authors": "Bowen Jin, Hansi Zeng, Zhenrui Yue, et al.",
+    "org": "UIUC / Google",
+    "venue": "arXiv 2025",
+    "summary": "将实时搜索引擎交互直接纳入端到端强化学习轨迹，通过检索词元掩码机制稳定 PPO/GRPO 策略优化，使模型在长链推理过程中自主决定何时发起多轮查询、验证证据并综合答案。",
+    "impact": "开创端到端检索强化学习范式，成为开源深度研究代理关键基石",
+    "tags": [
+      "深度研究代理",
+      "检索强化学习",
+      "多轮工具调用"
+    ],
+    "url": "https://arxiv.org/abs/2503.09516",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2503.09516",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "react-2022",
+      "webgpt-2021",
+      "toolformer-2023"
+    ]
+  },
+  {
+    "id": "generative-agents-2023",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "titleZh": "生成式智能体：可信人类社会行为的交互式模拟小镇",
+    "shortLabel": "Generative Agents",
+    "year": 2023,
+    "month": 4,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 1,
+    "authors": "Joon Sung Park, Joseph C. O'Brien, Carrie J. Cai, et al.",
+    "org": "Stanford University / Google Research",
+    "venue": "ACM UIST 2023",
+    "summary": "构建包含记忆流、层级反思与动态日程规划的智能体认知架构，并在 25 个 AI 居民组成的虚拟小镇 Smallville 中首次观测到信息扩散、社交关系形成与集体派对组织等涌现式群体行为。",
+    "impact": "奠定“记忆-反思-规划”智能体认知架构，引爆多智能体社会模拟浪潮",
+    "tags": [
+      "多智能体模拟",
+      "记忆流",
+      "涌现行为"
+    ],
+    "url": "https://arxiv.org/abs/2304.03442",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2304.03442",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gpt3-2020",
+      "react-2022"
+    ]
+  },
+  {
+    "id": "voyager-2023",
+    "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+    "titleZh": "Voyager：面向开放世界持续学习与技能积累的具身代理",
+    "shortLabel": "Voyager",
+    "year": 2023,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 2,
+    "authors": "Guanzhi Wang, Yuqi Xie, Yunfan Jiang, et al.",
+    "org": "NVIDIA / Caltech / UT Austin / Stanford",
+    "venue": "TMLR 2024",
+    "summary": "提出首个由大模型驱动的 Minecraft 开放式终身学习智能体，由自动课程生成、可执行代码技能库与环境自检迭代三部分组成，无需人工干预即可持续探索并复用复合技能。",
+    "impact": "开创“代码即技能库”终身学习机制，为开放环境自主探索树立标杆",
+    "tags": [
+      "开放式探索",
+      "代码技能库",
+      "终身学习"
+    ],
+    "url": "https://arxiv.org/abs/2305.16291",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2305.16291",
+        "type": "paper"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://voyager.minedojo.org/",
+        "type": "project"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/minedojo/voyager",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "react-2022",
+      "reflexion-2023"
+    ]
+  },
+  {
+    "id": "webarena-2023",
+    "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+    "titleZh": "WebArena：面向自主网页智能体的高仿真端到端评测环境",
+    "shortLabel": "WebArena",
+    "year": 2023,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 2,
+    "authors": "Shuyan Zhou, Frank F. Xu, Hao Zhu, et al.",
+    "org": "Carnegie Mellon University",
+    "venue": "ICLR 2024",
+    "summary": "搭建包含电商、社交论坛、代码协作平台与地图四类自托管真实 Web 应用的可复现沙盒环境及 812 项功能验证任务，以最终系统状态判定成败，揭示早期大模型网页代理在长程操作上的巨大鸿沟。",
+    "impact": "建立真实网页自主操作评测基准，驱动 Web Agent 技术快速迭代",
+    "tags": [
+      "Web Agent",
+      "交互沙盒",
+      "端到端评测"
+    ],
+    "url": "https://arxiv.org/abs/2307.13854",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2307.13854",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "webgpt-2021",
+      "react-2022"
+    ]
+  },
+  {
+    "id": "autogen-2023",
+    "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+    "titleZh": "AutoGen：基于可编程对话的多智能体协作框架",
+    "shortLabel": "AutoGen",
+    "year": 2023,
+    "month": 8,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 2,
+    "authors": "Qingyun Wu, Gagan Bansal, Jieyu Zhang, et al.",
+    "org": "Microsoft Research / Penn State / UW",
+    "venue": "COLM 2024",
+    "summary": "将复杂任务统一抽象为可定制、可对话的多智能体协作流程，灵活组合大模型、代码执行器与人类反馈节点，支持层级路由、辩论与分工编排，成为工业界广泛采用的多智能体开发基础设施。",
+    "impact": "确立“对话即编排”多智能体工程范式，极大降低多代理系统构建门槛",
+    "tags": [
+      "多智能体框架",
+      "对话编排",
+      "人机协同"
+    ],
+    "url": "https://arxiv.org/abs/2308.08155",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2308.08155",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "react-2022",
+      "generative-agents-2023"
+    ]
+  },
+  {
+    "id": "osworld-2024",
+    "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+    "titleZh": "OSWorld：真实操作系统环境下的多模态电脑使用智能体基准",
+    "shortLabel": "OSWorld",
+    "year": 2024,
+    "month": 4,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 1,
+    "authors": "Tianbao Xie, Danyang Zhang, Jixuan Chen, et al.",
+    "org": "HKU NLP / Salesforce Research / CMU",
+    "venue": "NeurIPS 2024",
+    "summary": "构建首个跨 Ubuntu、Windows 与 macOS 的真实虚拟机操作系统交互评测环境，涵盖 369 项跨桌面软件、终端与浏览器的开放任务，基于像素视觉与键鼠动作直接评测 Computer-Use 通用代理能力。",
+    "impact": "成为全球电脑使用与 GUI 智能体核心试金石，引领桌面自动化",
+    "tags": [
+      "Computer Use",
+      "GUI 智能体",
+      "操作系统基准"
+    ],
+    "url": "https://arxiv.org/abs/2404.07972",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2404.07972",
+        "type": "paper"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://osworld-v1.xlang.ai/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "webarena-2023",
+      "react-2022"
+    ]
+  },
+  {
+    "id": "ai-scientist-2024",
+    "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+    "titleZh": "The AI Scientist：端到端全自动开放式科学研究代理系统",
+    "shortLabel": "AI Scientist",
+    "year": 2024,
+    "month": 8,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 3,
+    "authors": "Chris Lu, Cong Lu, Robert Tjarko Lange, et al.",
+    "org": "Sakana AI / Oxford / UBC",
+    "venue": "arXiv 2024",
+    "summary": "首次打通文献检索、科研设想生成、实验代码编写与执行、LaTeX 论文撰写及自动化同行评审全链路，以极低单篇成本自主产出完整机器学习研究论文并迭代演化科学假设。",
+    "impact": "首次演示端到端全自动科研流水线，引发 AI 自主科学发现热潮",
+    "tags": [
+      "自动化科研",
+      "假设生成",
+      "自我评审"
+    ],
+    "url": "https://arxiv.org/abs/2408.06292",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2408.06292",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/sakanaai/ai-scientist",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "autogen-2023",
+      "swe-agent-2024"
+    ]
+  },
+  {
+    "id": "ui-tars-2025",
+    "title": "UI-TARS: Pioneering Automated GUI Interaction with Native Agents",
+    "titleZh": "UI-TARS：端到端原生多模态 GUI 交互智能体模型",
+    "shortLabel": "UI-TARS",
+    "year": 2025,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 3,
+    "authors": "Yujia Qin, Yining Ye, Junjie Fang, et al.",
+    "org": "ByteDance Seed",
+    "venue": "arXiv 2025",
+    "summary": "摒弃脆弱的多模块商业提示工作流，提出直接以纯屏幕截图为输入、融合感知定位、系统二长链反思与统一跨平台动作空间的原生 GUI 智能体模型，在 OSWorld 与移动端基准大幅超越开源与闭源基线。",
+    "impact": "推动 GUI 代理从外部编排迈向原生端到端大模型范式",
+    "tags": [
+      "原生 GUI 代理",
+      "视觉定位",
+      "桌面交互"
+    ],
+    "url": "https://arxiv.org/abs/2501.12326",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2501.12326",
+        "type": "paper"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://seed-tars.com/1/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "osworld-2024",
+      "webarena-2023"
+    ]
+  },
+  {
+    "id": "ai-co-scientist-2025",
+    "title": "Towards an AI co-scientist",
+    "titleZh": "AI Co-Scientist：基于测试时博弈演化的多智能体科研助手",
+    "shortLabel": "AI Co-Scientist",
+    "year": 2025,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 3,
+    "authors": "Juraj Gottweis, Wei-Hung Weng, Alexander Daryin, et al.",
+    "org": "Google Research",
+    "venue": "arXiv 2025",
+    "summary": "基于 Gemini 2.0 构建生成、反思、排序、演化、邻近与元评审六类专职智能体协作体系，借助锦标赛 Elo 对抗演进科学假设，在白血病药物重定位、肝纤维化靶点及细菌抗性机制研究中获湿实验验证。",
+    "impact": "将多智能体测试时算力扩展引入生物医学真实湿实验验证",
+    "tags": [
+      "科学协作者",
+      "多智能体演化",
+      "药物重定位"
+    ],
+    "url": "https://arxiv.org/abs/2502.18864",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2502.18864",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "autogen-2023",
+      "ai-scientist-2024"
+    ]
+  },
+  {
+    "id": "saycan-2022",
+    "title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+    "titleZh": "SayCan：将大语言模型高层规划锚定于物理机器人可供性",
+    "shortLabel": "SayCan",
+    "year": 2022,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-vla",
+    "tier": 2,
+    "authors": "Michael Ahn, Anthony Brohan, Noah Brown, et al.",
+    "org": "Google Research / Everyday Robots",
+    "venue": "CoRL 2022",
+    "summary": "将大语言模型对任务步骤的语义概率（Say）与强化学习价值函数评估的物理技能可执行性（Can）相乘，使真实厨房移动操作机器人能够理解抽象自然语言指令并稳定执行长程多步物理任务。",
+    "impact": "架起大语言模型语义推理与真实机器人物理执行之间的首座桥梁",
+    "tags": [
+      "具身规划",
+      "可供性锚定",
+      "语言引导机器人"
+    ],
+    "url": "https://arxiv.org/abs/2204.01691",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2204.01691",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gpt3-2020",
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "rt1-2022",
+    "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+    "titleZh": "RT-1：面向大规模真实世界机器人控制的 Transformer 策略",
+    "shortLabel": "RT-1 机器人",
+    "year": 2022,
+    "month": 12,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-vla",
+    "tier": 2,
+    "authors": "Anthony Brohan, Noah Brown, Justice Carbajal, et al.",
+    "org": "Google Research / Everyday Robots",
+    "venue": "RSS 2023",
+    "summary": "历时 17 个月在 13 台真实机器人上采集超 13 万条、覆盖 700 余项任务的遥操作轨迹，采用 FiLM 视觉编码与离散动作词元 Transformer 架构实现 3Hz 实时泛化控制。",
+    "impact": "验证大规模多任务真机数据与 Transformer 结合的扩展潜力",
+    "tags": [
+      "Robotics Transformer",
+      "离散动作词元",
+      "真机扩展"
+    ],
+    "url": "https://arxiv.org/abs/2212.06817",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2212.06817",
+        "type": "paper"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://robotics-transformer1.github.io/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "saycan-2022"
+    ]
+  },
+  {
+    "id": "rt2-2023",
+    "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+    "titleZh": "RT-2：开创视觉-语言-动作大模型（VLA）与互联网知识迁移",
+    "shortLabel": "RT-2 (VLA)",
+    "year": 2023,
+    "month": 7,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-vla",
+    "tier": 1,
+    "authors": "Anthony Brohan, Noah Brown, Justice Carbajal, et al.",
+    "org": "Google DeepMind",
+    "venue": "CoRL 2023",
+    "summary": "首次提出视觉-语言-动作模型（VLA）范式，将机器人控制动作直接编码为文本词元并与互联网图文数据联合微调大规模视觉语言模型，使机器人涌现出对未见物体、符号理解与多步语义推理能力。",
+    "impact": "正式定义 VLA 核心范式，打通互联网多模态知识向具身控制的迁移路径",
+    "tags": [
+      "VLA 奠基",
+      "动作词元化",
+      "语义泛化"
+    ],
+    "url": "https://arxiv.org/abs/2307.15818",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2307.15818",
+        "type": "paper"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://robotics-transformer2.github.io/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "rt1-2022",
+      "vit-2020",
+      "clip-2021"
+    ]
+  },
+  {
+    "id": "open-x-embodiment-2023",
+    "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+    "titleZh": "Open X-Embodiment：跨本体开源数据集与 RT-X",
+    "shortLabel": "Open X-Embodiment",
+    "year": 2023,
+    "month": 10,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-vla",
+    "tier": 2,
+    "authors": "Abby O'Neill, Abdul Rehman, Abhiram Maddukuri, et al.",
+    "org": "Google DeepMind & 34 Labs",
+    "venue": "ICRA 2024",
+    "summary": "联合全球 34 家机器人实验室汇聚 22 种不同构型机器人、超 100 万条真实操作轨迹构建统一开源数据集，证明基于跨本体联合训练的 RT-1-X 与 RT-2-X 模型可产生显著正向知识迁移。",
+    "impact": "打造具身智能界的 ImageNet 数据基座，证明跨构型数据正向迁移",
+    "tags": [
+      "跨本体学习",
+      "开源机器人数据集",
+      "RT-X"
+    ],
+    "url": "https://arxiv.org/abs/2310.08864",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2310.08864",
+        "type": "paper"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://robotics-transformer-x.github.io/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "rt1-2022",
+      "rt2-2023"
+    ]
+  },
+  {
+    "id": "openvla-2024",
+    "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+    "titleZh": "OpenVLA：70 亿参数全开源视觉-语言-动作基础模型",
+    "shortLabel": "OpenVLA",
+    "year": 2024,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-vla",
+    "tier": 2,
+    "authors": "Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti, et al.",
+    "org": "Stanford / UC Berkeley / TRI",
+    "venue": "CoRL 2024",
+    "summary": "融合 DINOv2 与 SigLIP 视觉编码器构建 70 亿参数开源 VLA 模型，在 97 万条跨本体真机轨迹上预训练并支持消费级显卡 LoRA 微调，多项真机评测超越 55B 闭源 RT-2-X。",
+    "impact": "实现高性能 VLA 模型全面开源与轻量化微调，引爆开源具身社区生态",
+    "tags": [
+      "开源 VLA",
+      "DINOv2+SigLIP",
+      "LoRA 微调"
+    ],
+    "url": "https://arxiv.org/abs/2406.09246",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2406.09246",
+        "type": "paper"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://openvla.github.io/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "rt2-2023",
+      "open-x-embodiment-2023"
+    ]
+  },
+  {
+    "id": "pi0-2024",
+    "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+    "titleZh": "π0：基于流匹配的通用灵巧机器人视觉-语言-动作模型",
+    "shortLabel": "π0 (Physical Intel)",
+    "year": 2024,
+    "month": 10,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-vla",
+    "tier": 1,
+    "authors": "Kevin Black, Noah Brown, Danny Driess, et al.",
+    "org": "Physical Intelligence (π)",
+    "venue": "arXiv 2024",
+    "summary": "在预训练视觉语言模型底座上接入基于条件流匹配（Flow Matching）的连续动作专家模块，在 7 种机器人本体、超万小时真机数据上预训练，实现最高 50Hz 的高频流畅叠衣、清理餐桌与折纸盒等灵巧长程任务。",
+    "impact": "VLM 融合流匹配动作专家攻克高频灵巧控制，树立新一代 VLA 标杆",
+    "tags": [
+      "Flow Matching",
+      "高频灵巧操作",
+      "通用机器人策略"
+    ],
+    "url": "https://arxiv.org/abs/2410.24164",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2410.24164",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "rt2-2023",
+      "diffusion-policy-2023",
+      "open-x-embodiment-2023"
+    ]
+  },
+  {
+    "id": "groot-n1-2025",
+    "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+    "titleZh": "GR00T N1：面向通用人形机器人的开源双系统基础模型",
+    "shortLabel": "GR00T N1",
+    "year": 2025,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-vla",
+    "tier": 3,
+    "authors": "Johan Bjorck, Fernando Castañeda, Nikita Cherniadev, et al.",
+    "org": "NVIDIA GEAR Lab",
+    "venue": "arXiv 2025",
+    "summary": "提出面向人形机器人的快慢双系统 VLA 开源基座：系统 2 视觉语言模型负责语义理解与推理，系统 1 扩散 Transformer 实时生成连续动作，并联合真机轨迹、人类视频与仿真合成数据构成“数据金字塔”预训练。",
+    "impact": "开源首个双系统人形机器人通用基座，建立真机与合成数据联合训练范式",
+    "tags": [
+      "人形 VLA",
+      "双系统架构",
+      "合成数据金字塔"
+    ],
+    "url": "https://arxiv.org/abs/2503.14734",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2503.14734",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "pi0-2024",
+      "humanplus-2024"
+    ]
+  },
+  {
+    "id": "pi05-2025",
+    "title": "π0.5: a Vision-Language-Action Model with Open-World Generalization",
+    "titleZh": "π0.5：具备开放家庭环境零样本泛化能力的层级 VLA 模型",
+    "shortLabel": "π0.5 开放泛化",
+    "year": 2025,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-vla",
+    "tier": 3,
+    "authors": "Kevin Black, Noah Brown, James Darpinian, et al.",
+    "org": "Physical Intelligence (π)",
+    "venue": "arXiv 2025",
+    "summary": "通过异构多源数据协同训练（跨本体移动操作、网页多模态数据、目标检测与高层子任务分解），使单一端到端 VLA 模型先预测自然语言子目标再生成低层流匹配动作，首次在完全未见过的真实家庭厨房与卧室完成长程清扫。",
+    "impact": "首次实现端到端机器人策略在全新陌生家庭场景的长程开放泛化",
+    "tags": [
+      "开放世界泛化",
+      "层级子任务推理",
+      "异构协同训练"
+    ],
+    "url": "https://arxiv.org/abs/2504.16054",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2504.16054",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "pi0-2024",
+      "openvla-2024"
+    ]
+  },
+  {
+    "id": "dqn-2015",
+    "title": "Human-level control through deep reinforcement learning",
+    "titleZh": "DQN：深度强化学习实现像素到控制的人类级决策突破",
+    "shortLabel": "DQN 深度强化学习",
+    "year": 2015,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 1,
+    "authors": "Volodymyr Mnih, Koray Kavukcuoglu, David Silver, et al.",
+    "org": "Google DeepMind",
+    "venue": "Nature 2015",
+    "summary": "结合深度卷积网络与 Q-Learning，引入经验回放与目标网络两大稳定机制，仅从原始高维像素端到端学习策略，在 49 款经典 Atari 游戏中多数达到或超越人类专业玩家水平。",
+    "impact": "开创深度强化学习时代，奠定高维感知端到端具身控制算法基石",
+    "tags": [
+      "深度强化学习",
+      "经验回放",
+      "端到端控制"
+    ],
+    "url": "https://www.nature.com/articles/nature14236",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://www.nature.com/articles/nature14236",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alexnet-2012"
+    ]
+  },
+  {
+    "id": "openai-dactyl-2018",
+    "title": "Learning Dexterous In-Hand Manipulation",
+    "titleZh": "Dactyl：大规模仿真域随机化驱动五指灵巧手掌内操作",
+    "shortLabel": "OpenAI Dactyl",
+    "year": 2018,
+    "month": 8,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "authors": "Marcin Andrychowicz, Bowen Baker, Maciek Chociej, et al.",
+    "org": "OpenAI",
+    "venue": "IJRR 2020 / arXiv 2018",
+    "summary": "利用大规模分布式强化学习与大范围物理/视觉域随机化（Domain Randomization），仅在仿真中训练即可将 24 自由度五指灵巧手的方块掌内翻面策略零样本迁移至真实 Shadow 机械手，自然涌现人类手指步态。",
+    "impact": "确立仿真到现实域随机化范式，证明 RL 可攻克高自由度灵巧操作",
+    "tags": [
+      "灵巧手操作",
+      "Sim-to-Real",
+      "域随机化"
+    ],
+    "url": "https://arxiv.org/abs/1808.00177",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1808.00177",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "dqn-2015"
+    ]
+  },
+  {
+    "id": "diffusion-policy-2023",
+    "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+    "titleZh": "Diffusion Policy：条件扩散建模多模态视觉运动策略",
+    "shortLabel": "Diffusion Policy",
+    "year": 2023,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 1,
+    "authors": "Cheng Chi, Siyuan Feng, Yilun Du, et al.",
+    "org": "Columbia University / TRI / MIT",
+    "venue": "RSS 2023 / IJRR",
+    "summary": "创新性地将机器人视觉运动策略建模为高维动作序列空间上的条件去噪扩散过程，结合滚动时域控制天然表达多模态动作分布并消除模式平均问题，在 15 项仿真与真机任务上平均成功率提升 46.9%。",
+    "impact": "成为机器人模仿学习与生成式动作头的事实标准，深刻影响 π0 等 VLA",
+    "tags": [
+      "扩散策略",
+      "模仿学习",
+      "多模态动作分布"
+    ],
+    "url": "https://arxiv.org/abs/2303.04137",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2303.04137",
+        "type": "paper"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://diffusion-policy.cs.columbia.edu/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "ddpm-2020",
+      "resnet-2015"
+    ]
+  },
+  {
+    "id": "aloha-act-2023",
+    "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "titleZh": "ALOHA & ACT：低成本双臂遥操与动作分块策略",
+    "shortLabel": "ALOHA / ACT",
+    "year": 2023,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "authors": "Tony Z. Zhao, Vikash Kumar, Sergey Levine, Chelsea Finn",
+    "org": "Stanford University / UC Berkeley / Meta",
+    "venue": "RSS 2023",
+    "summary": "打造总成本约 2 万美元的开源双臂遥操作平台 ALOHA，并提出基于条件 VAE 的动作分块策略（ACT）一次预测未来多步动作序列以缓解误差累积，仅需 10 分钟人类示范即可学会开杯盖、穿线等精细双臂操作。",
+    "impact": "大幅降低双臂精细操作数据采集门槛，确立动作分块预测核心设计",
+    "tags": [
+      "双臂操作",
+      "Action Chunking",
+      "低成本遥操作"
+    ],
+    "url": "https://arxiv.org/abs/2304.13705",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2304.13705",
+        "type": "paper"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://tonyzhaozh.github.io/aloha/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "mobile-aloha-2024",
+    "title": "Mobile ALOHA: Learning Bimanual Mobile Manipulation with Low-Cost Whole-Body Teleoperation",
+    "titleZh": "Mobile ALOHA：全身移动双臂遥操作与静态数据协同模仿学习",
+    "shortLabel": "Mobile ALOHA",
+    "year": 2024,
+    "month": 1,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "authors": "Zipeng Fu, Tony Z. Zhao, Chelsea Finn",
+    "org": "Stanford University",
+    "venue": "CoRL 2024",
+    "summary": "将低成本双臂遥操作系统拓展至可移动轮式底盘实现全身协同遥操，发现将静态桌面数据集与仅 50 条移动示范联合训练可将移动操作成功率提升至 90%，完成自主炒虾、擦酒渍、叫电梯等复杂家务。",
+    "impact": "推动低成本全身移动操作家务机器人在全球学术界与产业界迅速普及",
+    "tags": [
+      "移动双臂操作",
+      "全身遥操作",
+      "协同模仿学习"
+    ],
+    "url": "https://arxiv.org/abs/2401.02117",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2401.02117",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "aloha-act-2023"
+    ]
+  },
+  {
+    "id": "humanplus-2024",
+    "title": "HumanPlus: Humanoid Shadowing and Imitation from Humans",
+    "titleZh": "HumanPlus：单目视觉影子遥操驱动人形机器人全身技能模仿",
+    "shortLabel": "HumanPlus",
+    "year": 2024,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 3,
+    "authors": "Zipeng Fu, Qingqing Zhao, Qi Wu, Gordon Wetzstein, Chelsea Finn",
+    "org": "Stanford University",
+    "venue": "CoRL 2024",
+    "summary": "基于 40 小时人类动作捕捉数据在仿真中训练人形全身底层运动跟踪策略，仅凭单目 RGB 摄像头即可实时“影子”遥操 33 自由度人形机器人，并通过 40 条示范以自主视觉策略完成穿鞋、叠衣与打字任务。",
+    "impact": "打通人类动作实时影子遥操到人形自主全身操作的端到端学习链路",
+    "tags": [
+      "人形机器人",
+      "全身控制",
+      "影子遥操作"
+    ],
+    "url": "https://arxiv.org/abs/2406.10454",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2406.10454",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "mobile-aloha-2024",
+      "openai-dactyl-2018"
+    ]
+  },
+  {
+    "id": "asap-humanoid-2025",
+    "title": "ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills",
+    "titleZh": "ASAP：残差动作物理对齐实现人形机器人高敏捷全身技能",
+    "shortLabel": "ASAP 物理对齐",
+    "year": 2025,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 3,
+    "authors": "Tairan He, Jiawei Gao, Wenli Xiao, et al.",
+    "org": "Carnegie Mellon University / NVIDIA",
+    "venue": "RSS 2025",
+    "summary": "针对仿真与真实物理动力学鸿沟，提出两阶段框架：先在仿真预训练运动跟踪策略，再在真实人形机器人上采集短时轨迹训练残差动力学修正模型并微调策略，使真机精准复现后仰跳投、凌空踢腿等高动态全身动作。",
+    "impact": "以残差动力学对齐攻克高动态仿真到现实鸿沟，释放人形运动潜能",
+    "tags": [
+      "物理对齐",
+      "敏捷人形控制",
+      "残差动力学"
+    ],
+    "url": "https://arxiv.org/abs/2502.01143",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2502.01143",
+        "type": "paper"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://agile.human2humanoid.com/",
+        "type": "project"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/LeCAR-Lab/ASAP",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "humanplus-2024",
+      "openai-dactyl-2018"
+    ]
+  },
+  {
+    "id": "sonic-humanoid-2026",
+    "title": "SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control",
+    "titleZh": "SONIC：规模化运动跟踪奠基自然人形机器人全身控制基座",
+    "shortLabel": "SONIC 人形基座",
+    "year": 2026,
+    "month": 8,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 3,
+    "authors": "Zhengyi Luo, Ye Yuan, Tingwu Wang, et al.",
+    "org": "NVIDIA GEAR Lab / CMU",
+    "venue": "Science Robotics 2026",
+    "summary": "将人形全身控制重构为可规模化扩展的大规模运动跟踪预训练任务，沿模型容量（42M）、700 小时超亿帧动捕数据与 2.1 万 GPU 小时三轴扩展，构建统一运动词元空间以单一策略无缝对接 VR 遥操与 VLA 自主移操。",
+    "impact": "验证人形全身控制规模定律，以单一基础策略统一自然运动与 VLA 接入",
+    "tags": [
+      "人形控制基座",
+      "运动跟踪扩展",
+      "Science Robotics"
+    ],
+    "url": "https://www.science.org/doi/10.1126/scirobotics.aed4592",
+    "links": [
+      {
+        "label": "Science Robotics 原文",
+        "url": "https://www.science.org/doi/10.1126/scirobotics.aed4592",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2511.07820",
+        "type": "paper"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://nvlabs.github.io/GEAR-SONIC/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "asap-humanoid-2025",
+      "groot-n1-2025"
+    ]
+  },
+  {
+    "id": "alphafold1-2020",
+    "title": "Improved protein structure prediction using potentials from deep learning",
+    "titleZh": "AlphaFold 1：深度残差网络预测距离势能革新蛋白质折叠",
+    "shortLabel": "AlphaFold 1",
+    "year": 2020,
+    "month": 1,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-bio",
+    "tier": 2,
+    "authors": "Andrew W. Senior, Richard Evans, John Jumper, et al.",
+    "org": "Google DeepMind",
+    "venue": "Nature 2020",
+    "summary": "利用深度空洞残差神经网络预测蛋白质残基对之间的连续距离概率分布与扭转角，据此构造可微分蛋白专属物理势能函数并通过梯度下降直接折叠出三维结构，在 CASP13 竞赛中大幅拉开与传统方法的差距。",
+    "impact": "首次用深度学习距离势能突破从头折叠精度上限，引爆 AI 结构生物学",
+    "tags": [
+      "蛋白折叠",
+      "距离分布预测",
+      "梯度优化势能"
+    ],
+    "url": "https://www.nature.com/articles/s41586-019-1923-7",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://www.nature.com/articles/s41586-019-1923-7",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "resnet-2015"
+    ]
+  },
+  {
+    "id": "alphafold2-2021",
+    "title": "Highly accurate protein structure prediction with AlphaFold",
+    "titleZh": "AlphaFold 2：原子级精度破解半世纪蛋白质三维结构预测难题",
+    "shortLabel": "AlphaFold 2",
+    "year": 2021,
+    "month": 7,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-bio",
+    "tier": 1,
+    "authors": "John Jumper, Richard Evans, Alexander Pritzel, et al.",
+    "org": "Google DeepMind",
+    "venue": "Nature 2021",
+    "summary": "提出融合进化与几何约束的 Evoformer 与 SE(3) 等变结构模块，实现氨基酸序列到三维原子坐标端到端预测，在 CASP14 逼近实验解析精度并促成 2024 年诺贝尔化学奖。",
+    "impact": "解决困扰生物学界五十年的蛋白折叠难题，荣获 2024 诺贝尔化学奖",
+    "tags": [
+      "Evoformer",
+      "原子级结构预测",
+      "诺贝尔化学奖"
+    ],
+    "url": "https://www.nature.com/articles/s41586-021-03819-2",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://www.nature.com/articles/s41586-021-03819-2",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alphafold1-2020",
+      "transformer-2017"
+    ],
+    "award": "2024 诺贝尔化学奖核心成果"
+  },
+  {
+    "id": "rosettafold-2021",
+    "title": "Accurate prediction of protein structures and interactions using a three-track neural network",
+    "titleZh": "RoseTTAFold：三轨神经网络实现蛋白结构与复合物快速预测",
+    "shortLabel": "RoseTTAFold",
+    "year": 2021,
+    "month": 7,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-bio",
+    "tier": 2,
+    "authors": "Minkyung Baek, Frank DiMaio, Ivan Anishchenko, et al.",
+    "org": "University of Washington IPD",
+    "venue": "Science 2021",
+    "summary": "提出同时在一维序列、二维残基距离图与三维原子坐标空间同步传递与融合信息的三轨神经网络架构，以更低算力快速达到接近 AlphaFold 2 的预测精度，并率先验证端到端预测多蛋白复合物相互作用的能力。",
+    "impact": "构建高效率开源三轨结构网络，直接为后续蛋白从头设计奠定基座",
+    "tags": [
+      "三轨神经网络",
+      "蛋白复合物",
+      "开源结构预测"
+    ],
+    "url": "https://www.science.org/doi/10.1126/science.abj8754",
+    "links": [
+      {
+        "label": "Science 原文",
+        "url": "https://www.science.org/doi/10.1126/science.abj8754",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alphafold2-2021",
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "esmfold-2023",
+    "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+    "titleZh": "ESM-2 与 ESMFold：蛋白质语言模型免多序列比对极速结构预测",
+    "shortLabel": "ESM-2 / ESMFold",
+    "year": 2023,
+    "month": 3,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-bio",
+    "tier": 2,
+    "authors": "Zeming Lin, Halil Akin, Roshan Rao, et al.",
+    "org": "Meta AI",
+    "venue": "Science 2023",
+    "summary": "将蛋白掩码语言模型扩展至 150 亿参数（ESM-2），摆脱多序列比对实现单序列原子级结构预测且提速 60 倍，一举绘制出超过 6 亿个宏基因组蛋白三维结构图谱。",
+    "impact": "证明蛋白语言模型内蕴三维进化规律，实现亿级宏基因组结构高通量解析",
+    "tags": [
+      "蛋白质语言模型",
+      "单序列折叠",
+      "宏基因组图谱"
+    ],
+    "url": "https://www.science.org/doi/10.1126/science.ade2574",
+    "links": [
+      {
+        "label": "Science 原文",
+        "url": "https://www.science.org/doi/10.1126/science.ade2574",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/facebookresearch/ESM",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "alphafold2-2021",
+      "bert-2018"
+    ]
+  },
+  {
+    "id": "rfdiffusion-2023",
+    "title": "De novo design of protein structure and function with RFdiffusion",
+    "titleZh": "RFdiffusion：基于结构预测微调的蛋白质从头生成扩散模型",
+    "shortLabel": "RFdiffusion",
+    "year": 2023,
+    "month": 7,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-bio",
+    "tier": 1,
+    "authors": "Joseph L. Watson, David Juergens, Nathaniel R. Bennett, et al.",
+    "org": "University of Washington IPD",
+    "venue": "Nature 2023",
+    "summary": "将 RoseTTAFold 结构预测网络微调为 SE(3) 空间去噪扩散生成模型，支持无条件骨架生成、高阶对称组装、功能基序支架化与高亲和力靶点结合蛋白从头设计，数百个湿实验晶体结构与计算设计高度吻合。",
+    "impact": "引爆生成式蛋白质工程革命，推动 2024 诺贝尔化学奖蛋白设计突破",
+    "tags": [
+      "蛋白从头设计",
+      "SE(3) 扩散模型",
+      "靶点结合体"
+    ],
+    "url": "https://www.nature.com/articles/s41586-023-06415-8",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://www.nature.com/articles/s41586-023-06415-8",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "rosettafold-2021",
+      "ddpm-2020"
+    ]
+  },
+  {
+    "id": "alphafold3-2024",
+    "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+    "titleZh": "AlphaFold 3：基于扩散架构的全生物分子相互作用统一结构预测",
+    "shortLabel": "AlphaFold 3",
+    "year": 2024,
+    "month": 5,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-bio",
+    "tier": 1,
+    "authors": "Josh Abramson, Jonas Adler, Jack Dunger, et al.",
+    "org": "Google DeepMind / Isomorphic Labs",
+    "venue": "Nature 2024",
+    "summary": "以 Pairformer 与原子级去噪扩散模块取代专用结构头，将高精度结构预测从单一蛋白质拓展至蛋白、核酸、小分子配体与离子全生物分子复合物，药物对接精度远超传统物理工具。",
+    "impact": "迈向全原子生命分子统一建模时代，大幅革新基于结构的 AI 药物发现",
+    "tags": [
+      "全分子复合物",
+      "原子级扩散",
+      "AI 药物研发"
+    ],
+    "url": "https://www.nature.com/articles/s41586-024-07487-w",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://www.nature.com/articles/s41586-024-07487-w",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alphafold2-2021",
+      "ddpm-2020"
+    ]
+  },
+  {
+    "id": "esm3-2025",
+    "title": "Simulating 500 million years of evolution with a language model",
+    "titleZh": "ESM3：联合推理序列、结构与功能的多模态蛋白生成基础模型",
+    "shortLabel": "ESM3 模拟演化",
+    "year": 2025,
+    "month": 1,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-bio",
+    "tier": 3,
+    "authors": "Thomas Hayes, Roshan Rao, Halil Akin, et al.",
+    "org": "EvolutionaryScale",
+    "venue": "Science 2025",
+    "summary": "将蛋白质序列、三维结构与功能注释统一离散化并在 980 亿参数多模态生成模型中联合训练，通过链式推理设计出与天然蛋白仅 58% 相似的新型荧光蛋白 esmGFP，相当于跨越五亿年演化。",
+    "impact": "实现序列-结构-功能可编程联合生成，验证跨亿年演化尺度的全新蛋白创造",
+    "tags": [
+      "多模态蛋白模型",
+      "可编程生物设计",
+      "模拟演化"
+    ],
+    "url": "https://www.science.org/doi/10.1126/science.ads0018",
+    "links": [
+      {
+        "label": "Science 原文",
+        "url": "https://www.science.org/doi/10.1126/science.ads0018",
+        "type": "paper"
+      },
+      {
+        "label": "bioRxiv 预印本",
+        "url": "https://www.biorxiv.org/content/10.1101/2024.07.01.600583.full",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "esmfold-2023",
+      "alphafold3-2024"
+    ]
+  },
+  {
+    "id": "evo2-2026",
+    "title": "Genome modelling and design across all domains of life with Evo 2",
+    "titleZh": "Evo 2：横跨全生命域的 9 万亿碱基基因组基础建模与设计模型",
+    "shortLabel": "Evo 2 基因组",
+    "year": 2026,
+    "month": 3,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-bio",
+    "tier": 3,
+    "authors": "Garyk Brixi, Matthew G. Durrant, Jerome Ku, et al.",
+    "org": "Arc Institute / Stanford / NVIDIA",
+    "venue": "Nature 2026",
+    "summary": "基于 StripedHyena 2 在覆盖全生命域的 9.3 万亿 DNA 碱基上预训练，支持单核苷酸分辨率与百万碱基超长上下文，零样本精准预测致病突变并结合推理搜索从头设计功能基因组与调控元件。",
+    "impact": "将生物基础模型从蛋白质推进至全生命域百万级碱基基因组读写与设计",
+    "tags": [
+      "基因组基础模型",
+      "百万碱基上下文",
+      "全生命域设计"
+    ],
+    "url": "https://www.nature.com/articles/s41586-026-10176-5",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://www.nature.com/articles/s41586-026-10176-5",
+        "type": "paper"
+      },
+      {
+        "label": "bioRxiv 预印本",
+        "url": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918v1.full.pdf",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "esm3-2025",
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "pinns-2019",
+    "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+    "titleZh": "PINNs：将偏微分方程物理定律嵌入损失函数的科学机器学习奠基",
+    "shortLabel": "PINNs 物理网络",
+    "year": 2019,
+    "month": 2,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-phys",
+    "tier": 1,
+    "authors": "Maziar Raissi, Paris Perdikaris, George Em Karniadakis",
+    "org": "Brown University / University of Pennsylvania",
+    "venue": "Journal of Computational Physics 2019",
+    "summary": "开创性地借助自动微分将非线性偏微分方程（PDE）控制律及边界条件直接作为正则约束写入神经网络损失函数，在稀疏噪声观测下统一求解流体、量子与力学领域的正问题与参数反演问题。",
+    "impact": "开创“物理先验+深度学习”科学计算范式，累计引用突破两万次",
+    "tags": [
+      "物理信息神经网络",
+      "PDE 求解",
+      "科学机器学习"
+    ],
+    "url": "https://doi.org/10.1016/j.jcp.2018.10.045",
+    "links": [
+      {
+        "label": "JCP 原文",
+        "url": "https://doi.org/10.1016/j.jcp.2018.10.045",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/maziarraissi/PINNs",
+        "type": "code"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "fno-2020",
+    "title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+    "titleZh": "傅里叶神经算子（FNO）：频域学习分辨率无关 PDE 解算器",
+    "shortLabel": "Fourier Neural Op",
+    "year": 2020,
+    "month": 10,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-phys",
+    "tier": 2,
+    "authors": "Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, et al.",
+    "org": "Caltech / Purdue University",
+    "venue": "ICLR 2021",
+    "summary": "直接在傅里叶频域对无穷维函数空间间的积分核进行参数化，学习整族参数化偏微分方程的解算子映射，实现零样本跨分辨率超分推理，在湍流 Navier-Stokes 仿真上较传统数值方法提速达千倍。",
+    "impact": "确立神经算子核心架构，直接催生大规模气象与多物理场 AI 仿真",
+    "tags": [
+      "神经算子",
+      "傅里叶频域",
+      "分辨率无关求解"
+    ],
+    "url": "https://arxiv.org/abs/2010.08895",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2010.08895",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "pinns-2019"
+    ]
+  },
+  {
+    "id": "pangu-weather-2023",
+    "title": "Accurate medium-range global weather forecasting with 3D neural networks",
+    "titleZh": "盘古气象：3D 地球特定网络首次超越传统数值预报",
+    "shortLabel": "Pangu-Weather",
+    "year": 2023,
+    "month": 7,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-phys",
+    "tier": 2,
+    "authors": "Kaifeng Bi, Lingxi Xie, Hengheng Zhang, et al.",
+    "org": "Huawei Cloud",
+    "venue": "Nature 2023",
+    "summary": "基于 39 年全球再分析气象数据构建 3D 地球特定 Transformer 与层级时间聚合策略抑制累积误差，成为首个在中期全球预报全指标精度上超越 ECMWF IFS 且提速万倍的 AI 模型。",
+    "impact": "AI 气象预报精度首次全面超越世界顶级业务数值预报系统，提速万倍",
+    "tags": [
+      "AI 气象预报",
+      "3D Earth Transformer",
+      "中期预报"
+    ],
+    "url": "https://www.nature.com/articles/s41586-023-06185-3",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://www.nature.com/articles/s41586-023-06185-3",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/198808xc/Pangu-Weather",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "vit-2020",
+      "fno-2020"
+    ]
+  },
+  {
+    "id": "graphcast-2023",
+    "title": "Learning skillful medium-range global weather forecasting",
+    "titleZh": "GraphCast：多尺度球面图神经网络实现 10 天全球高精度天气预报",
+    "shortLabel": "GraphCast",
+    "year": 2023,
+    "month": 11,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-phys",
+    "tier": 1,
+    "authors": "Remi Lam, Alvaro Sanchez-Gonzalez, Matthew Willson, et al.",
+    "org": "Google DeepMind",
+    "venue": "Science 2023",
+    "summary": "采用多尺度二十面体球面网格图神经网络的编码-处理-解码架构，单卡一分钟内即可输出 0.25 度分辨率 10 天全球天气预报，在 90% 的检验指标与台风路径、大气河等极端天气预测上显著击败业务数值预报 HRES。",
+    "impact": "以球面图网络树立 AI 业务级全球气象预报典范，重塑气象科学计算范式",
+    "tags": [
+      "球面图神经网络",
+      "全球气象预报",
+      "极端天气预测"
+    ],
+    "url": "https://www.science.org/doi/10.1126/science.adi2336",
+    "links": [
+      {
+        "label": "Science 原文",
+        "url": "https://www.science.org/doi/10.1126/science.adi2336",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2212.12794",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "fno-2020",
+      "pangu-weather-2023"
+    ]
+  },
+  {
+    "id": "gnome-2023",
+    "title": "Scaling deep learning for materials discovery",
+    "titleZh": "GNoME：图神经网络主动学习发现 220 万种新型稳定无机晶体",
+    "shortLabel": "GNoME 材料发现",
+    "year": 2023,
+    "month": 11,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-phys",
+    "tier": 2,
+    "authors": "Amil Merchant, Simon Batzner, Samuel S. Schoenholz, et al.",
+    "org": "Google DeepMind / LBNL",
+    "venue": "Nature 2023",
+    "summary": "通过结构与成分双路图神经网络与密度泛函理论（DFT）主动学习闭环，将材料稳定性预测的探索规模提升一个数量级，新发现 220 万种晶体结构（其中 38 万种位于已知凸包之下），大幅扩充人类已知稳定材料库。",
+    "impact": "将人类已知稳定无机晶体规模扩大近十倍，推动 AI 驱动新材料发现",
+    "tags": [
+      "材料发现",
+      "图神经网络",
+      "主动学习 DFT"
+    ],
+    "url": "https://www.nature.com/articles/s41586-023-06735-9",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://www.nature.com/articles/s41586-023-06735-9",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 数据",
+        "url": "https://github.com/google-deepmind/materials_discovery",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "alphafold2-2021"
+    ]
+  },
+  {
+    "id": "alphageometry-2024",
+    "title": "Solving olympiad geometry without human demonstrations",
+    "titleZh": "AlphaGeometry：神经符号合成推理攻克国际数学奥赛几何题",
+    "shortLabel": "AlphaGeometry",
+    "year": 2024,
+    "month": 1,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-phys",
+    "tier": 2,
+    "authors": "Trieu H. Trinh, Yuhuai Wu, Quoc V. Le, He He, Thang Luong",
+    "org": "Google DeepMind / NYU",
+    "venue": "Nature 2024",
+    "summary": "不依赖任何人类竞赛证明示范，通过符号演绎引擎反向合成 1 亿条几何定理与辅助线训练样本，结合语言模型直觉构造辅助线与符号引擎严格验证，在 30 道历届 IMO 几何真题中解出 25 道逼近人类金牌水平。",
+    "impact": "证明大规模纯合成神经符号数据可推动 AI 达到奥赛级数学定理证明高度",
+    "tags": [
+      "神经符号推理",
+      "数学奥赛",
+      "合成数据训练"
+    ],
+    "url": "https://www.nature.com/articles/s41586-023-06747-5",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://www.nature.com/articles/s41586-023-06747-5",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "cot-2022"
+    ]
+  },
+  {
+    "id": "aurora-2025",
+    "title": "A foundation model for the Earth system",
+    "titleZh": "Aurora：跨大气、空气质量与海洋波浪的地球系统基础大模型",
+    "shortLabel": "Aurora",
+    "year": 2025,
+    "month": 5,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-phys",
+    "tier": 3,
+    "authors": "Cristian Bodnar, Wessel P. Bruinsma, Ana Lucic, et al.",
+    "org": "Microsoft Research AI for Science",
+    "venue": "Nature 2025",
+    "summary": "基于超百万小时多源地球物理数据预训练 13 亿参数 3D Swin Transformer 基础模型，少量微调即可统一胜任高分辨率天气、空气质量、海洋波浪与热带气旋预报并超越专用数值系统。",
+    "impact": "将 AI 气象从单一天气预报拓展为可迁移的多圈层地球系统基础大模型",
+    "tags": [
+      "地球系统基座",
+      "多物理圈层",
+      "微调泛化"
+    ],
+    "url": "https://www.nature.com/articles/s41586-025-09005-y",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://www.nature.com/articles/s41586-025-09005-y",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2405.13063",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "pangu-weather-2023",
+      "graphcast-2023"
+    ]
+  },
+  {
+    "id": "alphaproof-2025",
+    "title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+    "titleZh": "AlphaProof：基于 Lean 形式验证与强化学习的奥赛级数学证明",
+    "shortLabel": "AlphaProof",
+    "year": 2025,
+    "month": 11,
+    "pillar": "science",
+    "domain": "ai4sci",
+    "track": "sci-phys",
+    "tier": 3,
+    "authors": "Thomas Hubert, Rishi Mehta, Laurent Sartran, et al.",
+    "org": "Google DeepMind",
+    "venue": "Nature 2025",
+    "summary": "将大语言模型与 Lean 形式化定理证明器深度耦合，依托自动形式化转化数百万数学命题并结合测试时强化学习持续自适应搜索，在 IMO 2024 真题中与 AlphaGeometry 联合达到银牌水平。",
+    "impact": "以形式化验证器作为绝对可靠奖励信号，开启 AI 严谨数学证明新纪元",
+    "tags": [
+      "形式化证明",
+      "Lean 校验",
+      "测试时强化学习"
+    ],
+    "url": "https://www.nature.com/articles/s41586-025-09833-y",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://www.nature.com/articles/s41586-025-09833-y",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alphageometry-2024",
+      "cot-2022"
+    ]
+  },
+  {
+    "id": "crispr-cas9-2012",
+    "title": "A Programmable Dual-RNA-Guided DNA Endonuclease in Adaptive Bacterial Immunity",
+    "titleZh": "CRISPR-Cas9 可编程双 RNA 引导 DNA 基因编辑系统奠基",
+    "shortLabel": "CRISPR-Cas9",
+    "year": 2012,
+    "month": 8,
+    "pillar": "science",
+    "domain": "life",
+    "track": "life-gene",
+    "tier": 1,
+    "authors": "Martin Jinek, Krzysztof Chylinski, Ines Fonfara, Jennifer A. Doudna, Emmanuelle Charpentier, et al.",
+    "org": "UC Berkeley / Umeå University",
+    "venue": "Science 2012",
+    "summary": "首次阐明细菌 II 型 CRISPR-Cas9 系统由双 RNA 引导靶向切割任意 DNA 序列的分子机制，并将其简化为单链向导 RNA（sgRNA）可编程基因魔剪，开启现代精准基因编辑时代。",
+    "impact": "获 2020 年诺贝尔化学奖，重塑生命科学与基因治疗范式",
+    "tags": [
+      "CRISPR-Cas9",
+      "sgRNA",
+      "基因编辑",
+      "诺贝尔奖"
+    ],
+    "url": "https://doi.org/10.1126/science.1225829",
+    "links": [
+      {
+        "label": "Science 原文 (DOI)",
+        "url": "https://doi.org/10.1126/science.1225829",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22745249/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6286148/",
+        "type": "paper"
+      }
+    ],
+    "parents": [],
+    "award": "2020 诺贝尔化学奖核心成果"
+  },
+  {
+    "id": "crispr-eukaryotic-2013",
+    "title": "Multiplex Genome Engineering Using CRISPR/Cas Systems",
+    "titleZh": "CRISPR/Cas 在哺乳动物与人类细胞中的多重基因组编辑",
+    "shortLabel": "真核 CRISPR 编辑",
+    "year": 2013,
+    "month": 2,
+    "pillar": "science",
+    "domain": "life",
+    "track": "life-gene",
+    "tier": 2,
+    "authors": "Le Cong, F. Ann Ran, David Cox, Shuailiang Lin, Feng Zhang, et al.",
+    "org": "Broad Institute / MIT",
+    "venue": "Science 2013",
+    "summary": "首次将原核来源的 II 型 CRISPR-Cas9 系统工程化改造并成功应用于人类与小鼠细胞，实现多位点同步精准切割与同源重组修复，推动 CRISPR 成为全球生物实验室通用工具。",
+    "impact": "打通 CRISPR 走向人类遗传病治疗与功能基因组学的关键一跃",
+    "tags": [
+      "真核编辑",
+      "多重编辑",
+      "Broad Institute",
+      "CRISPR"
+    ],
+    "url": "https://doi.org/10.1126/science.1231143",
+    "links": [
+      {
+        "label": "Science 原文 (DOI)",
+        "url": "https://doi.org/10.1126/science.1231143",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23287718/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3795411/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "crispr-cas9-2012"
+    ]
+  },
+  {
+    "id": "base-editing-2016",
+    "title": "Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage",
+    "titleZh": "碱基编辑：无需 DNA 双链断裂的单碱基精准化学改写",
+    "shortLabel": "Base Editing",
+    "year": 2016,
+    "month": 5,
+    "pillar": "science",
+    "domain": "life",
+    "track": "life-gene",
+    "tier": 2,
+    "authors": "Alexis C. Komor, Yongjoo B. Kim, Michael S. Packer, John A. Zuris, David R. Liu",
+    "org": "Harvard University / Broad Institute",
+    "venue": "Nature 2016",
+    "summary": "将失活 Cas9 与胞苷脱氨酶融合构建胞嘧啶碱基编辑器（CBE），在不产生 DNA 双链断裂的前提下直接将 C·G 碱基对精准转化为 T·A，大幅降低插入缺失副产物与染色体易位风险。",
+    "impact": "开创无双链断裂的单碱基精修时代，催生多款临床基因药物",
+    "tags": [
+      "碱基编辑",
+      "CBE",
+      "点突变修复",
+      "精准医疗"
+    ],
+    "url": "https://doi.org/10.1038/nature17946",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/nature17946",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27096365/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4873371/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "crispr-cas9-2012",
+      "crispr-eukaryotic-2013"
+    ]
+  },
+  {
+    "id": "prime-editing-2019",
+    "title": "Search-and-replace genome editing without double-strand breaks or donor DNA",
+    "titleZh": "先导编辑（Prime Editing）：基因组“搜索与替换”通用工具",
+    "shortLabel": "Prime Editing",
+    "year": 2019,
+    "month": 12,
+    "pillar": "science",
+    "domain": "life",
+    "track": "life-gene",
+    "tier": 1,
+    "authors": "Andrew V. Anzalone, Peyton B. Randolph, Jessie R. Davis, David R. Liu, et al.",
+    "org": "Broad Institute / Harvard University",
+    "venue": "Nature 2019",
+    "summary": "融合 Cas9 切口酶、逆转录酶与含编辑模板的 pegRNA，无需双链断裂和外源供体 DNA 即可实现全部 12 种碱基替换及精准小片段插删，理论上可纠正近九成已知人类致病遗传变异。",
+    "impact": "将基因编辑升级为通用文字处理器，大幅拓展遗传病可治谱系",
+    "tags": [
+      "先导编辑",
+      "pegRNA",
+      "搜索替换",
+      "逆转录酶"
+    ],
+    "url": "https://doi.org/10.1038/s41586-019-1711-4",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-019-1711-4",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31634902/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6907074/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "base-editing-2016"
+    ]
+  },
+  {
+    "id": "bridge-rna-2024",
+    "title": "Bridge RNAs direct programmable recombination of target and donor DNA",
+    "titleZh": "桥接 RNA（Bridge RNA）介导的可编程大片段 DNA 重组",
+    "shortLabel": "Bridge RNA 重组",
+    "year": 2024,
+    "month": 6,
+    "pillar": "science",
+    "domain": "life",
+    "track": "life-gene",
+    "tier": 2,
+    "authors": "Matthew G. Durrant, Nicholas T. Perry, James J. Pai, Silvana Konermann, Patrick D. Hsu, et al.",
+    "org": "Arc Institute / UC Berkeley / University of Tokyo",
+    "venue": "Nature 2024",
+    "summary": "发现 IS110 家族转座子编码的双特异性桥接 RNA 系统，可通过独立编程靶标结合环与供体结合环，一步引导重组酶实现大片段 DNA 的精准插入、倒位与切除，超越传统 CRISPR 切割修复机制。",
+    "impact": "开辟超越 CRISPR 的全基因组尺度可编程 DNA 重排新范式",
+    "tags": [
+      "Bridge RNA",
+      "IS110 重组酶",
+      "大片段编辑",
+      "合成生物学"
+    ],
+    "url": "https://doi.org/10.1038/s41586-024-07552-4",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-024-07552-4",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38926615/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208160/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "crispr-cas9-2012",
+      "prime-editing-2019"
+    ]
+  },
+  {
+    "id": "personalized-in-vivo-crispr-2025",
+    "title": "Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease",
+    "titleZh": "全球首例按需定制体内碱基编辑疗法救治罕见病婴儿",
+    "shortLabel": "N=1 定制体内编辑",
+    "year": 2025,
+    "month": 5,
+    "pillar": "science",
+    "domain": "life",
+    "track": "life-gene",
+    "tier": 3,
+    "authors": "Kiran Musunuru, Sarah A. Grandinette, Xiao Wang, David R. Liu, Fyodor D. Urnov, Rebecca C. Ahrens-Nicklas, et al.",
+    "org": "CHOP / UPenn / Broad Institute / IGI",
+    "venue": "NEJM 2025",
+    "summary": "针对致命性 CPS1 缺陷新生儿，团队仅用 6 个月完成从基因诊断到脂质纳米颗粒（LNP）递送定制碱基编辑药物的研发与审批，首次实现面向单名患者的按需体内基因编辑临床救治。",
+    "impact": "验证 N=1 按需定制体内编辑可行性，开启罕见病治愈新纪元",
+    "tags": [
+      "体内基因编辑",
+      "个性化医疗",
+      "LNP 递送",
+      "碱基编辑临床"
+    ],
+    "url": "https://doi.org/10.1056/NEJMoa2504747",
+    "links": [
+      {
+        "label": "NEJM 原文 (DOI)",
+        "url": "https://doi.org/10.1056/NEJMoa2504747",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40373211/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "base-editing-2016",
+      "mrna-bnt162b2-2020"
+    ]
+  },
+  {
+    "id": "car-t-leukemia-2014",
+    "title": "Chimeric Antigen Receptor T Cells for Sustained Remissions in Leukemia",
+    "titleZh": "CD19 CAR-T 细胞疗法在难治性白血病实现持久完全缓解",
+    "shortLabel": "CAR-T 临床突破",
+    "year": 2014,
+    "month": 10,
+    "pillar": "science",
+    "domain": "life",
+    "track": "life-cell",
+    "tier": 2,
+    "authors": "Shannon L. Maude, Noelle Frey, Pamela A. Shaw, Carl H. June, Stephan A. Grupp, et al.",
+    "org": "University of Pennsylvania / CHOP",
+    "venue": "NEJM 2014",
+    "summary": "在 30 例复发难治性急性淋巴细胞白血病患者中应用靶向 CD19 的嵌合抗原受体 T 细胞（CTL019），实现高达 90% 的完全缓解率与长达 2 年的持久缓解，奠定活细胞免疫抗癌的临床基石。",
+    "impact": "推动全球首个 CAR-T 药物获批，开启肿瘤“活体细胞药物”时代",
+    "tags": [
+      "CAR-T",
+      "免疫细胞治疗",
+      "CD19",
+      "白血病"
+    ],
+    "url": "https://doi.org/10.1056/NEJMoa1407222",
+    "links": [
+      {
+        "label": "NEJM 原文 (DOI)",
+        "url": "https://doi.org/10.1056/NEJMoa1407222",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25317870/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267531/",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "drop-seq-2015",
+    "title": "Highly Parallel Genome-wide Expression Profiling of Individual Cells Using Nanoliter Droplets",
+    "titleZh": "Drop-seq 微液滴高通量单细胞转录组测序技术",
+    "shortLabel": "Drop-seq 单细胞",
+    "year": 2015,
+    "month": 5,
+    "pillar": "science",
+    "domain": "life",
+    "track": "life-cell",
+    "tier": 2,
+    "authors": "Evan Z. Macosko, Anindita Basu, Rahul Satija, Aviv Regev, Steven A. McCarroll, et al.",
+    "org": "Harvard Medical School / Broad Institute",
+    "venue": "Cell 2015",
+    "summary": "利用微流控纳升级液滴将数万个单细胞与带唯一分子条形码的微珠并行封装测序，将单细胞 RNA 测序成本降低两个数量级，使绘制全器官与人类细胞图谱在工程上成为现实。",
+    "impact": "引爆高通量单细胞组学革命，成为人类细胞图谱计划的核心技术底座",
+    "tags": [
+      "单细胞测序",
+      "Drop-seq",
+      "微流控",
+      "转录组"
+    ],
+    "url": "https://doi.org/10.1016/j.cell.2015.05.002",
+    "links": [
+      {
+        "label": "Cell 原文 (DOI)",
+        "url": "https://doi.org/10.1016/j.cell.2015.05.002",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26000488/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4481139/",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "spatial-transcriptomics-2016",
+    "title": "Visualization and analysis of gene expression in tissue sections by spatial transcriptomics",
+    "titleZh": "空间转录组学：在完整组织切片中原位绘制基因表达图谱",
+    "shortLabel": "空间转录组学",
+    "year": 2016,
+    "month": 7,
+    "pillar": "science",
+    "domain": "life",
+    "track": "life-cell",
+    "tier": 2,
+    "authors": "Patrik L. Ståhl, Fredrik Salmén, Sanja Vickovic, Jonas Frisén, Joakim Lundeberg, et al.",
+    "org": "SciLifeLab / KTH / Karolinska Institutet",
+    "venue": "Science 2016",
+    "summary": "将带空间位置条形码的反转录探针阵列与组织切片结合，在不破坏细胞空间结构的前提下实现全转录组原位捕获与可视化，弥补了传统单细胞测序丢失组织微环境位置信息的根本短板。",
+    "impact": "创立空间组学学科方向，推动肿瘤微环境与发育生物学进入三维原位时代",
+    "tags": [
+      "空间转录组",
+      "原位测序",
+      "组织微环境",
+      "多组学"
+    ],
+    "url": "https://doi.org/10.1126/science.aaf2403",
+    "links": [
+      {
+        "label": "Science 原文 (DOI)",
+        "url": "https://doi.org/10.1126/science.aaf2403",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27365449/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "drop-seq-2015"
+    ]
+  },
+  {
+    "id": "mrna-bnt162b2-2020",
+    "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine",
+    "titleZh": "BNT162b2 核苷修饰 mRNA-LNP 疫苗临床 III 期里程碑",
+    "shortLabel": "mRNA 疫苗突破",
+    "year": 2020,
+    "month": 12,
+    "pillar": "science",
+    "domain": "life",
+    "track": "life-cell",
+    "tier": 1,
+    "authors": "Fernando P. Polack, Stephen J. Thomas, Nicholas Kitchin, Ugur Sahin, William C. Gruber, et al.",
+    "org": "BioNTech / Pfizer",
+    "venue": "NEJM 2020",
+    "summary": "在逾 4.3 万名受试者的全球随机双盲 III 期临床试验中，验证核苷修饰 mRNA 联合脂质纳米颗粒（LNP）疫苗对新冠病毒达到 95% 保护效力，首次在人体大规模证实 mRNA 药物平台的安全性与高效性。",
+    "impact": "确立 mRNA-LNP 作为继小分子与抗体后的全新可编程药物模态",
+    "tags": [
+      "mRNA 疫苗",
+      "LNP 递送",
+      "核酸药物",
+      "临床里程碑"
+    ],
+    "url": "https://doi.org/10.1056/NEJMoa2034577",
+    "links": [
+      {
+        "label": "NEJM 原文 (DOI)",
+        "url": "https://doi.org/10.1056/NEJMoa2034577",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33301246/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7745181/",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "casgevy-scd-2024",
+    "title": "Exagamglogene Autotemcel for Severe Sickle Cell Disease",
+    "titleZh": "全球首款获批 CRISPR 基因编辑疗法 Casgevy 治疗镰刀型贫血",
+    "shortLabel": "Casgevy 获批临床",
+    "year": 2024,
+    "month": 5,
+    "pillar": "science",
+    "domain": "life",
+    "track": "life-cell",
+    "tier": 1,
+    "authors": "Haydar Frangoul, Franco Locatelli, Akshay Sharma, Stephan A. Grupp, et al.",
+    "org": "Vertex Pharmaceuticals / CRISPR Therapeutics / CHOP",
+    "venue": "NEJM 2024",
+    "summary": "公布首款获批 CRISPR 疗法 Exa-cel（Casgevy）临床结果：体外编辑造血干细胞 BCL11A 增强子激活胎儿血红蛋白，使 97% 重度镰刀型贫血患者连续 12 个月免于血管闭塞危象。",
+    "impact": "标志 CRISPR 从实验室发现正式跨入商业化人类遗传病功能性治愈时代",
+    "tags": [
+      "Casgevy",
+      "CRISPR 临床",
+      "造血干细胞",
+      "镰刀型贫血"
+    ],
+    "url": "https://doi.org/10.1056/NEJMoa2309676",
+    "links": [
+      {
+        "label": "NEJM 原文 (DOI)",
+        "url": "https://doi.org/10.1056/NEJMoa2309676",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38661449/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "crispr-cas9-2012",
+      "crispr-eukaryotic-2013"
+    ]
+  },
+  {
+    "id": "in-vivo-car-t-2025",
+    "title": "In vivo CAR T cell generation to treat cancer and autoimmune disease",
+    "titleZh": "靶向 LNP-mRNA 体内直接生成 CAR-T 细胞治疗肿瘤与自免病",
+    "shortLabel": "体内 CAR-T 生成",
+    "year": 2025,
+    "month": 6,
+    "pillar": "science",
+    "domain": "life",
+    "track": "life-cell",
+    "tier": 3,
+    "authors": "Theresa L. Hunter, Yanjie Bao, Yan Zhang, Daiki Matsuda, Haig Aghajanian, Carl H. June, et al.",
+    "org": "Capstan Therapeutics / University of Pennsylvania",
+    "venue": "Science 2025",
+    "summary": "开发偶联抗 CD8 抗体的靶向脂质纳米颗粒（tLNP），将编码抗 CD19 CAR 的 mRNA 直接静脉递送至体内 T 细胞，无需体外细胞制备与清淋化疗即可在小鼠与非人灵长类动物中高效清除 B 细胞肿瘤并重置免疫。",
+    "impact": "将繁琐昂贵的体外 CAR-T 转化为现成可重复给药的体内疗法",
+    "tags": [
+      "体内 CAR-T",
+      "靶向 LNP",
+      "mRNA 递送",
+      "自身免疫病"
+    ],
+    "url": "https://doi.org/10.1126/science.ads8473",
+    "links": [
+      {
+        "label": "Science 原文 (DOI)",
+        "url": "https://doi.org/10.1126/science.ads8473",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40536974/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "car-t-leukemia-2014",
+      "mrna-bnt162b2-2020"
+    ]
+  },
+  {
+    "id": "sycamore-2019",
+    "title": "Quantum supremacy using a programmable superconducting processor",
+    "titleZh": "悬铃木（Sycamore）53 比特超导处理器首次实现量子优越性",
+    "shortLabel": "Sycamore 量子优越性",
+    "year": 2019,
+    "month": 10,
+    "pillar": "science",
+    "domain": "quantum",
+    "track": "q-ec",
+    "tier": 1,
+    "authors": "Frank Arute, Kunal Arya, Ryan Babbush, John M. Martinis, Sergio Boixo, et al.",
+    "org": "Google AI Quantum",
+    "venue": "Nature 2019",
+    "summary": "研制 53 个可用量子比特的可编程超导处理器 Sycamore，在约 200 秒内完成随机量子线路采样任务，首次在实验上展示了真实量子硬件超越当时最先进经典超级计算机的计算能力边界。",
+    "impact": "成为量子计算迈入“量子优越性”与含噪中等规模量子时代的标志性里程碑",
+    "tags": [
+      "量子优越性",
+      "Sycamore",
+      "超导量子比特",
+      "随机线路采样"
+    ],
+    "url": "https://doi.org/10.1038/s41586-019-1666-5",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-019-1666-5",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31645734/",
+        "type": "venue"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "jiuzhang-2020",
+    "title": "Quantum computational advantage using photons",
+    "titleZh": "“九章”光量子计算原型机实现高斯玻色采样量子优越性",
+    "shortLabel": "九章光量子优越性",
+    "year": 2020,
+    "month": 12,
+    "pillar": "science",
+    "domain": "quantum",
+    "track": "q-ec",
+    "tier": 2,
+    "authors": "Han-Sen Zhong, Hui Wang, Yu-Hao Deng, Chao-Yang Lu, Jian-Wei Pan, et al.",
+    "org": "中国科学技术大学 (USTC)",
+    "venue": "Science 2020",
+    "summary": "构建 76 光子 100 模式的高斯玻色采样光量子原型机“九章”，在室温光学干涉网络中实现 10^30 维态空间采样，继超导路线之后首次在光子物理体系上确立量子计算优越性。",
+    "impact": "证明非超导物理体系同样可达成量子优越性，确立光量子核心路线地位",
+    "tags": [
+      "九章",
+      "高斯玻色采样",
+      "光量子计算",
+      "量子优越性"
+    ],
+    "url": "https://doi.org/10.1126/science.abe8770",
+    "links": [
+      {
+        "label": "Science 原文 (DOI)",
+        "url": "https://doi.org/10.1126/science.abe8770",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2012.01625",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "sycamore-2019"
+    ]
+  },
+  {
+    "id": "surface-code-d5-2023",
+    "title": "Suppressing quantum errors by scaling a surface code logical qubit",
+    "titleZh": "Google 首次在超导表面码上实现扩展码距抑制逻辑错误",
+    "shortLabel": "表面码 d=5 抑错",
+    "year": 2023,
+    "month": 2,
+    "pillar": "science",
+    "domain": "quantum",
+    "track": "q-ec",
+    "tier": 2,
+    "authors": "Google Quantum AI (Rajeev Acharya, Igor Aleiner, Richard Allen, Julian Kelly, et al.)",
+    "org": "Google Quantum AI",
+    "venue": "Nature 2023",
+    "summary": "在第三代超导处理器上对比码距 d=3（17 物理比特）与 d=5（49 物理比特）表面码逻辑量子比特，首次在实验上观测到扩大编码规模使逻辑错误率不升反降的临界拐点，迈出容错纠错关键一步。",
+    "impact": "首次实验验证“增加物理比特数可净降低逻辑错误率”的纠错扩展定律",
+    "tags": [
+      "表面码",
+      "量子纠错",
+      "逻辑量子比特",
+      "超导量子"
+    ],
+    "url": "https://doi.org/10.1038/s41586-022-05434-1",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-022-05434-1",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2207.06431",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "sycamore-2019"
+    ]
+  },
+  {
+    "id": "ibm-qldpc-2024",
+    "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+    "titleZh": "IBM 提出高阈值低开销 qLDPC（Gross Code）量子纠错码",
+    "shortLabel": "IBM qLDPC 纠错码",
+    "year": 2024,
+    "month": 3,
+    "pillar": "science",
+    "domain": "quantum",
+    "track": "q-ec",
+    "tier": 2,
+    "authors": "Sergey Bravyi, Andrew W. Cross, Jay M. Gambetta, Dmitri Maslov, Patrick Rall, Theodore J. Yoder",
+    "org": "IBM Quantum",
+    "venue": "Nature 2024",
+    "summary": "提出基于双变量循环图的量子低密度奇偶校验码（qLDPC / Gross Code），仅用 288 个物理比特即可编码 12 个码距 d=12 的逻辑比特，在保持与表面码相当高阈值的同时将物理比特开销降低约 10 倍。",
+    "impact": "打破表面码高资源开销瓶颈，重塑未来百万级容错量子计算机架构蓝图",
+    "tags": [
+      "qLDPC",
+      "Gross Code",
+      "低开销纠错",
+      "容错存储"
+    ],
+    "url": "https://doi.org/10.1038/s41586-024-07107-7",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-024-07107-7",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2308.07915",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "surface-code-d5-2023"
+    ]
+  },
+  {
+    "id": "google-willow-2024",
+    "title": "Quantum error correction below the surface code threshold",
+    "titleZh": "Google Willow 处理器历史性实现阈值下指数级量子纠错",
+    "shortLabel": "Willow 阈值下纠错",
+    "year": 2024,
+    "month": 12,
+    "pillar": "science",
+    "domain": "quantum",
+    "track": "q-ec",
+    "tier": 1,
+    "authors": "Google Quantum AI and Collaborators (Rajeev Acharya, Laleh Aghababaie-Beni, Igor Aleiner, et al.)",
+    "org": "Google Quantum AI",
+    "venue": "Nature 2024",
+    "summary": "在 105 比特超导芯片 Willow 上将表面码从码距 d=3、d=5 扩展至 d=7，首次实现每增大一档码距逻辑错误率即减半的指数级抑错，并使逻辑比特寿命超越单物理比特，完成近三十年量子纠错核心验证。",
+    "impact": "攻克量子计算三十年来核心障碍，确证规模化容错量子纠错的物理可行性",
+    "tags": [
+      "Willow",
+      "阈值下纠错",
+      "指数级抑错",
+      "表面码 d=7"
+    ],
+    "url": "https://doi.org/10.1038/s41586-024-08449-y",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-024-08449-y",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2408.13687",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "surface-code-d5-2023"
+    ]
+  },
+  {
+    "id": "logical-magic-state-2025",
+    "title": "Experimental demonstration of logical magic state distillation",
+    "titleZh": "中性原子逻辑比特上首次实验实现魔术态蒸馏",
+    "shortLabel": "逻辑魔术态蒸馏",
+    "year": 2025,
+    "month": 9,
+    "pillar": "science",
+    "domain": "quantum",
+    "track": "q-ec",
+    "tier": 3,
+    "authors": "Pedro Sales Rodriguez, John M. Robinson, Paul Niklas Jepsen, Dolev Bluvstein, Mikhail D. Lukin, et al.",
+    "org": "QuEra / Harvard University / MIT",
+    "venue": "Nature 2025",
+    "summary": "在可重构中性原子量子处理器上，首次对编码在 d=3 与 d=5 色码中的多个逻辑量子比特执行并行魔术态蒸馏，观测到输出逻辑魔术态保真度显著高于输入态，补齐通用容错非 Clifford 门的关键拼图。",
+    "impact": "打通通用容错量子计算所需魔术态提纯链路，迈向实用逻辑线路运行",
+    "tags": [
+      "魔术态蒸馏",
+      "色码",
+      "通用容错",
+      "非 Clifford 门"
+    ],
+    "url": "https://doi.org/10.1038/s41586-025-09367-3",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-025-09367-3",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2412.15165",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "logical-neutral-atom-2024",
+      "google-willow-2024"
+    ]
+  },
+  {
+    "id": "neutral-atom-51-2017",
+    "title": "Probing many-body dynamics on a 51-atom quantum simulator",
+    "titleZh": "51 比特可编程里德堡中性原子光镊阵列量子模拟器",
+    "shortLabel": "51 原子光镊阵列",
+    "year": 2017,
+    "month": 11,
+    "pillar": "science",
+    "domain": "quantum",
+    "track": "q-hw",
+    "tier": 2,
+    "authors": "Hannes Bernien, Sylvain Schwartz, Alexander Keesling, Vladan Vuletić, Mikhail D. Lukin, et al.",
+    "org": "Harvard University / MIT",
+    "venue": "Nature 2017",
+    "summary": "利用光学镊子确定性排布 51 个冷铷原子并结合强相干里德堡相互作用，构建高度可编程的量子多体自旋模拟器，观测到量子相变与量子多体疤痕振荡，确立中性原子作为量子计算主力硬件路线。",
+    "impact": "开创光镊里德堡原子阵列范式，为可扩展中性原子逻辑处理器奠基",
+    "tags": [
+      "中性原子",
+      "光镊阵列",
+      "里德堡态",
+      "量子模拟"
+    ],
+    "url": "https://doi.org/10.1038/nature24622",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/nature24622",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/1707.04344",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "logical-neutral-atom-2024",
+    "title": "Logical quantum processor based on reconfigurable atom arrays",
+    "titleZh": "48 逻辑量子比特可重构中性原子容错处理器",
+    "shortLabel": "48 逻辑比特原子机",
+    "year": 2024,
+    "month": 2,
+    "pillar": "science",
+    "domain": "quantum",
+    "track": "q-hw",
+    "tier": 1,
+    "authors": "Dolev Bluvstein, Simon J. Evered, Alexandra A. Geim, Sophie H. Li, Mikhail D. Lukin, et al.",
+    "org": "Harvard University / MIT / QuEra",
+    "venue": "Nature 2024",
+    "summary": "依托光镊动态穿梭与分区操控架构，在 280 个物理中性原子中同时编码多达 48 个逻辑量子比特并执行数百个容错横向逻辑门与纠缠操作，展现出比物理比特更高的逻辑线路保真度。",
+    "impact": "引领量子硬件从含噪物理比特正式跨越至大规模可编程逻辑处理器时代",
+    "tags": [
+      "逻辑量子处理器",
+      "中性原子",
+      "48 逻辑比特",
+      "横向门"
+    ],
+    "url": "https://doi.org/10.1038/s41586-023-06927-3",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-023-06927-3",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2312.03982",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "neutral-atom-51-2017"
+    ]
+  },
+  {
+    "id": "zuchongzhi-3-2025",
+    "title": "Establishing a New Benchmark in Quantum Computational Advantage with 105-qubit Zuchongzhi 3.0 Processor",
+    "titleZh": "105 比特“祖冲之三号”超导量子处理器刷新量子优越性纪录",
+    "shortLabel": "祖冲之三号 105 比特",
+    "year": 2025,
+    "month": 3,
+    "pillar": "science",
+    "domain": "quantum",
+    "track": "q-hw",
+    "tier": 3,
+    "authors": "Dongxin Gao, Daojin Fan, Chen Zha, Xiaobo Zhu, Jian-Wei Pan, et al.",
+    "org": "中国科学技术大学 (USTC)",
+    "venue": "PRL 2025",
+    "summary": "研制含 105 个可调耦合超导量子比特的“祖冲之三号”处理器，双比特门保真度达 99.62%，完成 83 比特 32 层随机线路采样，处理速度较当时全球最快经典超算高出 15 个数量级。",
+    "impact": "大幅拉大超导量子体系相对经典超算的算力代差，支撑码距 7 表面码探索",
+    "tags": [
+      "祖冲之三号",
+      "105 比特",
+      "超导芯片",
+      "量子优越性"
+    ],
+    "url": "https://doi.org/10.1103/PhysRevLett.134.090601",
+    "links": [
+      {
+        "label": "PRL 原文 (DOI)",
+        "url": "https://doi.org/10.1103/PhysRevLett.134.090601",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2412.11924",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "sycamore-2019"
+    ]
+  },
+  {
+    "id": "psiquantum-photonic-2025",
+    "title": "A manufacturable platform for photonic quantum computing",
+    "titleZh": "基于 300mm 半导体产线的可量产集成光量子计算芯片平台",
+    "shortLabel": "可量产光量子芯片",
+    "year": 2025,
+    "month": 5,
+    "pillar": "science",
+    "domain": "quantum",
+    "track": "q-hw",
+    "tier": 3,
+    "authors": "PsiQuantum Team (Koen Alexander, Andrea Bahgat, Avishai Benyamini, Jeremy O'Brien, et al.)",
+    "org": "PsiQuantum / GlobalFoundries",
+    "venue": "Nature 2025",
+    "summary": "依托商业 300mm 硅光晶圆代工产线集成氮化硅低损波导、钛酸钡高速电光调制器与超导纳米线单光子探测器，在片上实现 99.98% 单比特态制备与 99.5% 芯片间纠缠互连，打通光量子芯片工业化制造链路。",
+    "impact": "证明百万比特级光量子硬件可借力成熟半导体代工体系实现规模化量产",
+    "tags": [
+      "硅光量子芯片",
+      "钛酸钡调制器",
+      "300mm 晶圆",
+      "光量子硬件"
+    ],
+    "url": "https://doi.org/10.1038/s41586-025-08820-7",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-025-08820-7",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2404.17570",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "jiuzhang-2020"
+    ]
+  },
+  {
+    "id": "continuous-3000-qubit-2025",
+    "title": "Continuous operation of a coherent 3,000-qubit system",
+    "titleZh": "3,000 量子比特中性原子阵列实现两小时以上连续相干运行",
+    "shortLabel": "3000 比特连续运行",
+    "year": 2025,
+    "month": 10,
+    "pillar": "science",
+    "domain": "quantum",
+    "track": "q-hw",
+    "tier": 2,
+    "authors": "Neng-Chun Chiu, Elias C. Trapp, Jinen Guo, Dolev Bluvstein, Mikhail D. Lukin, et al.",
+    "org": "Harvard University / MIT",
+    "venue": "Nature 2025",
+    "summary": "利用双层光晶格传送带与光镊实时补充丢失原子，在保持量子相干性的前提下将超过 3,000 个中性原子量子比特持续稳定运行逾两小时，彻底攻克中性原子平台因原子逃逸导致的运行时间瓶颈。",
+    "impact": "解除中性原子架构最长计算深度限制，为深度容错量子算法扫清物理障碍",
+    "tags": [
+      "3000 比特",
+      "连续补充",
+      "中性原子",
+      "长相干运行"
+    ],
+    "url": "https://doi.org/10.1038/s41586-025-09596-6",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-025-09596-6",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2506.20660",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "logical-neutral-atom-2024"
+    ]
+  },
+  {
+    "id": "wendelstein-7x-2021",
+    "title": "Demonstration of reduced neoclassical energy transport in Wendelstein 7-X",
+    "titleZh": "Wendelstein 7-X 仿星器证实三维磁场优化降低新经典输运",
+    "shortLabel": "W7-X 仿星器验证",
+    "year": 2021,
+    "month": 8,
+    "pillar": "science",
+    "domain": "energy",
+    "track": "en-fusion",
+    "tier": 3,
+    "authors": "C. D. Beidler, H. M. Smith, A. Alonso, T. Sunn Pedersen, W7-X Team, et al.",
+    "org": "Max Planck Institute for Plasma Physics (IPP)",
+    "venue": "Nature 2021",
+    "summary": "在德国大型超导仿星器 Wendelstein 7-X 上通过创纪录高聚变三重积实验，首次直接证实经过计算优化的三维准等动力磁场位形可将新经典能量损失大幅压低，验证无破裂稳态磁约束路线。",
+    "impact": "确认现代优化仿星器可媲美托卡马克约束品质，点燃全球仿星器聚变浪潮",
+    "tags": [
+      "仿星器",
+      "W7-X",
+      "新经典输运",
+      "稳态核聚变"
+    ],
+    "url": "https://doi.org/10.1038/s41586-021-03687-w",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-021-03687-w",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34381232/",
+        "type": "venue"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "nif-burning-plasma-2022",
+    "title": "Burning plasma achieved in inertial fusion",
+    "titleZh": "美国国家点火装置（NIF）首次在实验室实现惯性约束燃烧等离子体",
+    "shortLabel": "NIF 燃烧等离子体",
+    "year": 2022,
+    "month": 1,
+    "pillar": "science",
+    "domain": "energy",
+    "track": "en-fusion",
+    "tier": 2,
+    "authors": "A. B. Zylstra, O. A. Hurricane, D. A. Callahan, A. L. Kritcher, et al.",
+    "org": "Lawrence Livermore National Laboratory (LLNL)",
+    "venue": "Nature 2022",
+    "summary": "通过改进高密度碳靶丸与黑腔对称性，NIF 在激光间接驱动内爆中首次实现 α 粒子自加热功率超过外部输入驱动功率，正式进入“燃烧等离子体”区段，为随后突破点火阈值奠定直接物理基础。",
+    "impact": "人类首次在实验室获得自持主导加热的聚变等离子体，直通点火临界点",
+    "tags": [
+      "燃烧等离子体",
+      "惯性约束",
+      "NIF",
+      "α 粒子自加热"
+    ],
+    "url": "https://doi.org/10.1038/s41586-021-04281-w",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-021-04281-w",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35082418/",
+        "type": "venue"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "deepmind-tokamak-2022",
+    "title": "Magnetic control of tokamak plasmas through deep reinforcement learning",
+    "titleZh": "DeepMind 与 EPFL 深度强化学习实时操控托卡马克等离子体",
+    "shortLabel": "AI 托卡马克磁控",
+    "year": 2022,
+    "month": 2,
+    "pillar": "science",
+    "domain": "energy",
+    "track": "en-fusion",
+    "tier": 2,
+    "authors": "Jonas Degrave, Federico Felici, Jonas Buchli, Ambrogio Fasoli, Martin Riedmiller, et al.",
+    "org": "DeepMind / EPFL Swiss Plasma Center",
+    "venue": "Nature 2022",
+    "summary": "在物理仿真环境中训练深度强化学习控制器并直接零样本部署至真实 TCV 托卡马克装置，以每秒一万次频率协同驱动 19 组磁线圈，精准塑形出拉长形、负三角形乃至双液滴等复杂等离子体位形。",
+    "impact": "开创 AI 自主实时控制核聚变等离子体的全新范式，大幅缩短磁控研发周期",
+    "tags": [
+      "深度强化学习",
+      "托卡马克",
+      "等离子体控制",
+      "AI4Fusion"
+    ],
+    "url": "https://doi.org/10.1038/s41586-021-04301-9",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-021-04301-9",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35173339/",
+        "type": "venue"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "nif-ignition-2024",
+    "title": "Achievement of Target Gain Larger than Unity in an Inertial Fusion Experiment",
+    "titleZh": "NIF 核聚变点火突破：首次实现靶增益 Q>1（科学净能量增益）",
+    "shortLabel": "NIF 点火 Q>1",
+    "year": 2024,
+    "month": 2,
+    "pillar": "science",
+    "domain": "energy",
+    "track": "en-fusion",
+    "tier": 1,
+    "authors": "H. Abu-Shawareb, R. Acree, P. Adams, Indirect Drive ICF Collaboration, et al.",
+    "org": "Lawrence Livermore National Laboratory (LLNL)",
+    "venue": "PRL 2024",
+    "summary": "同行评审正式发表 NIF 2022 年 12 月历史性点火实验：2.05 MJ 激光脉冲驱动氘氚靶丸释放 3.15 MJ 聚变能量，靶能量增益达到 1.5，首次在地球实验室跨越劳森判据与科学能量盈亏平衡点。",
+    "impact": "六十余年可控核聚变史上的分水岭，首次证实实验室净能量增益可行",
+    "tags": [
+      "核聚变点火",
+      "科学净增益",
+      "NIF",
+      "惯性约束"
+    ],
+    "url": "https://doi.org/10.1103/PhysRevLett.132.065102",
+    "links": [
+      {
+        "label": "PRL 原文 (DOI)",
+        "url": "https://doi.org/10.1103/PhysRevLett.132.065102",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "nif-burning-plasma-2022"
+    ]
+  },
+  {
+    "id": "sparc-tfmc-2024",
+    "title": "The SPARC Toroidal Field Model Coil Program",
+    "titleZh": "MIT 与 CFS 完成 20T REBCO 高温超导聚变大磁体验证",
+    "shortLabel": "SPARC 20T 超导磁体",
+    "year": 2024,
+    "month": 3,
+    "pillar": "science",
+    "domain": "energy",
+    "track": "en-fusion",
+    "tier": 2,
+    "authors": "Zachary S. Hartwig, Rui F. Vieira, Brandon N. Sorbom, Dennis G. Whyte, et al.",
+    "org": "MIT PSFC / Commonwealth Fusion Systems",
+    "venue": "IEEE Trans. Appl. Supercond. 2024",
+    "summary": "系统发布全球首台全尺寸无绝缘 REBCO 高温超导环向场模型线圈（TFMC）研制与测试成果，成功达到 20 特斯拉创纪录峰值磁场并验证失超自保护能力，使紧凑型高场托卡马克工程化成为现实。",
+    "impact": "将核聚变反应堆体积缩减数十倍，直接引爆全球高温超导商业聚变赛跑",
+    "tags": [
+      "高温超导",
+      "REBCO 磁体",
+      "20 特斯拉",
+      "紧凑型托卡马克"
+    ],
+    "url": "https://doi.org/10.1109/TASC.2023.3332613",
+    "links": [
+      {
+        "label": "IEEE 原文 (DOI)",
+        "url": "https://doi.org/10.1109/TASC.2023.3332613",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2308.12301",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "jet-dt-69mj-2026",
+    "title": "Results from the last DD and DT JET campaigns in the framework of the EUROfusion Tokamak Exploitation Work Package activity",
+    "titleZh": "欧洲 JET 托卡马克收官氘氚实验创 69 MJ 磁约束聚变能量世界纪录",
+    "shortLabel": "JET 69 MJ 氘氚纪录",
+    "year": 2026,
+    "month": 8,
+    "pillar": "science",
+    "domain": "energy",
+    "track": "en-fusion",
+    "tier": 3,
+    "authors": "N. Vianello, E. Joffrin, M. Baruzzo, EUROfusion Tokamak Exploitation Team, et al.",
+    "org": "EUROfusion / UKAEA JET",
+    "venue": "Nuclear Fusion 2026",
+    "summary": "总结欧洲联合环（JET）退役前最终氘氚运行轮次（DTE3）成果：在类 ITER 金属壁条件下产出创纪录的 69 MJ 聚变总能量，验证实时氘氚燃料配比控制、碎冰弹丸破裂缓解与先进偏滤器排热方案。",
+    "impact": "为 ITER 与下一代示范聚变堆留下不可替代的真实氘氚核运行基准数据",
+    "tags": [
+      "JET",
+      "氘氚聚变",
+      "69 MJ 纪录",
+      "ITER 基准"
+    ],
+    "url": "https://doi.org/10.1088/1741-4326/ae71ec",
+    "links": [
+      {
+        "label": "Nuclear Fusion 原文 (DOI)",
+        "url": "https://doi.org/10.1088/1741-4326/ae71ec",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "sparc-tfmc-2024",
+      "deepmind-tokamak-2022"
+    ]
+  },
+  {
+    "id": "perovskite-solid-state-2012",
+    "title": "Efficient Hybrid Solar Cells Based on Meso-Superstructured Organometal Halide Perovskites",
+    "titleZh": "全固态有机-无机卤化物钙钛矿太阳能电池效率破 10% 奠基之作",
+    "shortLabel": "固态钙钛矿光伏",
+    "year": 2012,
+    "month": 11,
+    "pillar": "science",
+    "domain": "energy",
+    "track": "en-storage",
+    "tier": 1,
+    "authors": "Michael M. Lee, Joël Teuscher, Tsutomu Miyasaka, Takurou N. Murakami, Henry J. Snaith",
+    "org": "University of Oxford / Toin University of Yokohama",
+    "venue": "Science 2012",
+    "summary": "以绝缘氧化铝介孔支架替代传统二氧化钛并结合固态空穴传输层，首次证明金属卤化物钙钛矿自身兼具高效光吸收与双极性载流子输运能力，将固态钙钛矿光伏效率一举提升至 10.9%。",
+    "impact": "引爆二十一世纪增长最快的新型光伏材料革命，开启钙钛矿黄金十年",
+    "tags": [
+      "钙钛矿光伏",
+      "全固态电池",
+      "介孔超结构",
+      "新能源"
+    ],
+    "url": "https://doi.org/10.1126/science.1228604",
+    "links": [
+      {
+        "label": "Science 原文 (DOI)",
+        "url": "https://doi.org/10.1126/science.1228604",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23042296/",
+        "type": "venue"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "samsung-agc-ssb-2020",
+    "title": "High-energy long-cycling all-solid-state lithium metal batteries enabled by silver-carbon composite anodes",
+    "titleZh": "银碳复合负极全固态锂金属电池：900 Wh/L 能量密度与千次循环",
+    "shortLabel": "Ag-C 全固态电池",
+    "year": 2020,
+    "month": 4,
+    "pillar": "science",
+    "domain": "energy",
+    "track": "en-storage",
+    "tier": 1,
+    "authors": "Yong-Gun Lee, Satoshi Fujiki, Changhoon Jung, Dongmin Im, et al.",
+    "org": "Samsung Advanced Institute of Technology (SAIT)",
+    "venue": "Nature Energy 2020",
+    "summary": "提出 5 微米银碳（Ag-C）纳米复合层替代厚锂金属箔，配合硫化物固态电解质有效引导锂金属均匀沉积并抑制枝晶穿透，使 0.6 Ah 软包全固态电池能量密度突破 900 Wh/L 且稳定循环超 1,000 次。",
+    "impact": "确立“无负极银碳层 + 硫化物电解质”全固态电池实用化经典标杆架构",
+    "tags": [
+      "全固态电池",
+      "银碳负极",
+      "硫化物电解质",
+      "无枝晶"
+    ],
+    "url": "https://doi.org/10.1038/s41560-020-0575-z",
+    "links": [
+      {
+        "label": "Nature Energy 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41560-020-0575-z",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "perovskite-si-tandem-2023",
+    "title": "Interface engineering for high-performance, triple-halide perovskite-silicon tandem solar cells",
+    "titleZh": "三卤化物钙钛矿/晶硅叠层光伏突破 32.5% 认证效率",
+    "shortLabel": "32.5% 钙硅叠层",
+    "year": 2023,
+    "month": 7,
+    "pillar": "science",
+    "domain": "energy",
+    "track": "en-storage",
+    "tier": 2,
+    "authors": "Silvia Mariotti, Eike Köhnen, Florian Scheler, Steve Albrecht, et al.",
+    "org": "Helmholtz-Zentrum Berlin (HZB)",
+    "venue": "Science 2023",
+    "summary": "在三卤化物宽带隙钙钛矿与电子传输层界面引入哌嗪碘化物钝化调控能带排列，大幅降低非辐射复合损失，将单片钙钛矿/晶硅叠层电池开路电压推近 2.0 V、认证转换效率推升至 32.5%。",
+    "impact": "跨越单结晶硅理论效率天花板，确立钙钛矿/硅叠层产业化技术路线",
+    "tags": [
+      "钙钛矿叠层",
+      "界面钝化",
+      "32.5% 效率",
+      "晶硅光伏"
+    ],
+    "url": "https://doi.org/10.1126/science.adf5872",
+    "links": [
+      {
+        "label": "Science 原文 (DOI)",
+        "url": "https://doi.org/10.1126/science.adf5872",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37410849/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "perovskite-solid-state-2012"
+    ]
+  },
+  {
+    "id": "perovskite-si-bilayer-2024",
+    "title": "Perovskite/silicon tandem solar cells with bilayer interface passivation",
+    "titleZh": "双层界面钝化助力钙钛矿/晶硅叠层电池突破 33.9% 世界纪录",
+    "shortLabel": "33.9% 双层钝化叠层",
+    "year": 2024,
+    "month": 11,
+    "pillar": "science",
+    "domain": "energy",
+    "track": "en-storage",
+    "tier": 3,
+    "authors": "Jiang Liu, Yongcai He, Lei Ding, Xixiang Xu, Bo He, et al.",
+    "org": "隆基绿能 (LONGi) / 苏州大学 / 香港理工大学",
+    "venue": "Nature 2024",
+    "summary": "在绒面晶硅底电池上构筑氟化锂沉积与有机二铵盐协同的双层界面钝化结构，兼顾场效应钝化与高效电子抽取，实现经认证的 33.9% 钙钛矿/晶硅叠层转换效率，正式超越单结电池 Shockley-Queisser 极限。",
+    "impact": "首次在工业级绒面硅基底刷新叠层光伏世界纪录，加速商业组件落地",
+    "tags": [
+      "双层钝化",
+      "33.9% 纪录",
+      "叠层电池",
+      "隆基绿能"
+    ],
+    "url": "https://doi.org/10.1038/s41586-024-07997-7",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-024-07997-7",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39236747/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "perovskite-si-tandem-2023"
+    ]
+  },
+  {
+    "id": "all-solid-state-li-s-2025",
+    "title": "All-solid-state Li-S batteries with fast solid-solid sulfur reaction",
+    "titleZh": "玻璃态氧化还原介导电解质实现超快充与 2.5 万次循环全固态锂硫电池",
+    "shortLabel": "超快充全固态锂硫",
+    "year": 2025,
+    "month": 1,
+    "pillar": "science",
+    "domain": "energy",
+    "track": "en-storage",
+    "tier": 3,
+    "authors": "Huimin Song, Konrad Münch, Xu Liu, Jürgen Janek, Quanquan Pang, et al.",
+    "org": "北京大学 / 吉森大学 / KIT",
+    "venue": "Nature 2025",
+    "summary": "设计兼具超离子电导与表面碘氧化还原介导功能的 LBPSI 玻璃态固态电解质，攻克全固态锂硫电池固-固界面硫转化动力学迟缓难题，实现 150C 极速充电及 5C 下 25,000 次循环 80.2% 容量保持率。",
+    "impact": "突破全固态高比能锂硫电池倍率与寿命瓶颈，拓展低成本储能新维度",
+    "tags": [
+      "全固态锂硫电池",
+      "玻璃态电解质",
+      "氧化还原介导",
+      "超快充"
+    ],
+    "url": "https://doi.org/10.1038/s41586-024-08298-9",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-024-08298-9",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39814898/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "samsung-agc-ssb-2020"
+    ]
+  },
+  {
+    "id": "h2s-superconductor-2015",
+    "title": "Conventional superconductivity at 203 kelvin at high pressures in the sulfur hydride system",
+    "titleZh": "高压硫化氢体系实现 203 K 常规超导，刷新超导转变温度纪录",
+    "shortLabel": "203 K 高压氢化物超导",
+    "year": 2015,
+    "month": 9,
+    "pillar": "science",
+    "domain": "materials",
+    "track": "mat-super",
+    "tier": 2,
+    "authors": "A. P. Drozdov, M. I. Eremets, I. A. Troyan, V. Ksenofontov, S. I. Shylin",
+    "org": "Max Planck Institute for Chemistry",
+    "venue": "Nature 2015",
+    "summary": "在约 155 GPa 超高压下观测到硫化氢（H3S）体系出现零电阻与迈斯纳效应，超导临界温度高达 203 K（-70 °C）并证实同位素效应，首次验证富氢材料通过声子耦合迈向近室温超导的物理路径。",
+    "impact": "打破铜氧化物保持数十年的 Tc 纪录，引爆高压富氢超导体探索热潮",
+    "tags": [
+      "氢化物超导",
+      "203 K",
+      "高压物理",
+      "BCS 机制"
+    ],
+    "url": "https://doi.org/10.1038/nature14964",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/nature14964",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26280333/",
+        "type": "venue"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "magic-angle-graphene-2018",
+    "title": "Unconventional superconductivity in magic-angle graphene superlattices",
+    "titleZh": "魔角双层转角石墨烯发现平带非常规超导，创立转角电子学",
+    "shortLabel": "魔角石墨烯超导",
+    "year": 2018,
+    "month": 4,
+    "pillar": "science",
+    "domain": "materials",
+    "track": "mat-super",
+    "tier": 1,
+    "authors": "Yuan Cao, Valla Fatemi, Shiang Fang, Kenji Watanabe, Takashi Taniguchi, Efthimios Kaxiras, Pablo Jarillo-Herrero",
+    "org": "MIT / Harvard University / NIMS",
+    "venue": "Nature 2018",
+    "summary": "将两层石墨烯精确扭转至约 1.1°“魔角”形成莫尔超晶格平带，仅通过静电栅压调控载流子浓度即在关联绝缘态附近诱导出非常规超导电性，构建出高度可控的二维强关联量子物理模拟平台。",
+    "impact": "开创转角电子学（Twistronics），革新二维强关联凝聚态研究",
+    "tags": [
+      "魔角石墨烯",
+      "莫尔超晶格",
+      "转角电子学",
+      "非常规超导"
+    ],
+    "url": "https://doi.org/10.1038/nature26160",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/nature26160",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29512651/",
+        "type": "venue"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "nickelate-la3ni2o7-2023",
+    "title": "Signatures of superconductivity near 80 K in a nickelate under high pressure",
+    "titleZh": "双层镍氧化物 La3Ni2O7 高压下实现近 80 K 液氮温区超导",
+    "shortLabel": "La3Ni2O7 80K 超导",
+    "year": 2023,
+    "month": 9,
+    "pillar": "science",
+    "domain": "materials",
+    "track": "mat-super",
+    "tier": 1,
+    "authors": "Hualei Sun, Mengwu Huo, Xunwu Hu, Jingyuan Li, Meng Wang, et al.",
+    "org": "中山大学 / 清华大学 / 中科院物理所",
+    "venue": "Nature 2023",
+    "summary": "首次在双层镍氧化物 La3Ni2O7 单晶中于 14–43.5 GPa 压力下观测到起始转变温度达 80 K 的超导迹象，突破液氮沸点（77 K），确立继铜基和铁基之后的全新高温超导家族。",
+    "impact": "发现第二个液氮温区氧化物超导体系，为破解高温超导机理提供新钥匙",
+    "tags": [
+      "镍基高温超导",
+      "La3Ni2O7",
+      "液氮温区",
+      "强关联电子"
+    ],
+    "url": "https://doi.org/10.1038/s41586-023-06408-7",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-023-06408-7",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37437603/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "h2s-superconductor-2015"
+    ]
+  },
+  {
+    "id": "fqah-graphene-2024",
+    "title": "Fractional quantum anomalous Hall effect in multilayer graphene",
+    "titleZh": "菱方五层石墨烯莫尔超晶格首次实现零磁场分数量子反常霍尔效应",
+    "shortLabel": "石墨烯分数量子反常霍尔",
+    "year": 2024,
+    "month": 2,
+    "pillar": "science",
+    "domain": "materials",
+    "track": "mat-super",
+    "tier": 2,
+    "authors": "Zhengguang Lu, Tonghang Han, Yuxuan Yao, Aidan P. Reddy, Liang Fu, Long Ju, et al.",
+    "org": "MIT / NIMS",
+    "venue": "Nature 2024",
+    "summary": "在菱方堆垛五层石墨烯与六方氮化硼构成的莫尔超晶格中，首次在完全无外加磁场的条件下观测到一系列分数量子反常霍尔（FQAH）平台，在石墨烯体系中实现分数电荷任意子激发与零场拓扑物态。",
+    "impact": "打破强磁场依赖，为基于零场非阿贝尔任意子的拓扑量子计算开辟新路径",
+    "tags": [
+      "FQAH",
+      "菱方石墨烯",
+      "莫尔平带",
+      "分数任意子"
+    ],
+    "url": "https://doi.org/10.1038/s41586-023-07010-7",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-023-07010-7",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38383622/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "magic-angle-graphene-2018",
+      "qah-experimental-2013"
+    ]
+  },
+  {
+    "id": "ambient-nickelate-2025",
+    "title": "Ambient-pressure superconductivity onset above 40 K in (La,Pr)3Ni2O7 films",
+    "titleZh": "外延压应变实现常压下 40 K 以上双层镍氧化物薄膜高温超导",
+    "shortLabel": "常压 40K 镍基超导",
+    "year": 2025,
+    "month": 4,
+    "pillar": "science",
+    "domain": "materials",
+    "track": "mat-super",
+    "tier": 3,
+    "authors": "Guangdi Zhou, Wei Lv, Heng Wang, Zihao Nie, Qi-Kun Xue, Zhuoyu Chen, et al.",
+    "org": "南方科技大学 / 粤港澳大湾区量子科学中心 / 清华大学",
+    "venue": "Nature 2025",
+    "summary": "利用原子级精准外延压应变与镨掺杂技术，成功生长 (La,Pr)3Ni2O7 超薄单晶薄膜，首次在常压条件下实现超过 40 K 的麦克米兰极限以上高温超导并观测到明确零电阻与抗磁性。",
+    "impact": "使镍基高温超导彻底摆脱高压腔限制，进入谱学精密测量与应用探索阶段",
+    "tags": [
+      "常压镍基超导",
+      "外延应变",
+      "薄膜超导",
+      "麦克米兰极限"
+    ],
+    "url": "https://doi.org/10.1038/s41586-025-08755-z",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-025-08755-z",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2412.16622",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "nickelate-la3ni2o7-2023"
+    ]
+  },
+  {
+    "id": "chiral-graphene-sc-2025",
+    "title": "Signatures of chiral superconductivity in rhombohedral graphene",
+    "titleZh": "菱方四层与五层石墨烯发现破缺时间反演对称性的手性超导迹象",
+    "shortLabel": "手性石墨烯超导",
+    "year": 2025,
+    "month": 7,
+    "pillar": "science",
+    "domain": "materials",
+    "track": "mat-super",
+    "tier": 3,
+    "authors": "Tonghang Han, Zhengguang Lu, Yuxuan Yao, Liang Fu, Long Ju, et al.",
+    "org": "MIT / NIMS",
+    "venue": "Nature 2025",
+    "summary": "在无莫尔势的纯净菱方四层和五层石墨烯中，在自旋-谷完全极化的四分之一金属相内观测到超导态并伴随磁滞与时间反演对称性破缺特征，提供由纯电子库仑排斥驱动的手性非常规超导强证据。",
+    "impact": "将自旋三重态手性拓扑超导带入高纯度二维碳材料体系，极具量子器件潜力",
+    "tags": [
+      "手性超导",
+      "菱方石墨烯",
+      "时间反演破缺",
+      "拓扑超导"
+    ],
+    "url": "https://doi.org/10.1038/s41586-025-09169-7",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-025-09169-7",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2408.15233",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "magic-angle-graphene-2018",
+      "fqah-graphene-2024"
+    ]
+  },
+  {
+    "id": "qah-experimental-2013",
+    "title": "Experimental Observation of the Quantum Anomalous Hall Effect in a Magnetic Topological Insulator",
+    "titleZh": "磁性拓扑绝缘体薄膜中首次实验观测到量子反常霍尔效应",
+    "shortLabel": "量子反常霍尔效应",
+    "year": 2013,
+    "month": 4,
+    "pillar": "science",
+    "domain": "materials",
+    "track": "mat-auto",
+    "tier": 1,
+    "authors": "Cui-Zu Chang, Jinsong Zhang, Xiao Feng, Yayu Wang, Ke He, Qi-Kun Xue, et al.",
+    "org": "清华大学 / 中科院物理所",
+    "venue": "Science 2013",
+    "summary": "在铬掺杂 (Bi,Sb)2Te3 磁性拓扑绝缘体超薄膜中，首次在零外加磁场条件下实验观测到量子化霍尔电阻平台与近零纵向电阻，完美实现理论预言多年的无耗散手性边缘态量子反常霍尔效应。",
+    "impact": "完成量子霍尔效应家族最后一块拼图，开启低能耗拓扑电子学新时代",
+    "tags": [
+      "量子反常霍尔效应",
+      "磁性拓扑绝缘体",
+      "无耗散边缘态",
+      "凝聚态"
+    ],
+    "url": "https://doi.org/10.1126/science.1234414",
+    "links": [
+      {
+        "label": "Science 原文 (DOI)",
+        "url": "https://doi.org/10.1126/science.1234414",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "weyl-semimetal-2015",
+    "title": "Discovery of a Weyl fermion semimetal and topological Fermi arcs",
+    "titleZh": "外尔半金属 TaAs 与表面拓扑费米弧的实验发现",
+    "shortLabel": "外尔半金属发现",
+    "year": 2015,
+    "month": 8,
+    "pillar": "science",
+    "domain": "materials",
+    "track": "mat-auto",
+    "tier": 2,
+    "authors": "Su-Yang Xu, Ilya Belopolski, Nasser Alidoust, Madhab Neupane, M. Zahid Hasan, et al.",
+    "org": "Princeton University / Peking University / NTHU",
+    "venue": "Science 2015",
+    "summary": "利用角分辨光电子能谱（ARPES）在非中心对称单晶砷化钽（TaAs）中首次直接观测到体态手性外尔锥节点及连接异手性节点的表面拓扑费米弧，在固体晶体中实现提出 86 年的无质量外尔费米子准粒子。",
+    "impact": "将拓扑物态从绝缘体拓展至无能隙金属体系，催生拓扑半金属庞大领域",
+    "tags": [
+      "外尔半金属",
+      "费米弧",
+      "TaAs",
+      "拓扑物态"
+    ],
+    "url": "https://doi.org/10.1126/science.aaa9297",
+    "links": [
+      {
+        "label": "Science 原文 (DOI)",
+        "url": "https://doi.org/10.1126/science.aaa9297",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/1502.03807",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "qah-experimental-2013"
+    ]
+  },
+  {
+    "id": "topological-catalog-2019",
+    "title": "A complete catalogue of high-quality topological materials",
+    "titleZh": "基于拓扑量子化学的高通量全量拓扑材料目录建成",
+    "shortLabel": "全量拓扑材料图谱",
+    "year": 2019,
+    "month": 2,
+    "pillar": "science",
+    "domain": "materials",
+    "track": "mat-auto",
+    "tier": 2,
+    "authors": "M. G. Vergniory, L. Elcoro, Claudia Felser, Nicolas Regnault, B. Andrei Bernevig, Zhijun Wang",
+    "org": "Princeton University / DIPC / Max Planck CPfS",
+    "venue": "Nature 2019",
+    "summary": "应用拓扑量子化学对称性指标自动化扫描无机晶体结构数据库中的近 2.7 万种非磁性材料，揭示自然界中超过 27% 的已知无机晶体具有非平庸拓扑能带，将拓扑材料发现从个案探索变为系统普查。",
+    "impact": "颠覆“拓扑材料罕见”的传统认知，建立开放式高通量拓扑材料搜索引擎",
+    "tags": [
+      "拓扑量子化学",
+      "高通量计算",
+      "材料目录",
+      "对称性指标"
+    ],
+    "url": "https://doi.org/10.1038/s41586-019-0954-4",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-019-0954-4",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30814710/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "weyl-semimetal-2015"
+    ]
+  },
+  {
+    "id": "a-lab-2023",
+    "title": "An autonomous laboratory for the accelerated synthesis of novel materials",
+    "titleZh": "A-Lab 自主固相合成机器人实验室：17 天闭环合成 41 种新材料",
+    "shortLabel": "A-Lab 自主实验室",
+    "year": 2023,
+    "month": 12,
+    "pillar": "science",
+    "domain": "materials",
+    "track": "mat-auto",
+    "tier": 2,
+    "authors": "Nathan J. Szymanski, Bernardus Rendy, Yuxing Fei, Yan Zeng, Gerbrand Ceder, et al.",
+    "org": "Lawrence Berkeley National Laboratory / UC Berkeley",
+    "venue": "Nature 2023",
+    "summary": "构建集第一性原理相图筛选、文献自然语言配方生成、全自动固相合成机械臂与机器学习 X 射线衍射实时表征于一体的闭环自主实验室 A-Lab，连续 17 天从 58 个候选目标中自主优化合成 41 种新型无机化合物。",
+    "impact": "打通计算预测与湿实验验证最后一公里，成为自驱动材料实验室代表性范本",
+    "tags": [
+      "自主实验室",
+      "A-Lab",
+      "闭环合成",
+      "机器人科研"
+    ],
+    "url": "https://doi.org/10.1038/s41586-023-06734-w",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-023-06734-w",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38030721/",
+        "type": "venue"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "altermagnetism-2024",
+    "title": "Altermagnetic lifting of Kramers spin degeneracy",
+    "titleZh": "交错磁性（Altermagnetism）第三类基础磁相的直接实验证实",
+    "shortLabel": "交错磁性实验证实",
+    "year": 2024,
+    "month": 2,
+    "pillar": "science",
+    "domain": "materials",
+    "track": "mat-auto",
+    "tier": 3,
+    "authors": "J. Krempaský, L. Šmejkal, S. W. D'Souza, J. Sinova, T. Jungwirth, et al.",
+    "org": "PSI / Johannes Gutenberg University Mainz / Czech Academy of Sciences",
+    "venue": "Nature 2024",
+    "summary": "利用自旋分辨光电子能谱在碲化锰（MnTe）中直接观测到零净磁化条件下的动量空间交错自旋劈裂，首次实验确证独立于铁磁与传统反铁磁之外的第三类共线基础磁相——交错磁性。",
+    "impact": "重写百年磁学教科书分类，开启无杂散场太赫兹自旋电子器件新前沿",
+    "tags": [
+      "交错磁性",
+      "新磁相",
+      "自旋劈裂",
+      "MnTe"
+    ],
+    "url": "https://doi.org/10.1038/s41586-023-06907-7",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-023-06907-7",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2308.10681",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "topological-catalog-2019"
+    ]
+  },
+  {
+    "id": "mattergen-2025",
+    "title": "A generative model for inorganic materials design",
+    "titleZh": "微软 MatterGen：面向目标物性的无机晶体扩散生成大模型",
+    "shortLabel": "MatterGen 材料生成",
+    "year": 2025,
+    "month": 3,
+    "pillar": "science",
+    "domain": "materials",
+    "track": "mat-auto",
+    "tier": 1,
+    "authors": "Claudio Zeni, Robert Pinsler, Daniel Zügner, Andrew Fowler, Tian Xie, et al.",
+    "org": "Microsoft Research AI for Science",
+    "venue": "Nature 2025",
+    "summary": "提出专为周期性三维晶体设计的联合扩散模型 MatterGen，可同步生成原子种类、分数坐标与晶格参数，并支持按化学成分、对称性及力学/电磁性质多条件反向定向设计全新稳定材料且已获实验合成验证。",
+    "impact": "推动材料研发从“海量数据库筛选”范式跃迁至“按需逆向生成设计”范式",
+    "tags": [
+      "MatterGen",
+      "晶体扩散模型",
+      "逆向材料设计",
+      "AI4Materials"
+    ],
+    "url": "https://doi.org/10.1038/s41586-025-08628-5",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-025-08628-5",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/2312.03687",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "a-lab-2023",
+      "ddpm-2020"
+    ]
+  },
+  {
+    "id": "braingate-arm-2012",
+    "title": "Reach and grasp by people with tetraplegia using a neurally controlled robotic arm",
+    "titleZh": "BrainGate2 侵入式脑机接口助高位截瘫患者意念操控机械臂",
+    "shortLabel": "BrainGate 意念机械臂",
+    "year": 2012,
+    "month": 5,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-decode",
+    "tier": 1,
+    "authors": "Leigh R. Hochberg, Daniel Bacher, Beata Jarosiewicz, John P. Donoghue, et al.",
+    "org": "Brown University / MGH / VA / DLR",
+    "venue": "Nature 2012",
+    "summary": "在两名因脑干中风瘫痪多年的患者运动皮层植入 96 通道犹他微电极阵列，成功将神经元簇放电信号实时解码为三维空间伸展与抓取指令，实现瘫痪患者十五年来首次自主意念操控机械臂喝咖啡。",
+    "impact": "确立侵入式运动皮层神经解码临床可行性，成为现代脑机接口标志性起点",
+    "tags": [
+      "BrainGate",
+      "运动皮层解码",
+      "机械臂控制",
+      "侵入式 BCI"
+    ],
+    "url": "https://doi.org/10.1038/nature11076",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/nature11076",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22596161/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3640850/",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "speech-synthesis-bci-2019",
+    "title": "Speech synthesis from neural decoding of spoken sentences",
+    "titleZh": "从大脑皮层电信号经由声道运动学表征直接合成自然语音",
+    "shortLabel": "皮层语音直接合成",
+    "year": 2019,
+    "month": 4,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-decode",
+    "tier": 2,
+    "authors": "Gopala K. Anumanchipalli, Josh Chartier, Edward F. Chang",
+    "org": "UC San Francisco (UCSF)",
+    "venue": "Nature 2019",
+    "summary": "突破直接由脑电映射声学频谱的瓶颈，创新构建两阶段深度神经网络：先将高密度皮层脑电（ECoG）解码为唇舌喉声道运动轨迹，再由运动学表征合成清晰可懂的连续句子语音，并支持无声默念发声解码。",
+    "impact": "奠定“神经信号→发声运动学→自然语音”现代语音脑机接口核心技术范式",
+    "tags": [
+      "语音合成 BCI",
+      "ECoG",
+      "声道运动学",
+      "深度学习解码"
+    ],
+    "url": "https://doi.org/10.1038/s41586-019-1119-1",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-019-1119-1",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31019317/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "braingate-arm-2012"
+    ]
+  },
+  {
+    "id": "handwriting-bci-2021",
+    "title": "High-performance brain-to-text communication via handwriting",
+    "titleZh": "意念手写脑机接口实现每分钟 90 字符高速脑控打字",
+    "shortLabel": "意念手写 BCI",
+    "year": 2021,
+    "month": 5,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-decode",
+    "tier": 2,
+    "authors": "Francis R. Willett, Donald T. Avansino, Leigh R. Hochberg, Jaimie M. Henderson, Krishna V. Shenoy",
+    "org": "Stanford University / HHMI / BrainGate",
+    "venue": "Nature 2021",
+    "summary": "发现手写字母的精细笔画在运动皮层具有远超二维光标移动的神经区分度，结合循环神经网络解码与语言模型纠错，令瘫痪受试者仅靠想象手写即可达到每分钟 90 字符、99% 准确率的实时文字输入速度。",
+    "impact": "将脑机接口文字沟通速度提升逾一倍，逼近同龄健全人手机打字水平",
+    "tags": [
+      "意念手写",
+      "脑转文字",
+      "RNN 解码",
+      "运动皮层"
+    ],
+    "url": "https://doi.org/10.1038/s41586-021-03506-2",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-021-03506-2",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33981047/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8163299/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "braingate-arm-2012"
+    ]
+  },
+  {
+    "id": "brain-spine-bridge-2023",
+    "title": "Walking naturally after spinal cord injury using a brain-spine interface",
+    "titleZh": "无线“脑-脊髓数字桥梁”助慢性截瘫患者恢复自然直立行走",
+    "shortLabel": "脑-脊髓数字桥梁",
+    "year": 2023,
+    "month": 6,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-decode",
+    "tier": 2,
+    "authors": "Henri Lorach, Andrea Galvez, Valeria Spagnolo, Jocelyne Bloch, Grégoire Courtine, et al.",
+    "org": "EPFL / CHUV / CEA-Clinatec",
+    "venue": "Nature 2023",
+    "summary": "将硬膜外皮层无线记录植入体与脊髓硬膜外电刺激器实时闭环互联，绕过受损脊髓段重建大脑运动意图到下肢肌群的神经通信，使截瘫十余年的患者实现自然站立、爬坡、上下楼梯并促进长期神经康复。",
+    "impact": "开辟闭环“脑-脊髓接口”运动功能重建与神经可塑性康复全新临床范式",
+    "tags": [
+      "脑脊髓接口",
+      "数字桥梁",
+      "闭环神经调控",
+      "截瘫康复"
+    ],
+    "url": "https://doi.org/10.1038/s41586-023-06094-5",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-023-06094-5",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37225984/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232367/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "braingate-arm-2012"
+    ]
+  },
+  {
+    "id": "speech-neuroprosthesis-2023",
+    "title": "A high-performance speech neuroprosthesis",
+    "titleZh": "12.5 万大词表高速语音神经假体：每分钟 62 词逼近自然对话",
+    "shortLabel": "大词表高速语音 BCI",
+    "year": 2023,
+    "month": 8,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-decode",
+    "tier": 1,
+    "authors": "Francis R. Willett, Erin M. Kunz, Chaofei Fan, Jaimie M. Henderson, Krishna V. Shenoy, et al.",
+    "org": "Stanford University / HHMI / BrainGate",
+    "venue": "Nature 2023",
+    "summary": "利用植入言语运动皮层的微电极阵列采集单神经元尖峰脉冲，结合音素序列解码器与大语言模型，首次令失语渐冻症患者以每分钟 62 词的速率在 12.5 万开放词表下实现流利交流，50 词集词错率仅 9.1%。",
+    "impact": "突破小词表局限，使失语患者首次获得接近日常自由对话的高速语音接口",
+    "tags": [
+      "语音神经假体",
+      "12.5 万词表",
+      "单神经元解码",
+      "渐冻症"
+    ],
+    "url": "https://doi.org/10.1038/s41586-023-06377-x",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-023-06377-x",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37612500/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468393/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "speech-synthesis-bci-2019",
+      "handwriting-bci-2021"
+    ]
+  },
+  {
+    "id": "instant-voice-bci-2025",
+    "title": "An instantaneous voice-synthesis neuroprosthesis",
+    "titleZh": "毫秒级实时脑-语音合成假体：还原声调、重音与即兴吟唱",
+    "shortLabel": "实时声调语音 BCI",
+    "year": 2025,
+    "month": 8,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-decode",
+    "tier": 3,
+    "authors": "Maitreyee Wairagkar, Nicholas S. Card, Tyler Singer-Clark, David M. Brandman, Sergey D. Stavisky, et al.",
+    "org": "UC Davis / BrainGate2",
+    "venue": "Nature 2025",
+    "summary": "构建因果低延迟（约 10 毫秒）神经声码器，直接将腹侧中央前回 256 通道神经脉冲实时合成为受试者原声音频，不仅实现无词表限制的即时发声，还首次解码出疑问语调、词重音、叹词乃至多音高吟唱。",
+    "impact": "打破脑转文字延迟壁垒，首次赋予语音 BCI 真实声调韵律与即时对话",
+    "tags": [
+      "实时语音合成",
+      "情感韵律",
+      "10ms 低延迟",
+      "神经声码器"
+    ],
+    "url": "https://doi.org/10.1038/s41586-025-09127-3",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41586-025-09127-3",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40506548/",
+        "type": "venue"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/Neuroprosthetics-Lab/brain-to-voice-2025",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "speech-neuroprosthesis-2023"
+    ]
+  },
+  {
+    "id": "syringe-mesh-2015",
+    "title": "Syringe-injectable electronics",
+    "titleZh": "可注射超柔网状神经电子器件：实现类脑组织模量的微创融合",
+    "shortLabel": "可注射网状电极",
+    "year": 2015,
+    "month": 7,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-hw",
+    "tier": 2,
+    "authors": "Jia Liu, Tian-Ming Fu, Zengguang Cheng, Guosong Hong, Charles M. Lieber, et al.",
+    "org": "Harvard University",
+    "venue": "Nature Nanotechnology 2015",
+    "summary": "发明弯曲刚度比传统硅探针低百万倍的超薄高分子网状纳米电子器件，可直接装入百微米级注射针头微创注入脑组织并在原位舒展，与神经元无缝共生，极大缓解慢性免疫排斥与胶质瘢痕问题。",
+    "impact": "开创“力学匹配、无瘢痕慢性记录”超柔性神经接口材料与形态新范式",
+    "tags": [
+      "柔性电极",
+      "可注射电子",
+      "生物相容性",
+      "微创植入"
+    ],
+    "url": "https://doi.org/10.1038/nnano.2015.115",
+    "links": [
+      {
+        "label": "Nature Nanotech 原文 (DOI)",
+        "url": "https://doi.org/10.1038/nnano.2015.115",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26053995/",
+        "type": "venue"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "neuropixels-2017",
+    "title": "Fully integrated silicon probes for high-density recording of neural activity",
+    "titleZh": "Neuropixels 高密度全集成 CMOS 硅微探针革新神经记录通量",
+    "shortLabel": "Neuropixels 探针",
+    "year": 2017,
+    "month": 11,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-hw",
+    "tier": 1,
+    "authors": "James J. Jun, Nicholas A. Steinmetz, Joshua H. Siegle, Matteo Carandini, Timothy D. Harris, et al.",
+    "org": "HHMI Janelia / UCL / Allen Institute / imec",
+    "venue": "Nature 2017",
+    "summary": "基于低功耗 CMOS 半导体工艺在仅 70×20 微米截面的单根硅探针上集成 960 个记录位点与 384 个低噪声放大数字化通道，可同步高信噪比追踪跨多脑区数百至上千个单个神经元的毫秒级放电活动。",
+    "impact": "彻底革新系统神经科学观测尺度，成为全球神经环路研究事实标准工具",
+    "tags": [
+      "Neuropixels",
+      "CMOS 硅探针",
+      "高通量记录",
+      "单神经元"
+    ],
+    "url": "https://doi.org/10.1038/nature24636",
+    "links": [
+      {
+        "label": "Nature 原文 (DOI)",
+        "url": "https://doi.org/10.1038/nature24636",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29120427/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5955206/",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "neuralink-platform-2019",
+    "title": "An Integrated Brain-Machine Interface Platform With Thousands of Channels",
+    "titleZh": "Neuralink 千通道柔性聚合物电极丝与自动避血管手术机器人平台",
+    "shortLabel": "Neuralink 柔性平台",
+    "year": 2019,
+    "month": 10,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-hw",
+    "tier": 2,
+    "authors": "Elon Musk, Neuralink",
+    "org": "Neuralink",
+    "venue": "JMIR 2019",
+    "summary": "系统提出将 3,072 通道超细聚酰亚胺柔性电极丝、定制低功耗神经信号处理芯片与微米级高速自动缝纫式植入机器人集于一体的全栈脑机接口工程平台，实现规避皮层微血管的自动化精准布线。",
+    "impact": "将柔性高通量脑机接口与机器人自动化植入推向工程化与人体临床转化",
+    "tags": [
+      "Neuralink",
+      "柔性电极丝",
+      "植入机器人",
+      "3072 通道"
+    ],
+    "url": "https://doi.org/10.2196/16194",
+    "links": [
+      {
+        "label": "JMIR 原文 (DOI)",
+        "url": "https://doi.org/10.2196/16194",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31642810/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6914248/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "syringe-mesh-2015",
+      "neuropixels-2017"
+    ]
+  },
+  {
+    "id": "stentrode-switch-2023",
+    "title": "Assessment of Safety of a Fully Implanted Endovascular Brain-Computer Interface for Severe Paralysis in 4 Patients: The Stentrode With Thought-Controlled Digital Switch (SWITCH) Study",
+    "titleZh": "Stentrode 血管介入支架电极完成 4 例重度瘫痪患者长期临床验证",
+    "shortLabel": "Stentrode 血管 BCI",
+    "year": 2023,
+    "month": 3,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-hw",
+    "tier": 3,
+    "authors": "Peter Mitchell, Sarah C. M. Lee, Peter E. Yoo, Nicholas L. Opie, Thomas J. Oxley, et al.",
+    "org": "Synchron / University of Melbourne / Mount Sinai",
+    "venue": "JAMA Neurology 2023",
+    "summary": "报告 SWITCH 临床研究 12 个月随访结果：经颈静脉微创介入将支架电极 Stentrode 置入运动皮层旁上矢状窦内，无需开颅即在 4 名重度瘫痪患者中保持血管通畅无严重不良事件，并实现居家日常脑控数字设备。",
+    "impact": "开辟无需开颅的血管介入脑机接口临床新路径，大幅降低神经外科门槛",
+    "tags": [
+      "Stentrode",
+      "血管介入 BCI",
+      "免开颅",
+      "临床安全性"
+    ],
+    "url": "https://doi.org/10.1001/jamaneurol.2022.4847",
+    "links": [
+      {
+        "label": "JAMA Neurology 原文 (DOI)",
+        "url": "https://doi.org/10.1001/jamaneurol.2022.4847",
+        "type": "paper"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9857731/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "braingate-arm-2012"
+    ]
+  },
+  {
+    "id": "bisc-wireless-bci-2025",
+    "title": "A wireless subdural-contained brain-computer interface with 65,536 electrodes and 1,024 channels",
+    "titleZh": "BISC 单片减薄 CMOS 硬膜下全无线脑机芯片（6.5 万电极）",
+    "shortLabel": "BISC 6.5 万电极芯片",
+    "year": 2025,
+    "month": 12,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-hw",
+    "tier": 3,
+    "authors": "Taesung Jung, Nanyu Zeng, Jason D. Fabbri, Kenneth L. Shepard, et al.",
+    "org": "Columbia University / NewYork-Presbyterian / Stanford University",
+    "venue": "Nature Electronics 2025",
+    "summary": "将单片集成电路减薄至数十微米柔韧厚度、总体积仅 7.2 mm³，直接贴附于大脑硬膜下表面并集成 65,536 个微电极、1,024 路同步记录通道与高速超宽带无线供能通信，体积效率较既有无线系统跃升逾 400 倍。",
+    "impact": "以“单片即植入体”架构突破高通量全无线皮层接口的体积与带宽极限",
+    "tags": [
+      "BISC 芯片",
+      "65536 电极",
+      "减薄 CMOS",
+      "全无线 BCI"
+    ],
+    "url": "https://doi.org/10.1038/s41928-025-01509-9",
+    "links": [
+      {
+        "label": "Nature Electronics 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41928-025-01509-9",
+        "type": "paper"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13327737/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "neuropixels-2017",
+      "neuralink-platform-2019"
+    ]
+  },
+  {
+    "id": "minimally-invasive-uecog-2026",
+    "title": "Minimally invasive implantation of scalable high-density cortical microelectrode arrays for multimodal neural decoding and stimulation",
+    "titleZh": "微狭缝免开颅可逆植入 1,024 通道超薄高密度皮层微电极阵列",
+    "shortLabel": "微狭缝高密度 μECoG",
+    "year": 2026,
+    "month": 6,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-hw",
+    "tier": 3,
+    "authors": "Mark Hettick, Elton Ho, Adam J. Poole, Benjamin I. Rapoport, et al.",
+    "org": "Precision Neuroscience / Mount Sinai",
+    "venue": "Nature Biomedical Engineering 2026",
+    "summary": "研制 1,024 通道超薄柔性皮层表面微电极阵列（Layer 7）并首创“颅骨微狭缝”免开颅、可逆式滑入植入术式，在动物与 5 例人类神经外科临床先导研究中同步实现高分辨运动/语音解码与亚毫米级局灶电刺激调控。",
+    "impact": "兼得千通道高时空分辨与免开颅微创可逆性，加速皮层 BCI 临床化",
+    "tags": [
+      "高密度 μECoG",
+      "微狭缝植入",
+      "双向调控",
+      "Precision Neuroscience"
+    ],
+    "url": "https://doi.org/10.1038/s41551-025-01501-w",
+    "links": [
+      {
+        "label": "Nature Biomed Eng 原文 (DOI)",
+        "url": "https://doi.org/10.1038/s41551-025-01501-w",
+        "type": "paper"
+      },
+      {
+        "label": "PubMed 收录",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41039113/",
+        "type": "venue"
+      },
+      {
+        "label": "PMC 全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13278958/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "neuralink-platform-2019",
+      "stentrode-switch-2023"
+    ]
+  }
+]

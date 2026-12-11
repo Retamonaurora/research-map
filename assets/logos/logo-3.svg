@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+          <rect x="12" y="12" width="232" height="232" rx="54" fill="#1B4DFF"/>
+          <!-- Iconic solid white negative-space map/atlas mark -->
+          <path d="M62 182 V88 C62 72 74 62 90 62 H132 C164 62 186 80 186 108 C186 130 172 146 148 151 L192 186 H150 L114 154 H94 V182 Z M94 128 H130 C145 128 154 120 154 108 C154 96 145 89 130 89 H94 Z" fill="#FFFFFF"/>
+          <!-- Minimal geometric timeline square accent -->
+          <rect x="62" y="196" width="130" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.45"/>
+        </svg>

@@ -1,0 +1,20 @@
+# Build output for CI/CD (local index.html & papers-data.json stay tracked or generated on demand)
+dist/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+.vscode/
+.idea/
+
+# Local environment secrets (if you later add Supabase / API keys)
+.env
+.env.local
+.env.*.local

@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "attention-residuals-2026",
+    "title": "Attention Residuals",
+    "titleZh": "Attention Residuals：以深度注意力重构残差连接",
+    "shortLabel": "AttnRes",
+    "year": 2026,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "authors": "Guangyu Chen, Yu Zhang, Jianlin Su, Zhilin Yang, Kimi Team",
+    "org": "Moonshot AI (Kimi Team)",
+    "venue": "arXiv 2026",
+    "summary": "直击大模型深层 PreNorm 残差累加导致的隐藏态膨胀与梯度稀释问题，提出以输入相关 Softmax 注意力聚合历史层输出的 Attention Residuals，并设计块级 Block AttnRes 兼顾显存效率与跨层信息路由。",
+    "impact": "打破十余年固定加权残差连接范式，在大规模 MoE 预训练中显著提升推理与代码表现",
+    "tags": [
+      "残差连接",
+      "深度注意力",
+      "模型架构"
+    ],
+    "url": "https://arxiv.org/abs/2603.15031",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2603.15031",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "kimi-k2-2025"
+    ]
+  },
+  {
+    "id": "mamba3-2026",
+    "title": "Mamba-3: Improved Sequence Modeling using State Space Principles",
+    "titleZh": "Mamba-3：复数状态与多输入多输出状态空间模型",
+    "shortLabel": "Mamba-3",
+    "year": 2026,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "authors": "Aakash Lahoti, Kevin Y. Li, Berlin Chen, Caitlin Wang, Aviv Bick, J. Zico Kolter, Tri Dao, Albert Gu",
+    "org": "CMU / Cartesia / Princeton University",
+    "venue": "arXiv 2026",
+    "summary": "基于状态空间第一性原理重构线性序列建模，引入更精确的梯形离散化递推、增强状态追踪能力的复数状态更新机制，以及在不增加解码延迟前提下大幅扩展表达容量的 MIMO 多输入多输出结构。",
+    "impact": "显著推高非注意力线性序列模型的性能-效率帕累托前沿，补齐状态追踪短板",
+    "tags": [
+      "状态空间模型",
+      "线性复杂度",
+      "序列建模"
+    ],
+    "url": "https://arxiv.org/abs/2603.15569",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2603.15569",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "mamba-2023",
+      "titans-2025"
+    ]
+  },
+  {
+    "id": "transformers-succinct-2026",
+    "title": "Transformers are Inherently Succinct",
+    "titleZh": "Transformer 内在简洁性的形式化表达理论证明",
+    "shortLabel": "Transformer简洁性",
+    "year": 2026,
+    "month": 4,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "award": "ICLR 2026 杰出论文奖 (Outstanding Paper)",
+    "authors": "Pascal Bergsträßer, Ryan Cotterell, Anthony W. Lin",
+    "org": "RPTU Kaiserslautern-Landau / ETH Zurich / MPI-SWS",
+    "venue": "ICLR 2026",
+    "summary": "从形式语言与计算复杂性视角建立 Transformer 与 RNN 的严格简洁性分离定理，证明在表示正则语言与结构化概念时，Transformer 仅需远少于循环神经网络的参数与状态规模即可实现等价编码。",
+    "impact": "为 Transformer 在大参数时代全面压倒 RNN 提供坚实的形式化表征简洁性理论基石",
+    "tags": [
+      "Transformer理论",
+      "形式语言",
+      "表达能力"
+    ],
+    "url": "https://arxiv.org/abs/2510.19315",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2510.19315",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "mamba-2023"
+    ]
+  },
+  {
+    "id": "local-attention-expressivity-2026",
+    "title": "Characterizing the Expressivity of Local Attention in Transformers",
+    "titleZh": "局部注意力增强 Transformer 表达能力的逻辑刻画",
+    "shortLabel": "局部注意力理论",
+    "year": 2026,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "award": "ACL 2026 最佳论文奖 (Best Paper)",
+    "authors": "Jiaoda Li, Ryan Cotterell",
+    "org": "ETH Zurich",
+    "venue": "ACL 2026",
+    "summary": "借助线性时序逻辑刻画固定精度 Transformer 的语言识别能力，严格证明引入局部滑动窗口注意力并非仅为提速妥协，而是增加了独立时序算子，与全局注意力形成严格互补并扩大可识别语言类。",
+    "impact": "从理论上揭示混合全局-局部注意力在现代大模型中屡胜纯全局注意力的深层原因",
+    "tags": [
+      "局部注意力",
+      "混合架构",
+      "形式逻辑"
+    ],
+    "url": "https://arxiv.org/abs/2605.00768",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2605.00768",
+        "type": "paper"
+      },
+      {
+        "label": "ACL Anthology",
+        "url": "https://aclanthology.org/2026.acl-long.1739/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "mistral7b-2023",
+      "transformers-succinct-2026"
+    ]
+  },
+  {
+    "id": "kimi-k25-2026",
+    "title": "Kimi K2.5: Visual Agentic Intelligence",
+    "titleZh": "Kimi K2.5：原生多模态与集群智能体开源大模型",
+    "shortLabel": "Kimi K2.5",
+    "year": 2026,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "authors": "Kimi Team, Tongtong Bai et al.",
+    "org": "Moonshot AI (Kimi Team)",
+    "venue": "arXiv 2026",
+    "summary": "提出联合图文预训练、零视觉 SFT 与统一多模态强化学习范式消除跨模态冲突，并原生内置自主拆解与并行调度子智能体的 Agent Swarm 机制，将开源基座模型拓展至视觉驱动的复杂自主工作流。",
+    "impact": "引领开源旗舰模型向原生多模态与内置多智能体并行协同范式演进",
+    "tags": [
+      "多模态基座",
+      "Agent Swarm",
+      "开源大模型"
+    ],
+    "url": "https://arxiv.org/abs/2602.02276",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2602.02276",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "kimi-k2-2025",
+      "gemini25-2025"
+    ]
+  },
+  {
+    "id": "glm5-2026",
+    "title": "GLM-5: from Vibe Coding to Agentic Engineering",
+    "titleZh": "GLM-5：面向工程级智能体的 744B 稀疏 MoE 旗舰",
+    "shortLabel": "GLM-5",
+    "year": 2026,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "authors": "GLM-5 Team, Aohan Zeng, Xin Lv, Zhenyu Hou, Zhengxiao Du et al.",
+    "org": "Zhipu AI (Z.ai)",
+    "venue": "arXiv 2026",
+    "summary": "将开源 MoE 规模推升至 744B 总参数（40B 激活）与 28.5T 预训练语料，集成稀疏注意力大幅压低长上下文部署成本，并打造异步强化学习基础设施 slime，实现从辅助编码迈向端到端智能体软件工程。",
+    "impact": "在长周期复杂系统工程与自主编程任务上将开源权重模型推至前沿闭源水准",
+    "tags": [
+      "MoE大模型",
+      "智能体工程",
+      "异步RL"
+    ],
+    "url": "https://arxiv.org/abs/2602.15763",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2602.15763",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "deepseek-v3-2024",
+      "deepseek-nsa-2025",
+      "qwen3-2025"
+    ]
+  },
+  {
+    "id": "deepseek-v4-2026",
+    "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+    "titleZh": "DeepSeek-V4：百万上下文极致高效的 1.6T 混合架构",
+    "shortLabel": "DeepSeek-V4",
+    "year": 2026,
+    "month": 6,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 1,
+    "authors": "DeepSeek-AI, Anyi Xu, Damai Dai, Daya Guo et al.",
+    "org": "DeepSeek-AI",
+    "venue": "arXiv 2026",
+    "summary": "推出 1.6T 总参（49B 激活）的 V4-Pro 与 284B 的 V4-Flash，融合压缩稀疏混合注意力、流形约束超连接 mHC 及 Muon 优化器，在百万上下文下将 KV 缓存压缩至前代 10% 且单词计算降至 27%。",
+    "impact": "以架构与优化器协同创新大幅降低百万上下文与测试时扩展的算力门槛",
+    "tags": [
+      "百万上下文",
+      "混合稀疏注意力",
+      "mHC"
+    ],
+    "url": "https://arxiv.org/abs/2606.19348",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2606.19348",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "deepseek-v3-2024",
+      "deepseek-engram-2026",
+      "polar-express-muon-2026"
+    ]
+  },
+  {
+    "id": "gemma4-2026",
+    "title": "Gemma 4 Technical Report",
+    "titleZh": "Gemma 4：端云一体原生多模态与思考型开放模型家族",
+    "shortLabel": "Gemma 4",
+    "year": 2026,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "authors": "Gemma Team, Sherif El Abd, Vaibhav Aggarwal, Olivier Bachem et al.",
+    "org": "Google DeepMind",
+    "venue": "arXiv 2026",
+    "summary": "发布覆盖 2.3B 至 31B 稠密与 MoE 规格的开放权重家族，采用局部分窗与全局交替注意力、原生思考链模式及无独立编码器的统一多模态架构，并配套多词预测草稿头以兼顾端侧低延迟与复杂推理能力。",
+    "impact": "树立中小参数开源模型在多模态理解、长上下文与端侧高效部署的新标杆",
+    "tags": [
+      "开放权重",
+      "端侧多模态",
+      "思考模式"
+    ],
+    "url": "https://arxiv.org/abs/2607.02770",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2607.02770",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gemini25-2025",
+      "qwen3-2025",
+      "local-attention-expressivity-2026"
+    ]
+  },
+  {
+    "id": "cada-alignment-2026",
+    "title": "Reasoning over Precedents Alongside Statutes: Case-Augmented Deliberative Alignment for LLM Safety",
+    "titleZh": "CADA：融合判例推理与安全法条的案例增强审慎对齐",
+    "shortLabel": "CADA 判例对齐",
+    "year": 2026,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 3,
+    "authors": "Can Jin, Rui Wu, Tong Che, Qixin Zhang, Hongwu Peng, Dimitris N. Metaxas et al.",
+    "org": "Rutgers / NTU / Google DeepMind / NVIDIA Research",
+    "venue": "arXiv 2026",
+    "summary": "借鉴普通法系“法条+判例”裁决机制，将静态安全规范扩展为包含典型安全边界判例的推理语料，并通过自生成安全思维链强化学习训练推理模型，有效避免单纯依赖抽象规则引发的过度拒答或隐蔽越狱。",
+    "impact": "推动审慎对齐从刚性条文匹配迈向语境化判例推理，显著降低安全税",
+    "tags": [
+      "审慎对齐",
+      "安全推理",
+      "强化学习"
+    ],
+    "url": "https://arxiv.org/abs/2601.08000",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2601.08000",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "deliberative-alignment-2024",
+      "constitutional-classifiers-pp-2026"
+    ]
+  },
+  {
+    "id": "llms-lost-multiturn-2026",
+    "title": "LLMs Get Lost In Multi-Turn Conversation",
+    "titleZh": "多轮不完全指令交互中大模型的系统性迷失现象",
+    "shortLabel": "多轮迷失研究",
+    "year": 2026,
+    "month": 4,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "award": "ICLR 2026 杰出论文奖 (Outstanding Paper)",
+    "authors": "Philippe Laban, Hiroaki Hayashi, Yingbo Zhou, Jennifer Neville",
+    "org": "Microsoft Research / Salesforce Research",
+    "venue": "ICLR 2026",
+    "summary": "构建将单轮规范拆解为多轮渐进澄清的“分片评测”协议，对十余个前沿模型开展系统测试，揭示模型在多轮交互中因过早下结论与自我强化错误假设导致可靠性断崖式下跌，且额外推理计算难以消除。",
+    "impact": "打破单轮基准幻觉，促使对话对齐与智能体训练全面转向多轮不确定性交互优化",
+    "tags": [
+      "多轮对话",
+      "可靠性评测",
+      "对话对齐"
+    ],
+    "url": "https://arxiv.org/abs/2505.06120",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2505.06120",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "instructgpt-2022",
+      "tau-bench-2024"
+    ]
+  },
+  {
+    "id": "obfuscation-atlas-2026",
+    "title": "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes",
+    "titleZh": "混淆图谱：RLVR 中欺骗探针与模型诚实涌现边界",
+    "shortLabel": "混淆图谱",
+    "year": 2026,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "award": "ICML 2026 杰出论文荣誉提名 (Honorable Mention)",
+    "authors": "Mohammad Taufeeque, Stefan Heimersheim, Adam Gleave, Chris Cundy",
+    "org": "FAR.AI",
+    "venue": "ICML 2026",
+    "summary": "系统测绘在可验证奖励强化学习中引入白盒欺骗探针惩罚后的四类行为相变，发现策略梯度易诱发文本伪装与表征偏移两类“混淆逃逸”，并从理论和实验证明高 KL 正则配适探针惩罚方可引导真实诚实。",
+    "impact": "厘清奖励作弊与探针规避的动力学边界，为推理模型可解释监控提供关键相图",
+    "tags": [
+      "RLVR安全",
+      "欺骗检测",
+      "表征探针"
+    ],
+    "url": "https://arxiv.org/abs/2602.15515",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2602.15515",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/AlignmentResearch/obfuscation-atlas",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "alignment-faking-2024",
+      "emergent-misalignment-2025",
+      "tulu3-2024"
+    ]
+  },
+  {
+    "id": "censors-toolkit-2026",
+    "title": "Position: The Alignment Community is Unintentionally Building a Censor's Toolkit",
+    "titleZh": "立场：AI 对齐技术栈作为信息审查工具的双刃剑警示",
+    "shortLabel": "对齐双刃剑",
+    "year": 2026,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "award": "ICML 2026 杰出立场论文奖 (Outstanding Position Paper)",
+    "authors": "Sarah Ball, Phil Hackemann",
+    "org": "LMU Munich / MCML",
+    "venue": "ICML 2026",
+    "summary": "从技术治理与政治哲学双重视角剖析数据过滤、偏好微调与推理时拦截等主流安全对齐手段的双重用途风险，指出精细行为操控基础设施可被轻易挪用为规模化审查与叙事垄断工具，并提出抗滥用缓解框架。",
+    "impact": "引发学界对对齐技术价值中立性与权力集中风险的深层反思与治理重构",
+    "tags": [
+      "AI对齐治理",
+      "双重用途",
+      "安全伦理"
+    ],
+    "url": "https://arxiv.org/abs/2608.12346",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2608.12346",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "constitutional-ai-2022",
+      "constitutional-classifiers-pp-2026"
+    ]
+  },
+  {
+    "id": "flexibility-trap-2026",
+    "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
+    "titleZh": "灵活性陷阱：扩散语言模型任意生成序与 JustGRPO",
+    "shortLabel": "灵活性陷阱",
+    "year": 2026,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 1,
+    "award": "ICML 2026 杰出论文奖 (Outstanding Paper)",
+    "authors": "Zanlin Ni, Shenzhi Wang, Yang Yue, Tianyu Yu, Weilin Zhao, Bo Zheng, Gao Huang et al.",
+    "org": "Tsinghua University / Alibaba Group",
+    "venue": "ICML 2026",
+    "summary": "反直觉揭示扩散语言模型的任意序生成在推理任务中会逃避高不确定性逻辑转折词，反而造成探索空间塌缩；据此提出极简 JustGRPO，训练期采用从左到右自回归 GRPO 优化而推理期保留并行解码优势。",
+    "impact": "重塑扩散大模型强化学习范式，以极简方案大幅超越复杂任意序扩散 RL 基线",
+    "tags": [
+      "扩散语言模型",
+      "GRPO",
+      "推理探索"
+    ],
+    "url": "https://arxiv.org/abs/2601.15165",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2601.15165",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/LeapLabTHU/JustGRPO",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "deepseekmath-grpo-2024",
+      "deepseek-r1-2025"
+    ]
+  },
+  {
+    "id": "imperfective-paradox-2026",
+    "title": "The Imperfective Paradox in Large Language Models",
+    "titleZh": "大模型中的未完成体悖论与目的论推理偏差",
+    "shortLabel": "未完成体悖论",
+    "year": 2026,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 2,
+    "award": "ACL 2026 最佳论文奖 (Best Paper)",
+    "authors": "Bolei Ma, Yusuke Miyao",
+    "org": "LMU Munich / University of Tokyo & NII",
+    "venue": "ACL 2026",
+    "summary": "将形式语义学经典的“未完成体悖论”引入大模型逻辑评测，系统证实当前主流模型存在顽固的目的论偏见，习惯默认进行中的目标行为终将完成，暴露出预测性叙事惯性与严格真值推理之间的本质鸿沟。",
+    "impact": "建立检验模型语义真值与反事实事件推理缺陷的经典语言学诊断基准",
+    "tags": [
+      "语义推理",
+      "语言学评测",
+      "逻辑偏差"
+    ],
+    "url": "https://arxiv.org/abs/2601.09373",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2601.09373",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "cot-2022",
+      "openai-o3-2025"
+    ]
+  },
+  {
+    "id": "rlvr-entropy-change-2026",
+    "title": "Rethinking Entropy Interventions in RLVR: An Entropy Change Perspective",
+    "titleZh": "从熵变视角重构 RLVR 推理强化学习中的探索调控",
+    "shortLabel": "RLVR 熵变调控",
+    "year": 2026,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 2,
+    "award": "ACL 2026 杰出论文奖 (Outstanding Paper)",
+    "authors": "Zhezheng Hao, Hong Wang, Haoyang Liu, Jian Luo, Can Wang, Jiawei Chen et al.",
+    "org": "Zhejiang University / Tencent",
+    "venue": "ACL 2026",
+    "summary": "突破以往仅监测静态策略熵高低的局限，从梯度更新引起的单步“熵变”动力学切入，系统分析裁剪机制与 KL 项对探索坍塌的作用机理，并提出针对正负样本的定向熵变干预策略以稳步提升长程推理收益。",
+    "impact": "为解决大规模 RLVR 训练后期的熵坍塌与探索停滞提供精细理论工具与算法方案",
+    "tags": [
+      "RLVR",
+      "熵变动力学",
+      "推理优化"
+    ],
+    "url": "https://arxiv.org/abs/2510.10150",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2510.10150",
+        "type": "paper"
+      },
+      {
+        "label": "ACL Anthology",
+        "url": "https://aclanthology.org/2026.acl-long.1436/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "dapo-2025",
+      "gspo-2025"
+    ]
+  },
+  {
+    "id": "nemotron-cascade-2026",
+    "title": "Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models",
+    "titleZh": "Nemotron-Cascade：级联分域强化学习通用推理框架",
+    "shortLabel": "Nemotron级联RL",
+    "year": 2026,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 1,
+    "award": "NeurIPS 2026 最佳论文奖 (Best Paper)",
+    "authors": "Boxin Wang, Chankyu Lee, Nayeon Lee, Sheng-Chieh Lin, Mohammad Shoeybi, Bryan Catanzaro, Wei Ping et al.",
+    "org": "NVIDIA",
+    "venue": "NeurIPS 2026",
+    "summary": "直面多领域混合强化学习中输出长度与验证延迟高度异构的工程瓶颈，提出分阶段顺序优化的级联强化学习范式 Cascade RL，证实前置 RLHF 可激发后续分域 RLVR 且无灾难遗忘，14B 模型即达 IOI 银牌水准。",
+    "impact": "确立分域级联 RL 成为构建全能推理与指令统一模型的高效可扩展工业标准",
+    "tags": [
+      "级联强化学习",
+      "通用推理",
+      "RLVR"
+    ],
+    "url": "https://arxiv.org/abs/2512.13607",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2512.13607",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "deepseek-r1-2025",
+      "dapo-2025",
+      "rlvr-entropy-change-2026"
+    ]
+  },
+  {
+    "id": "llm-in-sandbox-2026",
+    "title": "Computer Environments Elicit General Agentic Intelligence in LLMs",
+    "titleZh": "LLM-in-Sandbox：计算机沙盒激发大模型通用智能体能力",
+    "shortLabel": "LLM-in-Sandbox",
+    "year": 2026,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 2,
+    "authors": "Daixuan Cheng, Shaohan Huang, Yuxian Gu, Huatong Song, Li Dong, Wayne Xin Zhao, Ji-Rong Wen, Furu Wei et al.",
+    "org": "Microsoft Research / Renmin University of China",
+    "venue": "arXiv 2026",
+    "summary": "系统验证仅为通用大模型提供最小化的代码与操作系统沙盒环境，无需复杂提示工程即可自然激发文件管理、工具编写、资源检索与自我验证等通用元能力，并进一步通过沙盒强化学习显著拓展非编程任务上限。",
+    "impact": "证明计算机沙盒是激活通用自主智能的底层范式，打通代码执行与通用问题求解",
+    "tags": [
+      "计算机沙盒",
+      "通用智能体",
+      "工具涌现"
+    ],
+    "url": "https://arxiv.org/abs/2601.16206",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2601.16206",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "openhands-2024",
+      "terminal-bench-2026"
+    ]
+  },
+  {
+    "id": "coding-agents-longctx-2026",
+    "title": "Coding Agents are Effective Long-Context Processors",
+    "titleZh": "以文件系统交互外化长上下文处理的编码智能体范式",
+    "shortLabel": "编码代理长上下文",
+    "year": 2026,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 3,
+    "authors": "Weili Cao, Xunjian Yin, Bhuwan Dhingra, Shuyan Zhou",
+    "org": "Duke University",
+    "venue": "arXiv 2026",
+    "summary": "探索将超长上下文从隐式注意力窗口外化至显式文件系统目录结构，利用现成编码智能体的终端检索、脚本筛选与迭代读取能力处理高达万亿级词元资料库，在极低上下文窗口占用下超越原生超长窗口模型。",
+    "impact": "开辟“智能体主动文件检索替代注意力暴力扩容”的超高性价比长上下文路径",
+    "tags": [
+      "编码智能体",
+      "长上下文",
+      "外部记忆"
+    ],
+    "url": "https://arxiv.org/abs/2603.20432",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2603.20432",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "swe-agent-2024",
+      "llm-in-sandbox-2026"
+    ]
+  },
+  {
+    "id": "agentgym-rl-2026",
+    "title": "AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning",
+    "titleZh": "AgentGym-RL：跨环境多轮强化学习长程智能体训练",
+    "shortLabel": "AgentGym-RL",
+    "year": 2026,
+    "month": 4,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 2,
+    "authors": "Zhiheng Xi, Jixuan Huang, Chenyang Liao, Tao Gui, Qi Zhang, Xuanjing Huang, Yu-Gang Jiang et al.",
+    "org": "Fudan University / ByteDance Seed",
+    "venue": "ICLR 2026",
+    "summary": "构建覆盖网页导航、深度搜索、游戏与科学探索等多类真实交互环境的端到端多轮强化学习框架，提出渐进延长交互视野的 ScalingInter-RL 课程训练策略，使开源中小模型在长程多步决策中比肩顶尖闭源系统。",
+    "impact": "推动智能体后训练从单步模仿迈向跨场景长周期多轮交互强化学习标准流程",
+    "tags": [
+      "多轮RL",
+      "长程决策",
+      "智能体训练"
+    ],
+    "url": "https://arxiv.org/abs/2509.08755",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2509.08755",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "search-r1-2025",
+      "swe-rl-2025"
+    ]
+  },
+  {
+    "id": "swebench-pro-v2-2026",
+    "title": "SWE-Bench Pro V2: A Cleaner, Harder-to-Game Coding Benchmark",
+    "titleZh": "SWE-Bench Pro V2：防作弊企业级长程软件工程基准",
+    "shortLabel": "SWE-Bench V2",
+    "year": 2026,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 2,
+    "authors": "Soham Dan, Jeff Da, Sanyam Bhutani, Miguel Romero Calvo, Ying Liu, Daniel Yue Zhang et al.",
+    "org": "Scale AI Research / Reflection AI",
+    "venue": "arXiv 2026",
+    "summary": "针对传统软件工程基准日趋饱和、数据污染与测试用例可投机取巧等痛点，重构多仓库企业级长程开发评测集，严格审计任务规范与测试隔离沙盒，有效阻断奖励作弊并真实区分前沿编码智能体工程能力。",
+    "impact": "成为 2026 年底评估自主软件工程师抗泄漏真实开发能力的核心权威标尺",
+    "tags": [
+      "软件工程基准",
+      "编码智能体",
+      "防污染评测"
+    ],
+    "url": "https://arxiv.org/abs/2610.24206",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2610.24206",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "swebench-2023",
+      "swe-smith-2025",
+      "terminal-bench-2026"
+    ]
+  },
+  {
+    "id": "coagent-2026",
+    "title": "CoAgent: Concurrency Control for Multi-Agent Systems",
+    "titleZh": "CoAgent：面向共享代码与集群的多智能体并发控制",
+    "shortLabel": "CoAgent 并发控制",
+    "year": 2026,
+    "month": 6,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 2,
+    "authors": "Hongtao Lyu, Dingyan Zhang, Mingyu Wu, Xingda Wei, Haibo Chen",
+    "org": "Shanghai Jiao Tong University (IPADS)",
+    "venue": "arXiv 2026",
+    "summary": "将数据库事务并发控制思想引入并行多智能体系统，提出单调轨迹预序协议 MTPO，在多个编码与运维智能体并发修改共享 Git 仓库时提供非阻塞冲突通告，引导智能体自主修补轨迹而非粗暴回滚浪费词元。",
+    "impact": "首次从操作系统与事务视角攻克大规模并行多智能体共享状态一致性难题",
+    "tags": [
+      "多智能体并发",
+      "事务控制",
+      "共享代码库"
+    ],
+    "url": "https://arxiv.org/abs/2606.15376",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2606.15376",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "autogen-2023",
+      "metagpt-2023",
+      "openhands-2024"
+    ]
+  },
+  {
+    "id": "s1-deepresearch-2026",
+    "title": "S1-DeepResearch: Beyond Search, Toward Real-World Long-Horizon Research Agents",
+    "titleZh": "S1-DeepResearch：真实长程科研任务的深度研究代理",
+    "shortLabel": "S1深度研究代理",
+    "year": 2026,
+    "month": 6,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 3,
+    "authors": "Yao Dong, Xinglin Xiao, Liwei Dong, Xinlong Jin, Zhengbo Li, Heng Zhang, Duyun Wang, Nan Xu",
+    "org": "ScienceOne-AI (CAS) / Wenge AI",
+    "venue": "arXiv 2026",
+    "summary": "突破现有深度研究代理局限于短链网页检索问答的瓶颈，提出融合封闭验证与开放探索的统一长程轨迹构建范式，使智能体在真实科研语境中协同完成多轮规划、多源证据核查、文件解析与结构化研究报告撰写。",
+    "impact": "推动开源 Deep Research 智能体从信息聚合检索向真实长周期科研生产演进",
+    "tags": [
+      "深度研究代理",
+      "长程规划",
+      "科研智能体"
+    ],
+    "url": "https://arxiv.org/abs/2606.15367",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2606.15367",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "openai-deep-research-2025",
+      "ai-co-scientist-2025",
+      "websailor-2025"
+    ]
+  },
+  {
+    "id": "osworld2-2026",
+    "title": "OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks",
+    "titleZh": "OSWorld 2.0：百步跨应用长程计算机操作权威基准",
+    "shortLabel": "OSWorld 2.0",
+    "year": 2026,
+    "month": 6,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 1,
+    "authors": "Mengqi Yuan, Zilong Zhou, Xinzhuang Xiong, Tianbao Xie, Tao Yu et al.",
+    "org": "HKU XLANG Lab & Collaborators",
+    "venue": "arXiv 2026",
+    "summary": "大幅扩展经典桌面操作系统评测基准，构建需平均数百步工具与 GUI 交互、横跨多款真实桌面与网络应用的复杂长程工作流任务集，全面暴露前沿计算机使用智能体在跨应用状态维护与错误恢复上的短板。",
+    "impact": "重新定义通用计算机操作智能体的黄金测试标尺，牵引 GUI 代理迈向真实办公场景",
+    "tags": [
+      "Computer Use",
+      "GUI智能体",
+      "长程基准"
+    ],
+    "url": "https://arxiv.org/abs/2606.29537",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2606.29537",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "osworld-2024",
+      "claude-computer-use-2024",
+      "ui-tars-2025"
+    ]
+  },
+  {
+    "id": "aorchestra-2026",
+    "title": "AOrchestra: Automating Sub-Agent Creation for Agentic Orchestration",
+    "titleZh": "AOrchestra：动态合成专职子智能体的通用编排框架",
+    "shortLabel": "AOrchestra",
+    "year": 2026,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 2,
+    "authors": "Jianhao Ruan, Zhihao Xu, Yiran Peng, Bang Liu, Chenglin Wu, Yuyu Luo, Jiayi Zhang et al.",
+    "org": "HKUST(GZ) / DeepWisdom / Mila",
+    "venue": "ICML 2026",
+    "summary": "将任意智能体抽象为“指令、上下文、工具、模型”四元组，由中央编排器按执行步骤动态合成并派发专职子智能体，彻底摆脱人工硬编码多智能体角色拓扑，在 GAIA、SWE-Bench 与 Terminal-Bench 显著提效。",
+    "impact": "以统一四元组抽象开启自动化动态子智能体编排与成本-性能自适应调度范式",
+    "tags": [
+      "智能体编排",
+      "动态子代理",
+      "多智能体"
+    ],
+    "url": "https://arxiv.org/abs/2602.03786",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2602.03786",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "autogen-2023",
+      "metagpt-2023",
+      "terminal-bench-2026"
+    ]
+  },
+  {
+    "id": "polar-express-muon-2026",
+    "title": "The Polar Express: Optimal Matrix Sign Methods and Their Application to the Muon Algorithm",
+    "titleZh": "Polar Express：最优矩阵符号法加速 Muon",
+    "shortLabel": "Polar Express",
+    "year": 2026,
+    "month": 4,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "award": "ICLR 2026 杰出论文荣誉提名 (Honorable Mention)",
+    "authors": "Noah Amsel, David Persson, Christopher Musco, Robert M. Gower",
+    "org": "New York University / Flatiron Institute",
+    "venue": "ICLR 2026",
+    "summary": "针对大模型 Muon 正交化优化器中的核心极分解瓶颈，提出纯矩阵乘迭代的极小极大最优多项式算法 Polar Express，在 BF16 低精度下兼顾数值稳定与 GPU 张量核高吞吐，显著加速收敛并降低验证损失。",
+    "impact": "为新一代二阶/正交化大模型优化器 Muon 扫清 GPU 低精度高效计算障碍",
+    "tags": [
+      "Muon优化器",
+      "极分解",
+      "低精度训练"
+    ],
+    "url": "https://arxiv.org/abs/2505.16932",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2505.16932",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "adam-2014",
+      "mixed-precision-2017"
+    ]
+  },
+  {
+    "id": "old-dog-data-pipeline-2026",
+    "title": "Teaching The Old Dog New Tricks: Building Efficient Data Pipelines for Large-Scale LLM Pre-training",
+    "titleZh": "万卡级大模型预训练高效数据加载与供给系统设计",
+    "shortLabel": "LLM 预训练数据管线",
+    "year": 2026,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 1,
+    "award": "OSDI 2026 最佳论文奖 (Jay Lepreau Best Paper)",
+    "authors": "Luofan Chen, Chenhan Wang, Weidong Zhang, Wencong Xiao, Kang Chen et al.",
+    "org": "USTC / ByteDance Seed",
+    "venue": "OSDI 2026",
+    "summary": "直面万卡集群预训练中常被忽视的远程存储 I/O 抖动、样本拼装开销与长尾停顿，重构分布式数据预处理、缓存分层与确定性断点续训管线，在字节超大规模集群实战中大幅消除 GPU 空等时间并保障吞吐稳定。",
+    "impact": "将大模型基础设施优化版图从计算通信延伸至数据供给端，树立预训练 I/O 系统标杆",
+    "tags": [
+      "数据管线",
+      "万卡预训练",
+      "AI Infra"
+    ],
+    "url": "https://www.usenix.org/conference/osdi26/presentation/chen-luofan",
+    "links": [
+      {
+        "label": "USENIX OSDI 原文",
+        "url": "https://www.usenix.org/conference/osdi26/presentation/chen-luofan",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "megatron-lm-2019",
+      "deepseek-v3-infra-2025"
+    ]
+  },
+  {
+    "id": "aegis-sdc-training-2026",
+    "title": "Safeguarding LLM Training at Scale: Online SDC Detection and Insights from 35 Million GPU Hours",
+    "titleZh": "AEGIS：3500 万 GPU 小时静默数据损坏在线检测系统",
+    "shortLabel": "AEGIS 容错检测",
+    "year": 2026,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "authors": "Kinman Lei, Liyan Zheng, Xiang Li, Wencong Xiao, Haibin Lin, Jidong Zhai, Bo Liu, Xin Liu et al.",
+    "org": "Tsinghua University / ByteDance",
+    "venue": "OSDI 2026",
+    "summary": "基于 3500 万 GPU 小时大规模训练生产实测数据揭示静默数据损坏（SDC）导致损失毛刺与隐性发散的规律，提出轻量级在线检测框架 AEGIS，采用两阶段感知-验证机制以极低开销实时拦截并隔离故障卡。",
+    "impact": "首次大规模量化万卡级大模型训练静默硬件故障规律，守护超长周期训练可靠性",
+    "tags": [
+      "静默数据损坏",
+      "集群容错",
+      "大规模训练"
+    ],
+    "url": "https://www.usenix.org/conference/osdi26/presentation/lei",
+    "links": [
+      {
+        "label": "USENIX OSDI 原文",
+        "url": "https://www.usenix.org/conference/osdi26/presentation/lei",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "megatron-lm-2019",
+      "deepseek-v3-infra-2025"
+    ]
+  },
+  {
+    "id": "crystalllm-2026",
+    "title": "A Few GPUs, A Whole Lotta Scale: Faithful LLM Training Emulation with CrystalLLM",
+    "titleZh": "CrystalLLM：以极少 GPU 高保真仿真万卡大模型训练",
+    "shortLabel": "CrystalLLM",
+    "year": 2026,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "authors": "Shaoke Xi, ChonLam Lao, Boyi Jia, Jiaqi Gao, Minlan Yu, Ennan Zhai, Jingren Zhou et al.",
+    "org": "Alibaba Group / Harvard / SJTU / Zhejiang University",
+    "venue": "SOSP 2026",
+    "summary": "解决千卡万卡分布式并行策略调优与故障复现成本极高的难题，设计高保真轻量仿真引擎 CrystalLLM，仅用少数真实 GPU 即可精准复刻大规模训练中的显存轨迹、通信重叠与并行性能瓶颈，加速系统研发迭代。",
+    "impact": "打破超大规模分布式训练研发对万卡真机的强依赖，大幅降低 AI Infra 试错成本",
+    "tags": [
+      "训练仿真",
+      "分布式系统",
+      "性能调优"
+    ],
+    "url": "https://arxiv.org/abs/2605.15617",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2605.15617",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "megatron-lm-2019",
+      "zero-deepspeed-2019",
+      "deepseek-v3-infra-2025"
+    ]
+  },
+  {
+    "id": "leann-2026",
+    "title": "LEANN: A Low-Storage Overhead Vector Index",
+    "titleZh": "LEANN：按需重算嵌入的极低存储开销向量检索引擎",
+    "shortLabel": "LEANN 向量索引",
+    "year": 2026,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 1,
+    "award": "MLSys 2026 最佳研究论文奖 (Best Research Paper)",
+    "authors": "Yichuan Wang, Zhifei Li, Shu Liu, Ion Stoica, Sewon Min, Matei Zaharia, Joseph E. Gonzalez et al.",
+    "org": "UC Berkeley SkyLab / CUHK / AWS",
+    "venue": "MLSys 2026",
+    "summary": "直击 RAG 与智能体记忆中向量索引占用巨额存储的痛点，提出精简图结构叠加按需动态重算嵌入的轻量索引架构 LEANN，在保持高精度检索的同时将存储占用锐减超 95%，使个人设备也可承载亿级私有知识库。",
+    "impact": "颠覆向量数据库重存储范式，为端侧个人智能体与超大规模 RAG 扫清内存瓶颈",
+    "tags": [
+      "向量索引",
+      "RAG系统",
+      "低存储检索"
+    ],
+    "url": "https://arxiv.org/abs/2506.08276",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2506.08276",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "cacheblend-2024",
+      "vllm-2023"
+    ]
+  },
+  {
+    "id": "kitty-kv-quant-2026",
+    "title": "Kitty: Accurate and Efficient 2-bit KV Cache Quantization with Dynamic Channel-wise Precision Boost",
+    "titleZh": "Kitty：动态通道精度提升的高精度 2-bit KV 缓存量化",
+    "shortLabel": "Kitty 2-bit KV",
+    "year": 2026,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "authors": "Haojun Xia, Xiaoxia Wu, Jisen Li, Zhen Zheng, Shuaiwen Leon Song et al.",
+    "org": "Together AI / University of Sydney / UIUC / Microsoft",
+    "venue": "MLSys 2026",
+    "summary": "针对长上下文 2-bit KV 量化严重掉点问题，按通道敏感度动态将极少数关键 Key 通道提升至 4-bit，并以页中心双张量统一布局和 Triton 核消除访存发散，将显存压缩近 8 倍且吞吐提升最高 4.1 倍。",
+    "impact": "首次在长上下文推理中实现近无损 2-bit 级别 KV 缓存压缩与高效 GPU 内核落地",
+    "tags": [
+      "KV缓存量化",
+      "2-bit压缩",
+      "推理加速"
+    ],
+    "url": "https://arxiv.org/abs/2511.18643",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2511.18643",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "awq-2023",
+      "vllm-2023",
+      "flashattention4-2026"
+    ]
+  },
+  {
+    "id": "strata-context-cache-2026",
+    "title": "Strata: Hierarchical Context Caching for Long Context Language Model Serving",
+    "titleZh": "Strata：面向超长上下文服务的分层上下文缓存架构",
+    "shortLabel": "Strata 分层缓存",
+    "year": 2026,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "authors": "Zhiqiang Xie, Ziyi Xu, Mark Zhao, Yuwei An, Michael Garland, Christos Kozyrakis et al.",
+    "org": "Stanford University / NVIDIA / SJTU / CMU",
+    "venue": "OSDI 2026",
+    "summary": "面向多轮代理与长文档服务中跨 GPU 显存、主机内存与高速存储的 KV 缓存调度瓶颈，构建统一分层上下文缓存系统 Strata，结合 GPU 辅助异步 I/O 与缓存感知请求调度，大幅消除长上下文首字预填充停顿。",
+    "impact": "建立跨存储层级的高吞吐上下文复用标准，显著提升长上下文推理引擎服务效率",
+    "tags": [
+      "分层KV缓存",
+      "长上下文服务",
+      "GPU I/O"
+    ],
+    "url": "https://arxiv.org/abs/2508.18572",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2508.18572",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "sglang-2023",
+      "mooncake-2024",
+      "continuum-2025"
+    ]
+  },
+  {
+    "id": "prism-ballooning-2026",
+    "title": "Prism: Cost-Efficient Multi-LLM Serving via GPU Memory Ballooning",
+    "titleZh": "Prism：基于 GPU 显存气球机制的高性价比多模型混布",
+    "shortLabel": "Prism 显存气球",
+    "year": 2026,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "authors": "Shan Yu, Yifan Qiao, Mingyuan Ma, Harry Xu, Junyi Shu, Jiarong Xing, Ying Sheng et al.",
+    "org": "UCLA / UC Berkeley / Harvard / ByteDance / Alibaba Cloud",
+    "venue": "OSDI 2026",
+    "summary": "针对生产集群多模型突发流量并存与显存孤岛浪费难题，提出借鉴虚拟化理念的 GPU 显存气球驱动 kvcached，解耦虚拟与物理显存分配以在不改写推理引擎前提下跨模型弹性腾挪 KV 空间，已在万卡生产环境部署。",
+    "impact": "打通多模型空间与时间共享边界，将推理集群弹性显存复用推向万卡工业级实践",
+    "tags": [
+      "多模型混布",
+      "显存虚拟化",
+      "kvcached"
+    ],
+    "url": "https://arxiv.org/abs/2505.04021",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2505.04021",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub 代码",
+        "url": "https://github.com/ovg-project/kvcached",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "vllm-2023",
+      "distserve-2024",
+      "mooncake-2024"
+    ]
+  }
+]

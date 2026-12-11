@@ -1,0 +1,188 @@
+{
+  "pillars": [
+    {
+      "id": "foundation",
+      "name": "基础模型与系统",
+      "nameEn": "Foundation Models & Systems",
+      "shortName": "基础模型与系统",
+      "accent": "#2563EB",
+      "accentDark": "#60A5FA",
+      "domains": [
+        {
+          "id": "llm",
+          "name": "LLM 架构与扩展",
+          "nameEn": "LLM Architecture & Scaling",
+          "color": "#2563EB",
+          "colorDark": "#60A5FA",
+          "tracks": [
+            { "id": "llm-arch", "name": "架构、MoE 与长上下文", "nameEn": "Architecture, MoE & Long Context" },
+            { "id": "llm-scaling", "name": "预训练、基础模型与扩展定律", "nameEn": "Pretraining & Scaling Laws" }
+          ]
+        },
+        {
+          "id": "reasoning",
+          "name": "对齐、推理与强化学习",
+          "nameEn": "Alignment, Reasoning & RL",
+          "color": "#0D9488",
+          "colorDark": "#2DD4BF",
+          "tracks": [
+            { "id": "rl-align", "name": "指令微调、对齐与安全", "nameEn": "Instruction Tuning & Alignment" },
+            { "id": "rl-reasoning", "name": "思维链、测试时计算与 RLVR", "nameEn": "CoT, Test-Time Compute & RLVR" }
+          ]
+        },
+        {
+          "id": "agents",
+          "name": "AI 智能体与自主系统",
+          "nameEn": "AI Agents & Autonomous Systems",
+          "color": "#0284C7",
+          "colorDark": "#38BDF8",
+          "tracks": [
+            { "id": "agent-tool", "name": "工具调用、规划与编码代理", "nameEn": "Tool Use, Planning & Coding Agents" },
+            { "id": "agent-multi", "name": "多智能体、GUI 操作与科研代理", "nameEn": "Multi-Agent, Computer Use & Research" }
+          ]
+        },
+        {
+          "id": "infra",
+          "name": "AI Infra 与高效系统",
+          "nameEn": "AI Infra, Training & Serving",
+          "color": "#7C3AED",
+          "colorDark": "#A78BFA",
+          "tracks": [
+            { "id": "infra-train", "name": "分布式训练、高效注意力与低比特", "nameEn": "Distributed Training, Kernels & FP8" },
+            { "id": "infra-serve", "name": "推理引擎、参数微调与模型压缩", "nameEn": "Serving Engines, PEFT & Quantization" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visual-embodied",
+      "name": "视觉、3D 与具身",
+      "nameEn": "Vision, 3D & Embodied AI",
+      "shortName": "视觉、3D 与具身",
+      "accent": "#D97706",
+      "accentDark": "#FBBF24",
+      "domains": [
+        {
+          "id": "vision-vlm",
+          "name": "2D 视觉与统一多模态",
+          "nameEn": "2D Vision & Unified VLMs",
+          "color": "#D97706",
+          "colorDark": "#FBBF24",
+          "tracks": [
+            { "id": "cv-core", "name": "视觉骨干、检测分割与自监督", "nameEn": "Backbones, Detection, Segmentation & SSL" },
+            { "id": "mm-vlm", "name": "图文对齐与统一多模态模型", "nameEn": "Vision-Language & Unified Multimodal" }
+          ]
+        },
+        {
+          "id": "gen-world",
+          "name": "生成模型、视频与世界模型",
+          "nameEn": "Generative, Video & World Models",
+          "color": "#DB2777",
+          "colorDark": "#F472B6",
+          "tracks": [
+            { "id": "gen-img", "name": "变分、对抗、扩散与流匹配", "nameEn": "VAE, GAN, Diffusion & Flow Matching" },
+            { "id": "gen-world", "name": "视频生成与交互世界模型", "nameEn": "Video Generation & World Models" }
+          ]
+        },
+        {
+          "id": "3d-spatial",
+          "name": "3D 视觉、空间重建与 SLAM",
+          "nameEn": "3D Vision, Neural Rendering & SLAM",
+          "color": "#0891B2",
+          "colorDark": "#22D3EE",
+          "tracks": [
+            { "id": "3d-recon", "name": "SfM、神经渲染与高斯泼溅", "nameEn": "SfM, NeRF & Gaussian Splatting" },
+            { "id": "3d-slam", "name": "SLAM、点云几何与前馈 3D", "nameEn": "SLAM, 3D Geometry & Feed-Forward 3D" }
+          ]
+        },
+        {
+          "id": "embodied",
+          "name": "具身智能与机器人",
+          "nameEn": "Embodied AI & Robotics",
+          "color": "#EA580C",
+          "colorDark": "#FB923C",
+          "tracks": [
+            { "id": "emb-vla", "name": "视觉-语言-动作大模型 (VLA)", "nameEn": "Vision-Language-Action Models" },
+            { "id": "emb-ctrl", "name": "灵巧操作、策略学习与通用人形", "nameEn": "Manipulation, Policy & Humanoids" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "前沿科学",
+      "nameEn": "AI4Sci & Frontier Science",
+      "shortName": "前沿科学",
+      "accent": "#059669",
+      "accentDark": "#34D399",
+      "domains": [
+        {
+          "id": "ai4sci",
+          "name": "AI for Science（科学智能）",
+          "nameEn": "AI for Science",
+          "color": "#16A34A",
+          "colorDark": "#4ADE80",
+          "tracks": [
+            { "id": "sci-bio", "name": "蛋白质、分子与基因组智能", "nameEn": "Protein, Molecular & Genomic AI" },
+            { "id": "sci-phys", "name": "气象、数学与科学发现 AI", "nameEn": "Weather, Math & Discovery AI" }
+          ]
+        },
+        {
+          "id": "life",
+          "name": "生命科学与生物医药",
+          "nameEn": "Life Sciences & Biomedicine",
+          "color": "#E11D48",
+          "colorDark": "#FB7185",
+          "tracks": [
+            { "id": "life-gene", "name": "基因编辑与合成生物学", "nameEn": "Gene Editing & Synthetic Biology" },
+            { "id": "life-cell", "name": "mRNA、细胞治疗与单细胞组学", "nameEn": "mRNA, Cell Therapy & Single-Cell" }
+          ]
+        },
+        {
+          "id": "quantum",
+          "name": "量子计算与量子信息",
+          "nameEn": "Quantum Computing & Information",
+          "color": "#4F46E5",
+          "colorDark": "#818CF8",
+          "tracks": [
+            { "id": "q-ec", "name": "量子优越性与容错纠错", "nameEn": "Quantum Advantage & Error Correction" },
+            { "id": "q-hw", "name": "中性原子、超导与光量子平台", "nameEn": "Neutral Atoms, Superconducting & Photonic" }
+          ]
+        },
+        {
+          "id": "energy",
+          "name": "可控核聚变与新能源",
+          "nameEn": "Nuclear Fusion & Clean Energy",
+          "color": "#CA8A04",
+          "colorDark": "#FACC15",
+          "tracks": [
+            { "id": "en-fusion", "name": "惯性与磁约束核聚变突破", "nameEn": "ICF & MCF Fusion Breakthroughs" },
+            { "id": "en-storage", "name": "钙钛矿光伏与下一代电池", "nameEn": "Perovskite PV & Next-Gen Batteries" }
+          ]
+        },
+        {
+          "id": "materials",
+          "name": "前沿新材料与凝聚态",
+          "nameEn": "Advanced Materials & Condensed Matter",
+          "color": "#65A30D",
+          "colorDark": "#A3E635",
+          "tracks": [
+            { "id": "mat-super", "name": "魔角二维材料与非常规超导", "nameEn": "Moiré 2D & Unconventional Superconductors" },
+            { "id": "mat-auto", "name": "拓扑物态与自主材料实验室", "nameEn": "Topological Matter & Autonomous Labs" }
+          ]
+        },
+        {
+          "id": "bci",
+          "name": "脑机接口与神经工程",
+          "nameEn": "Brain-Computer Interfaces",
+          "color": "#0E7490",
+          "colorDark": "#2DD4BF",
+          "tracks": [
+            { "id": "bci-decode", "name": "侵入式高通量与语音神经解码", "nameEn": "High-Channel & Speech BCI" },
+            { "id": "bci-hw", "name": "柔性微电极与神经调控接口", "nameEn": "Flexible Interfaces & Neuromodulation" }
+          ]
+        }
+      ]
+    }
+  ]
+}

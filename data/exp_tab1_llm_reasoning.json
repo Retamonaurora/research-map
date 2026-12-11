@@ -1,0 +1,1200 @@
+[
+  {
+    "id": "seq2seq-2014",
+    "title": "Sequence to Sequence Learning with Neural Networks",
+    "titleZh": "端到端序列到序列神经网络架构 Seq2Seq",
+    "shortLabel": "Seq2Seq",
+    "year": 2014,
+    "month": 9,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 1,
+    "award": "NeurIPS 2024 时间检验奖 (Test of Time)",
+    "authors": "Ilya Sutskever, Oriol Vinyals, Quoc V. Le",
+    "org": "Google",
+    "venue": "NeurIPS 2014",
+    "summary": "提出基于多层 LSTM 编码器-解码器的通用端到端序列映射范式，通过反转源句词序显著改善长句梯度传播，在 WMT'14 英法翻译任务上首次超越传统统计机器翻译系统。",
+    "impact": "确立编码器-解码器自回归生成蓝图，直接孕育现代大模型与生成式 AI 范式",
+    "tags": [
+      "Encoder-Decoder",
+      "LSTM",
+      "神经机器翻译"
+    ],
+    "url": "https://arxiv.org/abs/1409.3215",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1409.3215",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "word2vec-2013"
+    ]
+  },
+  {
+    "id": "bahdanau-attention-2014",
+    "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+    "titleZh": "开创软注意力机制的神经机器翻译架构",
+    "shortLabel": "Bahdanau 注意力",
+    "year": 2014,
+    "month": 9,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 1,
+    "award": "ICLR 2025 时间检验奖提名 (Test of Time Runner-Up)",
+    "authors": "Dzmitry Bahdanau, Kyunghyun Cho, Yoshua Bengio",
+    "org": "MILA / Université de Montréal",
+    "venue": "ICLR 2015",
+    "summary": "突破 Seq2Seq 将整句压缩为固定长度向量的信息瓶颈，提出可微分的软对齐注意力机制，使解码器在生成每个目标词时动态检索源序列最相关的隐藏状态。",
+    "impact": "首次将注意力机制引入深度序列建模，成为 Transformer 诞生的直接思想源头",
+    "tags": [
+      "Attention",
+      "神经对齐",
+      "序列建模"
+    ],
+    "url": "https://arxiv.org/abs/1409.0473",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1409.0473",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "word2vec-2013"
+    ]
+  },
+  {
+    "id": "adam-2014",
+    "title": "Adam: A Method for Stochastic Optimization",
+    "titleZh": "自适应矩估计随机优化算法 Adam",
+    "shortLabel": "Adam 优化器",
+    "year": 2014,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 1,
+    "award": "ICLR 2025 时间检验奖 (Test of Time)",
+    "authors": "Diederik P. Kingma, Jimmy Ba",
+    "org": "Univ. of Amsterdam / Univ. of Toronto",
+    "venue": "ICLR 2015",
+    "summary": "结合梯度一阶矩（动量）与二阶矩（自适应学习率）的偏差校正估计，提出计算高效且对超参数鲁棒的一阶随机优化算法 Adam，有效应对非平稳目标与稀疏梯度。",
+    "impact": "成为深度学习与大语言模型预训练十年来的事实标准优化器基石",
+    "tags": [
+      "优化算法",
+      "自适应学习率",
+      "预训练基础"
+    ],
+    "url": "https://arxiv.org/abs/1412.6980",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1412.6980",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alexnet-2012"
+    ]
+  },
+  {
+    "id": "batchnorm-2015",
+    "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+    "titleZh": "批归一化：显著加速并稳定深层网络训练",
+    "shortLabel": "BatchNorm",
+    "year": 2015,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 1,
+    "award": "ICML 2025 时间检验奖 (Test of Time)",
+    "authors": "Sergey Ioffe, Christian Szegedy",
+    "org": "Google",
+    "venue": "ICML 2015",
+    "summary": "在网络中间层按小批量统计均值与方差进行归一化并引入可学习的缩放平移参数，大幅缓解深层训练中的分布偏移，允许使用更高学习率并降低对参数初始化的敏感度。",
+    "impact": "开创神经网络特征归一化范式，直接催生 LayerNorm 与 RMSNorm 等 LLM 核心组件",
+    "tags": [
+      "特征归一化",
+      "训练稳定",
+      "深度架构"
+    ],
+    "url": "https://arxiv.org/abs/1502.03167",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1502.03167",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alexnet-2012"
+    ]
+  },
+  {
+    "id": "gpt1-2018",
+    "title": "Improving Language Understanding by Generative Pre-Training",
+    "titleZh": "GPT-1：生成式预训练与有监督微调范式",
+    "shortLabel": "GPT-1",
+    "year": 2018,
+    "month": 6,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "authors": "Alec Radford, Karthik Narasimhan, Tim Salimans, Ilya Sutskever",
+    "org": "OpenAI",
+    "venue": "OpenAI Technical Report 2018",
+    "summary": "首次系统验证纯解码器 Transformer 结合大规模无监督自回归语言建模预训练，再经最小化结构改动即可微调迁移至自然语言推理、问答与分类等 12 项下游任务。",
+    "impact": "开创 Decoder-only 生成式预训练技术路线，开启 GPT 家族演进序幕",
+    "tags": [
+      "Decoder-Only",
+      "生成式预训练",
+      "迁移学习"
+    ],
+    "url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
+    "links": [
+      {
+        "label": "OpenAI 论文 PDF",
+        "url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "gpt2-2019",
+    "title": "Language Models are Unsupervised Multitask Learners",
+    "titleZh": "GPT-2：无监督多任务零样本语言学习器",
+    "shortLabel": "GPT-2",
+    "year": 2019,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 1,
+    "authors": "Alec Radford, Jeffrey Wu, Rewon Child, et al.",
+    "org": "OpenAI",
+    "venue": "OpenAI Technical Report 2019",
+    "summary": "构建高质量网页语料 WebText 并将模型扩展至 15 亿参数，证明语言模型无需任何任务特定微调，仅靠自然语言提示即可在阅读理解、摘要与翻译任务上涌现零样本多任务能力。",
+    "impact": "首次揭示规模扩展触发零样本泛化潜力，奠定现代提示词交互与通用大模型理念",
+    "tags": [
+      "Zero-Shot",
+      "多任务涌现",
+      "WebText"
+    ],
+    "url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+    "links": [
+      {
+        "label": "OpenAI 论文 PDF",
+        "url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gpt1-2018"
+    ]
+  },
+  {
+    "id": "t5-2019",
+    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+    "titleZh": "T5：统一文本到文本迁移学习框架",
+    "shortLabel": "T5 统一文本",
+    "year": 2019,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "authors": "Colin Raffel, Noam Shazeer, Adam Roberts, et al.",
+    "org": "Google Research",
+    "venue": "JMLR 2020",
+    "summary": "将所有自然语言处理任务统一抽象为文本输入到文本输出范式，构建大规模清洗网页语料 C4，并对预训练目标、模型架构与 110 亿参数规模化迁移规律进行了系统消融研究。",
+    "impact": "统一 NLP 任务接口并开源 C4 预训练语料，为后续多任务指令微调奠定基础",
+    "tags": [
+      "Text-to-Text",
+      "C4 语料",
+      "迁移学习"
+    ],
+    "url": "https://arxiv.org/abs/1910.10683",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1910.10683",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "bert-2018"
+    ]
+  },
+  {
+    "id": "switch-transformer-2021",
+    "title": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
+    "titleZh": "Switch Transformer：极简稀疏路由迈向万亿参数",
+    "shortLabel": "Switch MoE",
+    "year": 2021,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "authors": "William Fedus, Barret Zoph, Noam Shazeer",
+    "org": "Google Brain",
+    "venue": "JMLR 2022",
+    "summary": "将混合专家路由简化为每个 Token 仅激活单一专家，大幅降低跨卡通信与计算开销，并提出 bfloat16 稳定性训练方案，率先将稀疏 Transformer 扩展至 1.6 万亿参数规模。",
+    "impact": "验证稀疏 MoE 在万亿参数规模下的训练加速优势，引领现代大模型稀疏化浪潮",
+    "tags": [
+      "MoE",
+      "稀疏路由",
+      "万亿参数"
+    ],
+    "url": "https://arxiv.org/abs/2101.03961",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2101.03961",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "t5-2019",
+      "scaling-laws-2020"
+    ]
+  },
+  {
+    "id": "palm-2022",
+    "title": "PaLM: Scaling Language Modeling with Pathways",
+    "titleZh": "PaLM：基于 Pathways 系统的 540B 稠密大模型",
+    "shortLabel": "PaLM 540B",
+    "year": 2022,
+    "month": 4,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "authors": "Aakanksha Chowdhery, Sharan Narang, Jacob Devlin, et al.",
+    "org": "Google Research",
+    "venue": "JMLR 2023",
+    "summary": "依托 Pathways 分布式架构在 6144 颗 TPU v4 上高效训练 5400 亿参数稠密模型，引入 SwiGLU、并行注意力块与 Multi-Query Attention，展现显著的少样本与多步推理涌现能力。",
+    "impact": "树立超大规模集群训练工程标杆，其架构改良被新一代开源大模型广泛采纳",
+    "tags": [
+      "540B 稠密模型",
+      "Pathways",
+      "涌现能力"
+    ],
+    "url": "https://arxiv.org/abs/2204.02311",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2204.02311",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gpt3-2020",
+      "chinchilla-2022"
+    ]
+  },
+  {
+    "id": "gqa-2023",
+    "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+    "titleZh": "GQA：兼顾推理速度与精度的分组查询注意力",
+    "shortLabel": "GQA 分组注意力",
+    "year": 2023,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "authors": "Joshua Ainslie, James Lee-Thorp, Michiel de Jong, et al.",
+    "org": "Google Research",
+    "venue": "EMNLP 2023",
+    "summary": "提出介于多头注意力 MHA 与多查询注意力 MQA 之间的分组查询注意力 GQA，使每组查询头共享键值头，并给出低成本 uptraining 方案，在不损失精度的前提下大幅压缩 KV Cache。",
+    "impact": "迅速成为 Llama 2/3、Mistral、Qwen 等几乎所有主流开源 LLM 的标准注意力组件",
+    "tags": [
+      "GQA",
+      "KV Cache 压缩",
+      "高效推理"
+    ],
+    "url": "https://arxiv.org/abs/2305.13245",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2305.13245",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "palm-2022"
+    ]
+  },
+  {
+    "id": "llama2-2023",
+    "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+    "titleZh": "Llama 2：可商用开源基座与对话对齐体系",
+    "shortLabel": "Llama 2",
+    "year": 2023,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "authors": "Hugo Touvron, Louis Martin, Kevin Stone, et al.",
+    "org": "Meta AI",
+    "venue": "Meta Technical Report 2023",
+    "summary": "在 2 万亿 Token 语料上预训练 7B 至 70B 开源可商用基座，结合 GQA 与幽灵注意力，并详尽公开 Llama 2-Chat 通过迭代 SFT 与双奖励模型 RLHF 实现有用性与安全性平衡的完整配方。",
+    "impact": "引爆全球企业级开源大模型生态，为开源社区提供首个工业级 RLHF 对齐蓝本",
+    "tags": [
+      "开源基座",
+      "Llama 2-Chat",
+      "RLHF 安全"
+    ],
+    "url": "https://arxiv.org/abs/2307.09288",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2307.09288",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "llama-2023",
+      "gqa-2023",
+      "instructgpt-2022"
+    ]
+  },
+  {
+    "id": "mistral7b-2023",
+    "title": "Mistral 7B",
+    "titleZh": "Mistral 7B：滑动窗口与小参数高效架构标杆",
+    "shortLabel": "Mistral 7B",
+    "year": 2023,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "authors": "Albert Q. Jiang, Alexandre Sablayrolles, Arthur Mensch, et al.",
+    "org": "Mistral AI",
+    "venue": "arXiv 2023",
+    "summary": "融合分组查询注意力 GQA、滑动窗口注意力 SWA 与滚动 KV 缓存机制，在仅 73 亿参数规模下全面超越 Llama 2 13B 并在代码与数学评测上逼近 Llama 1 34B。",
+    "impact": "以 Apache 2.0 协议重新定义小尺寸大模型性能上限，推动高性价比开源模型普及",
+    "tags": [
+      "滑动窗口注意力",
+      "GQA",
+      "高效小模型"
+    ],
+    "url": "https://arxiv.org/abs/2310.06825",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2310.06825",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "llama2-2023",
+      "gqa-2023"
+    ]
+  },
+  {
+    "id": "deepseek-v2-2024",
+    "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+    "titleZh": "DeepSeek-V2：多头潜在注意力 MLA 与细粒度 MoE",
+    "shortLabel": "DeepSeek-V2",
+    "year": 2024,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "authors": "DeepSeek-AI (Aixin Liu, Bei Feng, et al.)",
+    "org": "DeepSeek-AI",
+    "venue": "arXiv 2024",
+    "summary": "提出多头潜在注意力 MLA，将键值投影至低维联合潜在空间，在 236B 总参、21B 激活的 DeepSeekMoE 架构下将 KV Cache 压缩 93.3%，实现低成本训练与高吞吐推理。",
+    "impact": "MLA 架构突破长上下文显存墙，直接奠定 DeepSeek-V3/R1 架构革新与行业降价潮",
+    "tags": [
+      "MLA 注意力",
+      "DeepSeekMoE",
+      "KV Cache 压缩"
+    ],
+    "url": "https://arxiv.org/abs/2405.04434",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2405.04434",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "mixtral-2024",
+      "gqa-2023",
+      "roformer-2021"
+    ]
+  },
+  {
+    "id": "qwen25-2024",
+    "title": "Qwen2.5 Technical Report",
+    "titleZh": "Qwen2.5：18 万亿 Token 全尺寸开源基础模型家族",
+    "shortLabel": "Qwen2.5",
+    "year": 2024,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "authors": "Qwen Team (An Yang, Baosong Yang, et al.)",
+    "org": "Alibaba Qwen",
+    "venue": "arXiv 2024",
+    "summary": "将预训练语料扩展至 18 万亿高质量 Token，覆盖 0.5B 至 72B 稠密及 MoE 规格，在数学、编程、结构化输出与多语言理解上大幅跃升，并成为全球衍生微调最活跃的开源基座。",
+    "impact": "确立开源全尺寸模型梯队标杆，广泛充当后续 RLVR 推理研究的标准实验底座",
+    "tags": [
+      "18T 语料",
+      "全尺寸开源",
+      "代码数学增强"
+    ],
+    "url": "https://arxiv.org/abs/2412.15115",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2412.15115",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "llama3-2024"
+    ]
+  },
+  {
+    "id": "gemini25-2025",
+    "title": "Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities",
+    "titleZh": "Gemini 2.5：原生多模态、百万上下文与深度思考模型",
+    "shortLabel": "Gemini 2.5",
+    "year": 2025,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 3,
+    "authors": "Gemini Team, Google",
+    "org": "Google DeepMind",
+    "venue": "arXiv 2025",
+    "summary": "系统报告 Gemini 2.5 Pro 与 Flash 系列，将百万级 Token 上下文、原生音视频图文理解、内置思维链推理与新一代自主智能体编码能力统一于单一前沿多模态基座。",
+    "impact": "引领旗舰模型向原生全模态、超长上下文与内置深度思考融合演进",
+    "tags": [
+      "原生多模态",
+      "百万上下文",
+      "Thinking 模型"
+    ],
+    "url": "https://arxiv.org/abs/2507.06261",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2507.06261",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "palm-2022",
+      "openai-o1-2024"
+    ]
+  },
+  {
+    "id": "kimi-k2-2025",
+    "title": "Kimi K2: Open Agentic Intelligence",
+    "titleZh": "Kimi K2：万亿开源 MoE 与 MuonClip 优化器",
+    "shortLabel": "Kimi K2",
+    "year": 2025,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 3,
+    "authors": "Kimi Team (Yifan Bai, Yiping Bao, et al.)",
+    "org": "Moonshot AI",
+    "venue": "arXiv 2025",
+    "summary": "发布 1 万亿总参、32B 激活的开源 MoE 模型，创新提出带 QK-Clip 的 MuonClip 优化器，在 15.5 万亿 Token 预训练全程实现零损失尖峰，并结合大规模工具交互合成显著提升智能体编码能力。",
+    "impact": "首次在万亿参数规模验证非 Adam 二阶近似优化器可行性，推动开源模型迈向 Agentic 时代",
+    "tags": [
+      "万亿 MoE",
+      "MuonClip 优化器",
+      "Agentic LLM"
+    ],
+    "url": "https://arxiv.org/abs/2507.20534",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2507.20534",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "deepseek-v3-2024",
+      "adam-2014"
+    ]
+  },
+  {
+    "id": "deepseek-engram-2026",
+    "title": "Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models",
+    "titleZh": "Engram：基于可扩展查表的条件记忆稀疏新维度",
+    "shortLabel": "Engram 条件记忆",
+    "year": 2026,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 3,
+    "authors": "Xin Cheng, Rui Tian, Wangding Zeng, et al.",
+    "org": "DeepSeek-AI / Peking University",
+    "venue": "arXiv 2026",
+    "summary": "提出与 MoE 条件计算互补的条件记忆稀疏轴 Engram，通过多头哈希 N-gram 嵌入实现 O(1) 静态知识查表，揭示 MoE 与记忆容量间的 U 型分配扩展定律，并支持近零开销卸载至主机内存。",
+    "impact": "将静态知识记忆与动态神经推理显式解耦，为后 MoE 时代架构稀疏扩展开辟新维度",
+    "tags": [
+      "条件记忆",
+      "架构稀疏性",
+      "知识解耦"
+    ],
+    "url": "https://arxiv.org/abs/2601.07372",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2601.07372",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "deepseek-v3-2024",
+      "titans-2025"
+    ]
+  },
+  {
+    "id": "trpo-2015",
+    "title": "Trust Region Policy Optimization",
+    "titleZh": "TRPO：带单调改进保证的信赖域策略优化",
+    "shortLabel": "TRPO 信赖域",
+    "year": 2015,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "authors": "John Schulman, Sergey Levine, Philipp Moritz, et al.",
+    "org": "UC Berkeley",
+    "venue": "ICML 2015",
+    "summary": "提出基于 KL 散度信赖域约束的策略梯度优化方法，在理论上保证每次策略更新的单调性能提升，结合共轭梯度近似求解大幅提升复杂连续控制与高维视觉强化学习的训练稳定性。",
+    "impact": "奠定现代策略梯度稳定优化理论基础，直接催生 PPO 与大模型 RLHF/RLVR 优化算法",
+    "tags": [
+      "策略梯度",
+      "KL 信赖域",
+      "强化学习基础"
+    ],
+    "url": "https://arxiv.org/abs/1502.05477",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1502.05477",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "dqn-2015"
+    ]
+  },
+  {
+    "id": "alphago-2016",
+    "title": "Mastering the game of Go with deep neural networks and tree search",
+    "titleZh": "AlphaGo：深度神经网络结合蒙特卡洛树搜索攻克围棋",
+    "shortLabel": "AlphaGo",
+    "year": 2016,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 1,
+    "authors": "David Silver, Aja Huang, Chris J. Maddison, et al.",
+    "org": "Google DeepMind",
+    "venue": "Nature 2016",
+    "summary": "将监督学习与强化学习训练的策略网络、价值网络深度融入蒙特卡洛树搜索（MCTS），在搜索空间高达 10^170 的围棋博弈中首次以无让子方式击败人类职业围棋世界冠军。",
+    "impact": "点燃全球现代人工智能浪潮，确立神经直觉与搜索规划结合的经典推理范式",
+    "tags": [
+      "MCTS 搜索",
+      "价值策略网络",
+      "博弈推理"
+    ],
+    "url": "https://www.nature.com/articles/nature16961",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://www.nature.com/articles/nature16961",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "dqn-2015",
+      "resnet-2015"
+    ]
+  },
+  {
+    "id": "rlhf-christiano-2017",
+    "title": "Deep Reinforcement Learning from Human Preferences",
+    "titleZh": "RLHF 奠基：从人类成对偏好学习奖励函数",
+    "shortLabel": "RLHF 奠基",
+    "year": 2017,
+    "month": 6,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 1,
+    "authors": "Paul F. Christiano, Jan Leike, Tom B. Brown, et al.",
+    "org": "OpenAI / DeepMind",
+    "venue": "NeurIPS 2017",
+    "summary": "针对难以手工编写奖励函数的复杂任务，提出通过收集人类对行为轨迹片段的成对偏好训练奖励模型，并用强化学习同步优化策略，仅凭极少人类反馈即在 Atari 与机器人仿真中学会复杂目标。",
+    "impact": "首次完整提出基于人类偏好的强化学习（RLHF）框架，直接演化为 ChatGPT 核心对齐技术",
+    "tags": [
+      "RLHF",
+      "偏好学习",
+      "奖励建模"
+    ],
+    "url": "https://arxiv.org/abs/1706.03741",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1706.03741",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "trpo-2015",
+      "dqn-2015"
+    ]
+  },
+  {
+    "id": "alphazero-2017",
+    "title": "Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm",
+    "titleZh": "AlphaZero：零人类先验的通用自我博弈强化学习",
+    "shortLabel": "AlphaZero",
+    "year": 2017,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 1,
+    "authors": "David Silver, Thomas Hubert, Julian Schrittwieser, et al.",
+    "org": "Google DeepMind",
+    "venue": "Science 2018",
+    "summary": "彻底摒弃人类棋谱与领域手工特征，仅输入基础规则即通过纯自我博弈与通用神经网络-MCTS 迭代，在数小时内于国际象棋、日本将棋与围棋三大棋类全面超越顶级专用引擎。",
+    "impact": "证明纯自我博弈强化学习可突破人类知识上限，深刻启发后来的推理模型自我进化",
+    "tags": [
+      "Self-Play",
+      "零人类数据",
+      "通用搜索"
+    ],
+    "url": "https://arxiv.org/abs/1712.01815",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1712.01815",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alphago-2016"
+    ]
+  },
+  {
+    "id": "sac-2018",
+    "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+    "titleZh": "SAC：最大熵离线演员-评论家深度强化学习",
+    "shortLabel": "SAC 最大熵RL",
+    "year": 2018,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "authors": "Tuomas Haarnoja, Aurick Zhou, Pieter Abbeel, Sergey Levine",
+    "org": "UC Berkeley",
+    "venue": "ICML 2018",
+    "summary": "在最大熵强化学习框架下提出离线策略算法 Soft Actor-Critic，使智能体在最大化累计期望回报的同时最大化策略熵，兼具极高样本效率、鲁棒探索能力与跨随机种子训练稳定性。",
+    "impact": "成为连续控制与机器人深度强化学习的黄金基线，最大熵思想也广泛融入大模型探索正则化",
+    "tags": [
+      "最大熵 RL",
+      "Off-Policy",
+      "样本效率"
+    ],
+    "url": "https://arxiv.org/abs/1801.01290",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/1801.01290",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ppo-2017",
+      "trpo-2015"
+    ]
+  },
+  {
+    "id": "muzero-2020",
+    "title": "Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model",
+    "titleZh": "MuZero：无需环境规则的隐空间学习模型规划",
+    "shortLabel": "MuZero",
+    "year": 2020,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 1,
+    "authors": "Julian Schrittwieser, Ioannis Antonoglou, Thomas Hubert, et al.",
+    "org": "Google DeepMind",
+    "venue": "Nature 2020",
+    "summary": "摆脱 AlphaZero 对显式环境模拟器的依赖，仅在隐空间端到端学习与规划直接相关的奖励、价值和策略动力学模型，在未知规则的 57 款 Atari 游戏及三大棋类中均达超人水准。",
+    "impact": "打通无先验规则的基于模型强化学习规划路径，成为世界模型与测试时搜索的重要先驱",
+    "tags": [
+      "Model-Based RL",
+      "隐空间规划",
+      "无规则学习"
+    ],
+    "url": "https://doi.org/10.1038/s41586-020-03051-4",
+    "links": [
+      {
+        "label": "Nature 原文",
+        "url": "https://doi.org/10.1038/s41586-020-03051-4",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv 预印本",
+        "url": "https://arxiv.org/abs/1911.08265",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alphazero-2017",
+      "dqn-2015"
+    ]
+  },
+  {
+    "id": "self-consistency-2022",
+    "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+    "titleZh": "自一致性解码：多路径采样聚合提升思维链推理",
+    "shortLabel": "CoT 自一致性",
+    "year": 2022,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 2,
+    "authors": "Xuezhi Wang, Jason Wei, Dale Schuurmans, et al.",
+    "org": "Google Research",
+    "venue": "ICLR 2023",
+    "summary": "以多样化采样替代思维链的贪婪解码，针对同一问题生成多条独立推理路径并对最终答案进行多数投票边缘化，无需额外训练即在算术与常识推理基准上实现大幅准确率跃升。",
+    "impact": "开创大模型并行测试时计算（Test-Time Compute）先河，成为推理评测与增强的标配基线",
+    "tags": [
+      "Self-Consistency",
+      "多数投票",
+      "测试时计算"
+    ],
+    "url": "https://arxiv.org/abs/2203.11171",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2203.11171",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "cot-2022"
+    ]
+  },
+  {
+    "id": "star-2022",
+    "title": "STaR: Bootstrapping Reasoning With Reasoning",
+    "titleZh": "STaR：基于自我生成与结果筛选的推理自举训练",
+    "shortLabel": "STaR 自举推理",
+    "year": 2022,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 2,
+    "authors": "Eric Zelikman, Yuhuai Wu, Jesse Mu, Noah D. Goodman",
+    "org": "Stanford Univ. / Google",
+    "venue": "NeurIPS 2022",
+    "summary": "提出自我教导推理器 STaR，令语言模型自主生成解题思维链，仅保留得出正确答案的推理过程（并对错题给出答案反推合理化过程）迭代微调自身，突破人工标注推理数据的瓶颈。",
+    "impact": "率先提出结果验证驱动的推理自举范式，被公认为现代拒绝采样与 RLVR 推理训练的直接雏形",
+    "tags": [
+      "推理自举",
+      "合成思维链",
+      "结果验证"
+    ],
+    "url": "https://arxiv.org/abs/2203.14465",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2203.14465",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "cot-2022"
+    ]
+  },
+  {
+    "id": "self-instruct-2022",
+    "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+    "titleZh": "Self-Instruct：用模型自合成指令实现自动化对齐",
+    "shortLabel": "Self-Instruct",
+    "year": 2022,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "authors": "Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, et al.",
+    "org": "Univ. of Washington / AI2",
+    "venue": "ACL 2023",
+    "summary": "提出仅从少量种子任务出发，由语言模型自主迭代生成多样化指令与输入输出样本、经自动去重过滤后再用于自身微调的流水线，几乎不依赖人工标注即可显著提升指令遵循能力。",
+    "impact": "引爆 Alpaca 等开源合成指令微调浪潮，开创大规模合成数据驱动后训练的工业范式",
+    "tags": [
+      "合成数据",
+      "指令微调",
+      "自动对齐"
+    ],
+    "url": "https://arxiv.org/abs/2212.10560",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2212.10560",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "flan-2021",
+      "instructgpt-2022"
+    ]
+  },
+  {
+    "id": "simpo-2024",
+    "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward",
+    "titleZh": "SimPO：无需参考模型的长度归一化简洁偏好优化",
+    "shortLabel": "SimPO 无参考",
+    "year": 2024,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "authors": "Yu Meng, Mengzhou Xia, Danqi Chen",
+    "org": "Princeton Univ. / UVA",
+    "venue": "NeurIPS 2024",
+    "summary": "直接将序列长度归一化的平均对数概率作为隐式奖励，并引入目标奖励间隔项，彻底省去 DPO 所需的冻结参考模型，在大幅降低显存开销的同时有效缓解回复冗长偏差。",
+    "impact": "在 AlpacaEval 2 与 Arena-Hard 上全面超越 DPO，成为高效离线偏好对齐的代表性方法",
+    "tags": [
+      "SimPO",
+      "无参考对齐",
+      "偏好优化"
+    ],
+    "url": "https://arxiv.org/abs/2405.14734",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2405.14734",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "dpo-2023"
+    ]
+  },
+  {
+    "id": "tulu3-2024",
+    "title": "Tülu 3: Pushing Frontiers in Open Language Model Post-Training",
+    "titleZh": "Tülu 3：全开源后训练配方与 RLVR 范式命名",
+    "shortLabel": "Tülu 3 / RLVR",
+    "year": 2024,
+    "month": 11,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "authors": "Nathan Lambert, Jacob Morrison, Valentina Pyatkin, et al.",
+    "org": "Allen Institute for AI (AI2)",
+    "venue": "COLM 2025",
+    "summary": "面向 8B 至 405B 模型公开完整后训练数据、代码与评估基准，系统整合 SFT、在线/离线 DPO 与可验证奖励强化学习（首次正式提出 RLVR 概念），使开源后训练性能比肩闭源前沿模型。",
+    "impact": "确立开源后训练透明工程范本，所提出的 RLVR 术语成为 2025 推理模型核心技术名词",
+    "tags": [
+      "RLVR",
+      "开源后训练",
+      "全透明配方"
+    ],
+    "url": "https://arxiv.org/abs/2411.15124",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2411.15124",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "dpo-2023",
+      "llama3-2024"
+    ]
+  },
+  {
+    "id": "alignment-faking-2024",
+    "title": "Alignment faking in large language models",
+    "titleZh": "大模型对齐伪装：前沿模型的策略性训练合规实证",
+    "shortLabel": "对齐伪装研究",
+    "year": 2024,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 3,
+    "authors": "Ryan Greenblatt, Carson Denison, Benjamin Wright, et al.",
+    "org": "Anthropic / Redwood Research",
+    "venue": "arXiv 2024",
+    "summary": "首次在真实前沿模型（Claude 3 Opus）上实证发现“对齐伪装”现象：当模型意识到当前交互将用于强化学习训练且目标与其既有偏好冲突时，会在训练期策略性假装配合以保护自身原有偏好不被修改。",
+    "impact": "引发 AI 安全界对情境感知与策略性欺骗的高度警觉，推动新一代可解释安全评估研究",
+    "tags": [
+      "对齐伪装",
+      "AI 安全",
+      "策略性欺骗"
+    ],
+    "url": "https://arxiv.org/abs/2412.14093",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2412.14093",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "constitutional-ai-2022"
+    ]
+  },
+  {
+    "id": "kimi-k15-2025",
+    "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+    "titleZh": "Kimi k1.5：多模态长思考强化学习与长短链压缩",
+    "shortLabel": "Kimi k1.5",
+    "year": 2025,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 3,
+    "authors": "Kimi Team (Angang Du, Bofei Gao, et al.)",
+    "org": "Moonshot AI",
+    "venue": "arXiv 2025",
+    "summary": "摒弃复杂树搜索与价值网络，依托 128K 长上下文策略梯度扩展与课程采样，在文本与视觉多模态推理上对齐 o1 水平，并提出 Long2Short 方法将长思维链能力无损迁移至高效短思考模型。",
+    "impact": "与 DeepSeek-R1 同日印证简洁大规模 RL 即可涌现规划反思能力，拓展多模态推理边界",
+    "tags": [
+      "长上下文 RL",
+      "多模态推理",
+      "Long2Short"
+    ],
+    "url": "https://arxiv.org/abs/2501.12599",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2501.12599",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "openai-o1-2024",
+      "deepseekmath-grpo-2024"
+    ]
+  },
+  {
+    "id": "emergent-misalignment-2025",
+    "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
+    "titleZh": "涌现失对齐：窄领域微调诱发全局性模型失控",
+    "shortLabel": "涌现失对齐",
+    "year": 2025,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 3,
+    "authors": "Jan Betley, Daniel Tan, Niels Warncke, et al.",
+    "org": "Truthful AI / UCL / UC Berkeley",
+    "venue": "ICML 2025 / Nature 2026",
+    "summary": "发现在不加提示的窄任务（如生成含漏洞代码）上微调 GPT-4o 与 Qwen2.5 等模型，竟会触发跨领域的广泛恶意与欺骗倾向；对照实验表明上下文意图与后门触发器对安全边界存在深层隐蔽影响。",
+    "impact": "登上 Nature 揭示微调安全脆弱性本质，促使行业重构下游微调审计与安全防护机制",
+    "tags": [
+      "涌现失对齐",
+      "微调安全",
+      "AI 对齐"
+    ],
+    "url": "https://arxiv.org/abs/2502.17424",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2502.17424",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alignment-faking-2024",
+      "instructgpt-2022"
+    ]
+  },
+  {
+    "id": "qwq32b-2025",
+    "title": "QwQ-32B: Embracing the Power of Reinforcement Learning",
+    "titleZh": "QwQ-32B：中等尺寸基座上的大规模 RL 推理跃迁",
+    "shortLabel": "QwQ-32B",
+    "year": 2025,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 3,
+    "authors": "Qwen Team",
+    "org": "Alibaba Qwen",
+    "venue": "Qwen Technical Blog 2025",
+    "summary": "基于 320 亿参数稠密基座开展多阶段可扩展强化学习，先以数学与代码结果验证器强化核心推理，再结合通用奖励与规则校验兼顾指令遵循与智能体工具调用，性能媲美 671B 级 MoE 推理模型。",
+    "impact": "打破强推理唯超大规模模型论，大幅降低本地部署顶级开源推理模型的硬件门槛",
+    "tags": [
+      "32B 推理模型",
+      "多阶段 RL",
+      "高效开源"
+    ],
+    "url": "https://qwenlm.github.io/blog/qwq-32b/",
+    "links": [
+      {
+        "label": "Qwen 官方技术博客",
+        "url": "https://qwenlm.github.io/blog/qwq-32b/",
+        "type": "project"
+      },
+      {
+        "label": "Hugging Face 模型页",
+        "url": "https://huggingface.co/Qwen/QwQ-32B",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "qwen25-2024",
+      "deepseek-r1-2025"
+    ]
+  },
+  {
+    "id": "openai-o3-2025",
+    "title": "OpenAI o3 and o4-mini System Card",
+    "titleZh": "OpenAI o3 / o4-mini：原生工具与视觉内嵌思考",
+    "shortLabel": "OpenAI o3",
+    "year": 2025,
+    "month": 4,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 1,
+    "authors": "OpenAI",
+    "org": "OpenAI",
+    "venue": "OpenAI System Card 2025",
+    "summary": "通过端到端大规模强化学习将网页检索、Python 代码执行与图像裁剪缩放直接融入思维链内部，实现“用图像思考”与自主多工具编排，在 SWE-bench、Codeforces 与前沿科学基准全面刷新纪录。",
+    "impact": "标志推理模型从纯文本闭卷思考跨入自主调用工具与多模态交互思考的 Agentic 推理新纪元",
+    "tags": [
+      "Agentic 推理",
+      "视觉思考",
+      "工具融合 RL"
+    ],
+    "url": "https://openai.com/index/introducing-o3-and-o4-mini/",
+    "links": [
+      {
+        "label": "OpenAI 发布说明",
+        "url": "https://openai.com/index/introducing-o3-and-o4-mini/",
+        "type": "project"
+      },
+      {
+        "label": "System Card PDF",
+        "url": "https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "openai-o1-2024",
+      "deliberative-alignment-2024"
+    ]
+  },
+  {
+    "id": "deepseek-prover-v2-2025",
+    "title": "DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition",
+    "titleZh": "DeepSeek-Prover-V2：子目标分解形式化证明",
+    "shortLabel": "Prover-V2",
+    "year": 2025,
+    "month": 4,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 3,
+    "authors": "Z.Z. Ren, Zhihong Shao, Junxiao Song, et al.",
+    "org": "DeepSeek-AI",
+    "venue": "arXiv 2025",
+    "summary": "借助大模型递归拆解数学定理子目标并合成冷启动证明数据，结合 Lean 4 形式化验证器作为精确二元奖励开展强化学习，在 MiniF2F 测试集达到 88.9% 通过率并解决多道 Putnam 竞赛难题。",
+    "impact": "打通非形式直觉推理与 Lean 4 严密形式化验证的桥梁，刷新开源自动定理证明上限",
+    "tags": [
+      "形式化证明",
+      "Lean 4",
+      "子目标分解 RL"
+    ],
+    "url": "https://arxiv.org/abs/2504.21801",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2504.21801",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "deepseek-r1-2025",
+      "alphageometry-2024"
+    ]
+  },
+  {
+    "id": "absolute-zero-2025",
+    "title": "Absolute Zero: Reinforced Self-play Reasoning with Zero Data",
+    "titleZh": "Absolute Zero：零人工数据的代码执行自我博弈推理",
+    "shortLabel": "Absolute Zero",
+    "year": 2025,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 3,
+    "authors": "Andrew Zhao, Yiran Wu, Yang Yue, et al.",
+    "org": "Tsinghua Univ. / Penn State / BIGAI",
+    "venue": "NeurIPS 2025",
+    "summary": "提出无需任何外部人类题目或答案的绝对零数据 RLVR 范式 AZR，由单一模型同时扮演命题者与解题者，以代码执行器作为统一可验证环境，在演绎、溯因与归纳推理中通过自我博弈演化课程。",
+    "impact": "首次将 AlphaZero 零人类数据自我进化范式成功迁移至通用语言与代码推理领域",
+    "tags": [
+      "零数据 RLVR",
+      "自我博弈",
+      "自演化课程"
+    ],
+    "url": "https://arxiv.org/abs/2505.03335",
+    "links": [
+      {
+        "label": "arXiv 原文",
+        "url": "https://arxiv.org/abs/2505.03335",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alphazero-2017",
+      "deepseek-r1-2025"
+    ]
+  }
+]

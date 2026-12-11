@@ -1,0 +1,73 @@
+name: Build & Deploy Research Atlas
+
+# 触发时机（对应现代开发流程的 Step 04 & Step 05）：
+# 1. 推送到 main 分支：自动校验 + 自动部署上线
+# 2. 提交 Pull Request：仅跑自动校验（不部署），防止坏数据合入主干
+# 3. 手动点击 GitHub Actions 页面的 "Run workflow" 按钮触发
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+# 允许工作流部署到 GitHub Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# 同一时间只保留最新一次部署，避免并发覆盖
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Validate & Build Static Bundle
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup Node.js (JS syntax check)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check JavaScript syntax
+        run: node --check src/app.js
+
+      - name: Build strict standalone HTML & dist/ bundle
+        run: python3 build.py --strict --dist dist
+
+      - name: Verify dataset integrity
+        run: python3 verify_data.py
+
+      - name: Setup GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+
+      - name: Upload deploy artifact (dist/)
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "./dist"
+
+  deploy:
+    name: Deploy to GitHub Pages
+    if: github.event_name != 'pull_request'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

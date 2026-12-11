@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+          <rect x="12" y="12" width="232" height="232" rx="54" fill="#F4F5F7" stroke="#E2E5EC" stroke-width="4"/>
+          <!-- 3 Flat Commercial Brand Blocks (Charcoal, Cobalt, Terracotta) -->
+          <rect x="54" y="62" width="66" height="66" rx="18" fill="#17191E"/>
+          <rect x="132" y="62" width="70" height="66" rx="33" fill="#2563EB"/>
+          <rect x="54" y="140" width="96" height="54" rx="18" fill="#D95D39"/>
+          <circle cx="179" cy="167" r="25" fill="#0F766E"/>
+        </svg>
