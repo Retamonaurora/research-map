@@ -1,35 +1,171 @@
-# 前沿科研演进图谱（2012–2026） / Research Atlas
+<div align="center">
+  <img src="assets/logos/logo-1.svg" alt="Research Atlas Logo" width="84" height="84" />
+  <h1>前沿科研演进图谱 · Research Atlas (2012–2026)</h1>
+  <p><strong>零运行时依赖 · 一屏 100vh 高密度毛玻璃 · 可离线 PWA 的前沿科研演化地图</strong></p>
+  <p>
+    <a href="https://retamonaurora.github.io/research-map/">
+      <img src="https://img.shields.io/badge/Live_Demo-在线访问-1D4ED8?style=for-the-badge" alt="Live Demo" />
+    </a>
+    <a href="https://github.com/Retamonaurora/research-map/actions/workflows/deploy.yml">
+      <img src="https://img.shields.io/github/actions/workflow/status/Retamonaurora/research-map/deploy.yml?branch=main&style=for-the-badge&label=CI%2FCD" alt="CI/CD Status" />
+    </a>
+    <img src="https://img.shields.io/badge/Papers-471_Verified-0F766E?style=for-the-badge" alt="471 Papers" />
+    <img src="https://img.shields.io/badge/Lineage-815_Edges-6D28D9?style=for-the-badge" alt="815 Lineage Edges" />
+    <a href="./LICENSE">
+      <img src="https://img.shields.io/badge/License-MIT-334155?style=for-the-badge" alt="MIT License" />
+    </a>
+  </p>
+  <p>
+    <strong>简体中文</strong> · <a href="./README.en.md">English</a> · <a href="https://retamonaurora.github.io/research-map/">🌐 在线体验</a> · <a href="./CONTRIBUTING.md">🤝 参与贡献</a> · <a href="./SCHEMA.md">📐 数据规范</a>
+  </p>
+</div>
 
-零依赖离线单文件 HTML 交互式科研演化图谱：**深空极光毛玻璃（默认）+ 浅色液态毛玻璃（一键切换）**，一屏 `100vh` 零上下滚动高密度呈现 **380 篇**经联网核验的里程碑论文与 **610 条**血缘演进脉络（含 Best Paper、时间检验奖与诺奖等权威成果）。
+---
 
-## 三大板块 · 14 个核心领域
+## 界面预览
 
-1. **基础模型与系统（128 篇）**：LLM 架构与扩展 · 对齐、推理与强化学习 · AI 智能体与自主系统 · AI Infra 与高效系统
-2. **视觉、3D 与具身（130 篇）**：2D 视觉与统一多模态 · 生成模型、视频与世界模型 · 3D 视觉、空间重建与 SLAM（COLMAP / ORB-SLAM / NeRF / Instant-NGP / 3DGS / DUSt3R / VGGT 等） · 具身智能与机器人（含 π0 / π0.5 / π*0.6 / π0.7 等）
-3. **前沿科学（122 篇）**：AI for Science · 生命科学与生物医药 · 量子计算与量子信息 · 可控核聚变与新能源 · 前沿新材料与凝聚态 · 脑机接口与神经工程
+> **深空极光毛玻璃（默认）** — 一屏 `100vh` 零上下滚动，渐进式“智能爆发”非线性时间轴，悬停即显完整上下游技术血缘。
 
-## 目录结构（`D:\AAA_Programs\research-map`）
+![Research Atlas — Dark Aurora Glass](./docs/screenshots/atlas-dark.png)
+
+<details>
+<summary><strong>点击查看更多界面：专题阅读主线 & 浅色液态毛玻璃主题</strong></summary>
+
+#### 专题阅读主线（`1 → N` 序号徽标 + 金色演进箭头 + 底部步进器）
+![Research Atlas — Reading Path](./docs/screenshots/atlas-reading-path.png)
+
+#### 浅色液态毛玻璃（一键切换）
+![Research Atlas — Light Liquid Glass](./docs/screenshots/atlas-light.png)
+
+</details>
+
+---
+
+## 核心特性
+
+- **471 篇经联网核验的里程碑论文（2012–2026.12）**：含 **104 篇 2026 全年前沿工作**、**815 条 DAG 技术血缘连线**（其中 136 条跨领域桥接），覆盖 Best Paper、Test-of-Time 时间检验奖与诺贝尔奖级成果。
+- **三大板块 · 14 核心领域 · 28 子方向**：
+  - **基础模型与系统（160 篇）**：LLM 架构与扩展 · 对齐、推理与强化学习 · AI 智能体与自主系统 · AI Infra 与高效系统
+  - **视觉、3D 与具身（162 篇）**：2D 视觉与统一多模态 · 生成模型、视频与世界模型 · 3D 视觉、空间重建与 SLAM（COLMAP / ORB-SLAM / NeRF / 3DGS / VGGT 等） · 具身智能与机器人（π0 / π0.5 / π*0.6 / π0.7 等）
+  - **前沿科学（149 篇）**：AI for Science · 生命科学与生物医药 · 量子计算与量子信息 · 可控核聚变与新能源 · 前沿新材料与凝聚态 · 脑机接口与神经工程
+- **一屏 `100vh` 零卡顿毛玻璃画布**：Canvas 精确测宽排布实现 0 截断 / 0 重叠；`requestAnimationFrame` + GPU `translate3d` 悬停渲染（平均 `0.01ms`），无巨型模糊层与重排卡顿。
+- **渐进式非线性时间标尺 & 年份快聚**：近年高密度区自动拉伸，**点击标尺上的任意年份**（如 `2026`）可全宽展开聚焦并展示季度/月度刻度。
+- **8 条精选学习主线（Reading Paths）**：自带 `1→N` 编号、金色顺序连线、阅读进度条与键盘 `← / →` 步进学习，并支持跨板块血缘一键跳转。
+- **效率工具全家桶**：
+  - 全局 `Ctrl+K` / `/` 跨板块瞬时搜索，支持上下键直接跳转；详情抽屉内点击机构/顶会即可一键过滤；
+  - 一键复制 **BibTeX** 引用与 **Markdown 笔记卡片**；
+  - 零依赖离线导出 **2× Retina 高清 PNG** 图谱海报；
+  - 本地离线研读笔记、已读/星标持久化与 JSON 备份导入导出。
+- **零外部依赖 · 离线可用 PWA**：编译为单文件 `index.html`（~706 KB），支持浏览器“安装到桌面”、断网离线访问，也可双击本地直接打开。
+
+---
+
+## 架构与自动化部署流水线
+
+整个项目采用 **“声明式 JSON 数据源 + Python 零依赖编译器 + 原生前端引擎 + GitHub Actions 自动发布”** 的极简现代静态架构：
+
+```mermaid
+flowchart LR
+    A["data/*.json<br/>471 篇论文 + taxonomy"] --> B["python3 build.py --strict --dist dist"]
+    C["src/<br/>template.html · styles.css · app.js"] --> B
+    D["add_arxiv.py<br/>arXiv API / Zotero 导入"] -.-> A
+    B --> E["verify_data.py<br/>Schema & DAG 校验"]
+    E --> F["dist/<br/>index.html + PWA + 哈希 sw.js"]
+    F --> G["GitHub Actions CI/CD"]
+    G --> H["GitHub Pages / Cloudflare Pages / Vercel"]
+```
+
+---
+
+## 快速开始
+
+### 1. 在线使用（推荐）
+直接访问 **[https://retamonaurora.github.io/research-map/](https://retamonaurora.github.io/research-map/)**，在 Chrome / Edge 地址栏右侧点击 **「安装应用」** 即可作为独立桌面 App 使用（自动联网更新，断网可离线浏览）。
+
+### 2. 本地克隆与编译
+仅需 **Python 3.10+**（无需安装任何第三方 pip/npm 依赖）：
+
+```bash
+git clone https://github.com/Retamonaurora/research-map.git
+cd research-map
+
+# 严格校验数据并编译单文件 index.html + 部署目录 dist/
+python3 build.py --strict --dist dist
+
+# 运行完整 Schema 与血缘 DAG 校验（加 --links 可同时校验外链可访问性）
+python3 verify_data.py
+```
+
+编译后直接双击 `index.html`，或在 `dist/` 启动任意静态服务即可预览：
+```bash
+python3 -m http.server 8080 --directory dist
+```
+
+### 3. 一键收录新论文（arXiv / Zotero）
+使用内置的 [add_arxiv.py](./add_arxiv.py) 自动拉取元数据、写入数据文件并重新编译：
+
+```bash
+# 从 arXiv ID 或 URL 收录单篇论文
+python3 add_arxiv.py 2412.19437
+
+# 从 Zotero 导出的 CSL-JSON 批量导入
+python3 add_arxiv.py --zotero my-library.json
+```
+
+### 4. 部署你自己的版本（Fork 一键上线）
+- **GitHub Pages**：Fork 本仓库 → 进入 **Settings → Pages → Source 选择 GitHub Actions** → 推送 `main` 或手动触发 workflow，约 25 秒自动上线 HTTPS。
+- **Cloudflare Pages / Vercel**：直接导入你的 Git 仓库，构建命令填 `python3 build.py --strict --dist dist`，输出目录填 `dist`（已内置 [vercel.json](./vercel.json) 与 `_headers`）。
+
+---
+
+## 快捷键一览
+
+| 快捷键 / 手势 | 功能说明 |
+| :--- | :--- |
+| `Ctrl + K` 或 `/` | 唤起全局跨板块搜索（`↑ / ↓` 选择，`Enter` 跨板块跳转） |
+| `0` / 双击空白泳道 | 重置时间轴缩放为 `100%` 一屏全览 |
+| `+` / `-` 或 `Ctrl + 滚轮` | 缩放时间轴（放大至 `>100%` 后支持鼠标按住拖拽平移） |
+| `点击时间标尺年份` | 快速聚焦展开该年份区间（含月度/季度精细刻度） |
+| `双击左侧领域名称` | 独占全屏展开该单一领域，深度浏览论文细节 |
+| `←` / `→` | 在激活「阅读路线」时切换上/下一篇主线论文 |
+| `Esc` | 关闭抽屉 / 弹窗 / 退出聚焦或阅读路线 |
+
+---
+
+## 目录结构
 
 ```text
 research-map/
-├── index.html          # 直接双击即可离线使用的单文件毛玻璃图谱
-├── papers-data.json    # 自动合并后的完整 JSON 数据集（380 篇）
-├── build.py            # 校验并编译单文件 index.html 的构建脚本
-├── verify_data.py      # Schema、DAG 时序与外链 HTTP 校验脚本
-├── SCHEMA.md           # 数据结构与 3 板块 / 14 领域 / 28 子方向规范
-├── data/               # 分类体系与模块化论文数据（taxonomy.json + *.json）
-└── src/                # 前端源码（template.html / styles.css / app.js）
+├── .github/
+│   ├── workflows/deploy.yml      # GitHub Actions CI 校验 + GitHub Pages 自动部署
+│   ├── ISSUE_TEMPLATE/           # 论文提名与 Bug 反馈表单模板
+│   └── PULL_REQUEST_TEMPLATE.md  # PR 自检清单
+├── assets/
+│   ├── icons/                    # PWA 192px / 512px / Apple Touch 图标
+│   └── logos/                    # 品牌 Logo SVG / PNG / Windows ICO
+├── data/
+│   ├── taxonomy.json             # 3 板块 / 14 领域 / 28 子方向分类树
+│   └── *.json                    # 按板块与年份拆分的 9 份论文数据（共 471 篇）
+├── docs/screenshots/             # README 高清界面截图
+├── src/
+│   ├── template.html             # 单文件页面骨架与 PWA 注册
+│   ├── styles.css                # 深空极光 & 浅色液态毛玻璃样式系统
+│   └── app.js                    # Canvas 排布引擎、DAG 血缘、阅读路线、搜索与 PNG 导出
+├── add_arxiv.py                  # arXiv Atom API & Zotero CSL-JSON 一键收录工具
+├── build.py                      # 严格校验编译器（输出单文件 index.html + dist/）
+├── verify_data.py                # Schema、时序 DAG 与外链 HTTP 状态检测
+├── manifest.webmanifest          # PWA 应用清单
+├── sw.js                         # Network-First 离线缓存 Service Worker
+├── vercel.json                   # Vercel 零配置构建声明
+├── SCHEMA.md                     # 数据契约与分类 ID 规范
+├── CONTRIBUTING.md               # 贡献与论文提交流程指南
+├── CHANGELOG.md                  # 版本演进记录
+└── LICENSE                       # MIT 开源协议
 ```
 
-## 本地使用与构建（Windows）
+---
 
-- **直接浏览**：双击 `index.html` 即可在浏览器离线打开。
-- **常用交互**：
-  - 顶部一键切换三大板块 Tab、检索（`/`）、按 `L1/L2/L3` 或 `🏆 获奖` 过滤、切换深空暗色/浅色液态毛玻璃；
-  - 鼠标悬停芯片高亮完整上下游演化血缘并弹出毛玻璃预览卡，点击打开右侧详情抽屉（支持跨板块血缘跳转与本地研读笔记）；
-  - **双击左侧领域栏**可独占全屏聚焦展开该领域，按 `Esc` 返回；`Ctrl + 滚轮` 或 `+ / − / 0` 控制横向缩放。
-- **修改数据后重新编译**：
-  ```powershell
-  python build.py --strict
-  python verify_data.py --links
-  ```
+## 参与贡献与开源协议
+
+- 欢迎通过 **[提名新论文 Issue](https://github.com/Retamonaurora/research-map/issues/new?template=add-paper.yml)** 或提交 **Pull Request** 补充你心目中的里程碑论文与血缘脉络，详见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
+- 本项目基于 **[MIT License](./LICENSE)** 开源。

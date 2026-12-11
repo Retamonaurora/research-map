@@ -90,3 +90,9 @@ Each `data/*.json` file (except `taxonomy.json`) MUST be a JSON array of paper o
 - `award` (optional): verified award string (Best Paper / Test of Time / Nobel Prize / Breakthrough Prize, etc.).
 - `url` & `links[].url`: verified `https://` URLs only.
 - `parents`: array of valid earlier paper `id` strings (`(parent.year, parent.month) <= (paper.year, paper.month)`).
+
+## 3. Build & Validation Commands
+
+- **Strict build + deploy bundle**: `python3 build.py --strict --dist dist`
+- **Schema & DAG validation**: `python3 verify_data.py` (append `--links` to probe HTTP reachability)
+- **CLI ingestion**: `python3 add_arxiv.py <arxiv-id-or-url>` or `python3 add_arxiv.py --zotero <csl-json>`

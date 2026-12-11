@@ -1,0 +1,47 @@
+name: 提名新论文 / Nominate a Paper
+description: 推荐一篇值得收录进《前沿科研演进图谱》的里程碑论文或重大突破
+title: "[Paper] "
+labels: ["paper-nomination", "data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐！请确保论文信息真实可核验，优先推荐奠基性工作、Best Paper / Test of Time 获奖论文或领域拐点工作。
+  - type: input
+    id: title
+    attributes:
+      label: 论文英文原标题 (Title)
+      placeholder: "e.g., Attention Is All You Need"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 论文官方链接 (arXiv / DOI / Proceedings / Blog)
+      placeholder: "https://arxiv.org/abs/..."
+    validations:
+      required: true
+  - type: input
+    id: date_venue
+    attributes:
+      label: 发表年月与会议/期刊 (Year-Month & Venue)
+      placeholder: "e.g., 2026-03 · CVPR 2026 (Best Paper)"
+    validations:
+      required: true
+  - type: dropdown
+    id: pillar
+    attributes:
+      label: 所属板块 (Pillar)
+      options:
+        - foundation (基础模型与系统)
+        - visual-embodied (视觉、3D 与具身)
+        - science (前沿科学)
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 收录理由与上下游血缘关系 (Impact & Lineage)
+      placeholder: "简述核心突破点，以及它继承了图谱中哪篇前置论文（parents）……"
+    validations:
+      required: true

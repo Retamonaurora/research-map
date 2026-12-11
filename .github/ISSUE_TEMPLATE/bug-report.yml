@@ -1,0 +1,29 @@
+name: 问题反馈 / Bug Report
+description: 反馈界面显示异常、血缘连线错误、断链或构建脚本问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述 (What happened?)
+      placeholder: "清晰描述你遇到的问题，以及期望看到的表现……"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 (Steps to reproduce)
+      placeholder: |
+        1. 打开 https://retamonaurora.github.io/research-map/
+        2. 切换到 ... 板块 / 点击 ...
+        3. 观察到 ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 环境信息 (Browser / OS / Resolution)
+      placeholder: "e.g., Chrome 131 · Windows 11 · 1920x1080"
+    validations:
+      required: false
