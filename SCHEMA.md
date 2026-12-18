@@ -6,7 +6,7 @@ Use ONLY the exact IDs below for `pillar`, `domain`, and `track`.
 
 ### Pillar `foundation` — 基础模型与系统 (`Foundation Models & Systems`)
 - Domain `llm` — LLM 架构与扩展 (`LLM Architecture & Scaling`)
-  - Track `llm-arch` — 架构、MoE 与长上下文
+  - Track `llm-arch` — 架构、MoE、长上下文与 LLM-JEPA
   - Track `llm-scaling` — 预训练、基础模型与扩展定律
 - Domain `reasoning` — 对齐、推理与强化学习 (`Alignment, Reasoning & RL`)
   - Track `rl-align` — 指令微调、对齐与安全
@@ -19,18 +19,18 @@ Use ONLY the exact IDs below for `pillar`, `domain`, and `track`.
   - Track `infra-serve` — 推理引擎、参数微调与模型压缩
 
 ### Pillar `visual-embodied` — 视觉、3D 与具身 (`Vision, 3D & Embodied AI`)
-- Domain `vision-vlm` — 2D 视觉与统一多模态 (`2D Vision & Unified VLMs`)
-  - Track `cv-core` — 视觉骨干、检测分割与自监督
-  - Track `mm-vlm` — 图文对齐与统一多模态模型
-- Domain `gen-world` — 生成模型、视频与世界模型 (`Generative, Video & World Models`)
+- Domain `vision-vlm` — 视觉、VLM 与 VL-JEPA (`Vision, VLMs & VL-JEPA`)
+  - Track `cv-core` — 视觉骨干、自监督与 I/LeJEPA
+  - Track `mm-vlm` — VLM、VL-JEPA 与统一多模态
+- Domain `gen-world` — 生成、视频与 JEPA 世界模型 (`Generative, Video & JEPA World Models`)
   - Track `gen-img` — 变分、对抗、扩散与流匹配
-  - Track `gen-world` — 视频生成与交互世界模型
+  - Track `gen-world` — 视频世界模型与 JEPA 潜空间
 - Domain `3d-spatial` — 3D 视觉、空间重建与 SLAM (`3D Vision, Neural Rendering & SLAM`)
   - Track `3d-recon` — SfM、神经渲染与高斯泼溅
   - Track `3d-slam` — SLAM、点云几何与前馈 3D
-- Domain `embodied` — 具身智能与机器人 (`Embodied AI & Robotics`)
-  - Track `emb-vla` — 视觉-语言-动作大模型 (VLA)
-  - Track `emb-ctrl` — 灵巧操作、策略学习与通用人形
+- Domain `embodied` — 具身智能、VLA 与 RUA 代理 (`Embodied AI, VLA & Robot-Use Agents`)
+  - Track `emb-vla` — VLA、RUA 机器人代理与 WAM
+  - Track `emb-ctrl` — 灵巧操作、JEPA 规划与通用人形
 
 ### Pillar `science` — 前沿科学 (`AI4Sci & Frontier Science`)
 - Domain `ai4sci` — AI for Science（科学智能） (`AI for Science`)

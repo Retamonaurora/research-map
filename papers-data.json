@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "前沿科研演进图谱 (2012–2026)",
-    "builtAt": "2026-12-11T13:05:16Z",
+    "builtAt": "2026-12-18T13:43:02Z",
     "mode": "production",
-    "paperCount": 471,
+    "paperCount": 492,
     "sources": [
       "base_papers.json",
       "exp_tab1_llm_reasoning.json",
@@ -11,6 +11,7 @@
       "exp_tab2_vision_gen.json",
       "exp_tab2_3d_embodied.json",
       "exp_tab3_science.json",
+      "exp_2026_jepa_rua_vlm.json",
       "exp_2026_tab1.json",
       "exp_2026_tab2.json",
       "exp_2026_tab3.json"
@@ -35,8 +36,8 @@
             "tracks": [
               {
                 "id": "llm-arch",
-                "name": "架构、MoE 与长上下文",
-                "nameEn": "Architecture, MoE & Long Context"
+                "name": "架构、MoE、长上下文与 LLM-JEPA",
+                "nameEn": "Architecture, MoE, Long Context & LLM-JEPA"
               },
               {
                 "id": "llm-scaling",
@@ -114,27 +115,27 @@
         "domains": [
           {
             "id": "vision-vlm",
-            "name": "2D 视觉与统一多模态",
-            "nameEn": "2D Vision & Unified VLMs",
+            "name": "视觉、VLM 与 VL-JEPA",
+            "nameEn": "Vision, VLMs & VL-JEPA",
             "color": "#D97706",
             "colorDark": "#FBBF24",
             "tracks": [
               {
                 "id": "cv-core",
-                "name": "视觉骨干、检测分割与自监督",
-                "nameEn": "Backbones, Detection, Segmentation & SSL"
+                "name": "视觉骨干、自监督与 I/LeJEPA",
+                "nameEn": "Backbones, SSL & I-JEPA / LeJEPA"
               },
               {
                 "id": "mm-vlm",
-                "name": "图文对齐与统一多模态模型",
-                "nameEn": "Vision-Language & Unified Multimodal"
+                "name": "VLM、VL-JEPA 与统一多模态",
+                "nameEn": "VLM, VL-JEPA & Unified Multimodal"
               }
             ]
           },
           {
             "id": "gen-world",
-            "name": "生成模型、视频与世界模型",
-            "nameEn": "Generative, Video & World Models",
+            "name": "生成、视频与 JEPA 世界模型",
+            "nameEn": "Generative, Video & JEPA World Models",
             "color": "#DB2777",
             "colorDark": "#F472B6",
             "tracks": [
@@ -145,8 +146,8 @@
               },
               {
                 "id": "gen-world",
-                "name": "视频生成与交互世界模型",
-                "nameEn": "Video Generation & World Models"
+                "name": "视频世界模型与 JEPA 潜空间",
+                "nameEn": "Video World Models & JEPA Latent Prediction"
               }
             ]
           },
@@ -171,20 +172,20 @@
           },
           {
             "id": "embodied",
-            "name": "具身智能与机器人",
-            "nameEn": "Embodied AI & Robotics",
+            "name": "具身智能、VLA 与 RUA 代理",
+            "nameEn": "Embodied AI, VLA & Robot-Use Agents",
             "color": "#EA580C",
             "colorDark": "#FB923C",
             "tracks": [
               {
                 "id": "emb-vla",
-                "name": "视觉-语言-动作大模型 (VLA)",
-                "nameEn": "Vision-Language-Action Models"
+                "name": "VLA、RUA 机器人代理与 WAM",
+                "nameEn": "VLA, Robot-Use Agents (RUA) & WAM"
               },
               {
                 "id": "emb-ctrl",
-                "name": "灵巧操作、策略学习与通用人形",
-                "nameEn": "Manipulation, Policy & Humanoids"
+                "name": "灵巧操作、JEPA 规划与通用人形",
+                "nameEn": "Manipulation, JEPA Planning & Humanoids"
               }
             ]
           }
@@ -5521,6 +5522,45 @@
       ]
     },
     {
+      "id": "i-jepa-2023",
+      "title": "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture",
+      "titleZh": "I-JEPA：基于联合嵌入预测架构的图像自监督表征学习",
+      "shortLabel": "I-JEPA",
+      "year": 2023,
+      "month": 1,
+      "pillar": "visual-embodied",
+      "domain": "vision-vlm",
+      "track": "cv-core",
+      "tier": 1,
+      "authors": "Mahmoud Assran, Quentin Duval, Ishan Misra, Piotr Bojanowski, Yann LeCun, et al.",
+      "org": "Meta FAIR",
+      "venue": "CVPR 2023",
+      "summary": "首次将 Yann LeCun 的联合嵌入预测架构（JEPA）落地于视觉预训练：不在像素空间重建掩码区域，而是在抽象语义表征空间由上下文块预测目标块表征，无需手工数据增强即可高效习得强语义视觉特征。",
+      "impact": "开启非生成式潜空间预测（JEPA）路线，成为后续 V-JEPA、VL-JEPA 与潜空间世界模型的共同基石",
+      "tags": [
+        "JEPA",
+        "自监督学习",
+        "潜空间预测"
+      ],
+      "url": "https://arxiv.org/abs/2301.08243",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2301.08243",
+          "type": "paper"
+        },
+        {
+          "label": "GitHub 代码",
+          "url": "https://github.com/facebookresearch/ijepa",
+          "type": "code"
+        }
+      ],
+      "parents": [
+        "vit-2020",
+        "mae-2021"
+      ]
+    },
+    {
       "id": "east-super-imode-2023",
       "title": "Realization of thousand-second improved confinement plasma with Super I-mode in Tokamak EAST",
       "titleZh": "EAST 托卡马克实现千秒级超级 I 模稳态高约束运行",
@@ -8416,6 +8456,44 @@
       ]
     },
     {
+      "id": "v-jepa-2024",
+      "title": "Revisiting Feature Prediction for Learning Visual Representations from Video",
+      "titleZh": "V-JEPA：面向视频表征学习的潜空间特征预测架构",
+      "shortLabel": "V-JEPA",
+      "year": 2024,
+      "month": 2,
+      "pillar": "visual-embodied",
+      "domain": "gen-world",
+      "track": "gen-world",
+      "tier": 2,
+      "authors": "Adrien Bardes, Quentin Garrido, Jean Ponce, Xinlei Chen, Yann LeCun, et al.",
+      "org": "Meta FAIR",
+      "venue": "arXiv 2024",
+      "summary": "将 JEPA 特征预测范式从静态图像扩展至视频时空域，通过大比例时空块掩码与潜空间目标预测，避开像素级视频生成对高频噪声的算力浪费，在动作识别与外观理解任务上展现优异迁移能力。",
+      "impact": "证明非像素重建的视频潜空间预测可高效习得物理动态与运动表征，直接奠基 V-JEPA 2 系列",
+      "tags": [
+        "JEPA",
+        "视频自监督",
+        "世界模型"
+      ],
+      "url": "https://arxiv.org/abs/2404.08471",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2404.08471",
+          "type": "paper"
+        },
+        {
+          "label": "GitHub 代码",
+          "url": "https://github.com/facebookresearch/jepa",
+          "type": "code"
+        }
+      ],
+      "parents": [
+        "i-jepa-2023"
+      ]
+    },
+    {
       "id": "altermagnetism-2024",
       "title": "Altermagnetic lifting of Kramers spin degeneracy",
       "titleZh": "交错磁性（Altermagnetism）第三类基础磁相的直接实验证实",
@@ -10167,6 +10245,40 @@
       ]
     },
     {
+      "id": "dino-wm-2024",
+      "title": "DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning",
+      "titleZh": "DINO-WM：基于预训练视觉特征潜空间的零样本物理规划世界模型",
+      "shortLabel": "DINO-WM",
+      "year": 2024,
+      "month": 11,
+      "pillar": "visual-embodied",
+      "domain": "gen-world",
+      "track": "gen-world",
+      "tier": 2,
+      "authors": "Gaoyue Zhou, Hengkai Pan, Yann LeCun, Lerrel Pinto",
+      "org": "NYU / Meta FAIR",
+      "venue": "ICLR 2025",
+      "summary": "直接在冻结的 DINOv2 空间分块特征上训练动作条件潜空间动力学模型，彻底绕开像素重建解码器；推理时通过交叉熵方法（CEM）在潜空间优化动作序列，实现跨任务零样本视觉目标规划。",
+      "impact": "确立“预训练视觉表征 + 潜空间动力学 + 测试时规划”的轻量机器人世界模型经典范式",
+      "tags": [
+        "世界模型",
+        "JEPA",
+        "零样本规划"
+      ],
+      "url": "https://arxiv.org/abs/2411.04983",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2411.04983",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "dinov2-2023",
+        "i-jepa-2023"
+      ]
+    },
+    {
       "id": "tulu3-2024",
       "title": "Tülu 3: Pushing Frontiers in Open Language Model Post-Training",
       "titleZh": "Tülu 3：全开源后训练配方与 RLVR 范式命名",
@@ -10913,6 +11025,40 @@
       ]
     },
     {
+      "id": "siglip2-2025",
+      "title": "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features",
+      "titleZh": "SigLIP 2：融合自监督与多分辨率的下一代多语言视觉编码底座",
+      "shortLabel": "SigLIP 2",
+      "year": 2025,
+      "month": 2,
+      "pillar": "visual-embodied",
+      "domain": "vision-vlm",
+      "track": "mm-vlm",
+      "tier": 1,
+      "authors": "Michael Tschannen, Alexey Gritsenko, Xiao Wang, Muhammad Ferjad Naeem, et al.",
+      "org": "Google DeepMind",
+      "venue": "arXiv 2025",
+      "summary": "在 Sigmoid 图文对比损失基础上融合描述生成预训练、掩码预测与自蒸馏目标，并引入 NaFlex 可变长宽比与分辨率支持，全面提升语义对齐、空间定位与稠密视觉特征质量。",
+      "impact": "成为 2025–2026 年主流 VLM、VLA 与多模态具身模型广泛采用的新一代开源视觉编码器标配",
+      "tags": [
+        "VLM",
+        "视觉编码器",
+        "多模态对齐"
+      ],
+      "url": "https://arxiv.org/abs/2502.14786",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2502.14786",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "siglip-2023",
+        "dinov2-2023"
+      ]
+    },
+    {
       "id": "deepseek-nsa-2025",
       "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
       "titleZh": "DeepSeek NSA：硬件对齐原生可训练稀疏注意力",
@@ -11644,6 +11790,40 @@
       ]
     },
     {
+      "id": "internvl3-2025",
+      "title": "InternVL3: Exploring Advanced Training and Test-Time Recipes for Open-Source Multimodal Models",
+      "titleZh": "InternVL3：原生多模态预训练与测试时扩展的开源 VLM 里程碑",
+      "shortLabel": "InternVL3",
+      "year": 2025,
+      "month": 4,
+      "pillar": "visual-embodied",
+      "domain": "vision-vlm",
+      "track": "mm-vlm",
+      "tier": 2,
+      "authors": "Jinguo Zhu, Weiyun Wang, Zhe Chen, Zhaoyang Liu, et al.",
+      "org": "Shanghai AI Lab / OpenGVLab",
+      "venue": "arXiv 2025",
+      "summary": "突破传统“先纯文本预训练、再拼接视觉适配器”的范式，采用原生多模态联合预训练并结合可变视觉位置编码（V2PE）与混合偏好优化，大幅提升开源 VLM 的多图理解、GUI 操作与空间推理能力。",
+      "impact": "推动开源 VLM 全面迈向原生多模态预训练与测试时推理缩放",
+      "tags": [
+        "VLM",
+        "原生多模态",
+        "开源基座"
+      ],
+      "url": "https://arxiv.org/abs/2504.10479",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2504.10479",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "llava-2023",
+        "siglip2-2025"
+      ]
+    },
+    {
       "id": "ambient-nickelate-2025",
       "title": "Ambient-pressure superconductivity onset above 40 K in (La,Pr)3Ni2O7 films",
       "titleZh": "外延压应变实现常压下 40 K 以上双层镍氧化物薄膜高温超导",
@@ -12121,6 +12301,45 @@
       ]
     },
     {
+      "id": "vjepa2-2025",
+      "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+      "titleZh": "V-JEPA 2：百万小时视频自监督预测架构赋能零样本机器人规划",
+      "shortLabel": "V-JEPA 2 世界模型",
+      "year": 2025,
+      "month": 6,
+      "pillar": "visual-embodied",
+      "domain": "gen-world",
+      "track": "gen-world",
+      "tier": 1,
+      "authors": "Mido Assran, Adrien Bardes, David Fan, Quentin Garrido, Yann LeCun, Nicolas Ballas, et al.",
+      "org": "Meta FAIR",
+      "venue": "arXiv 2025",
+      "summary": "在超 100 万小时互联网视频上预训练非像素生成的联合嵌入预测架构（JEPA），在抽象表征空间预测物理动态，仅以不足 62 小时无标注机器人视频后训练出 V-JEPA 2-AC，即可在真实机械臂实现零样本目标规划。",
+      "impact": "验证非生成式潜在预测世界模型在真实物理操控中的泛化潜力",
+      "tags": [
+        "JEPA",
+        "潜在空间预测",
+        "零样本规划"
+      ],
+      "url": "https://arxiv.org/abs/2506.09985",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2506.09985",
+          "type": "paper"
+        },
+        {
+          "label": "GitHub 代码",
+          "url": "https://github.com/facebookresearch/vjepa2",
+          "type": "code"
+        }
+      ],
+      "parents": [
+        "v-jepa-2024",
+        "dino-wm-2024"
+      ]
+    },
+    {
       "id": "alphaevolve-2025",
       "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
       "titleZh": "AlphaEvolve：面向科学计算与算法演化的代码智能体",
@@ -12328,45 +12547,6 @@
       ],
       "parents": [
         "tau-bench-2024"
-      ]
-    },
-    {
-      "id": "vjepa2-2025",
-      "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
-      "titleZh": "V-JEPA 2：百万小时视频自监督预测架构赋能零样本机器人规划",
-      "shortLabel": "V-JEPA 2 世界模型",
-      "year": 2025,
-      "month": 6,
-      "pillar": "visual-embodied",
-      "domain": "gen-world",
-      "track": "gen-world",
-      "tier": 3,
-      "authors": "Mido Assran, Adrien Bardes, David Fan, Quentin Garrido, Yann LeCun, Nicolas Ballas, et al.",
-      "org": "Meta FAIR",
-      "venue": "arXiv 2025",
-      "summary": "在超 100 万小时互联网视频上预训练非像素生成的联合嵌入预测架构（JEPA），在抽象表征空间预测物理动态，仅以不足 62 小时无标注机器人视频后训练出 V-JEPA 2-AC，即可在真实机械臂实现零样本目标规划。",
-      "impact": "验证非生成式潜在预测世界模型在真实物理操控中的泛化潜力",
-      "tags": [
-        "JEPA",
-        "潜在空间预测",
-        "零样本规划"
-      ],
-      "url": "https://arxiv.org/abs/2506.09985",
-      "links": [
-        {
-          "label": "arXiv 原文",
-          "url": "https://arxiv.org/abs/2506.09985",
-          "type": "paper"
-        },
-        {
-          "label": "GitHub 代码",
-          "url": "https://github.com/facebookresearch/vjepa2",
-          "type": "code"
-        }
-      ],
-      "parents": [
-        "vit-2020",
-        "genie-2024"
       ]
     },
     {
@@ -12764,6 +12944,40 @@
       ]
     },
     {
+      "id": "llm-jepa-2025",
+      "title": "LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures",
+      "titleZh": "LLM-JEPA：将联合嵌入预测架构引入大语言模型预训练与微调",
+      "shortLabel": "LLM-JEPA",
+      "year": 2025,
+      "month": 9,
+      "pillar": "foundation",
+      "domain": "llm",
+      "track": "llm-arch",
+      "tier": 2,
+      "authors": "Hai Huang, Yann LeCun, Randall Balestriero",
+      "org": "NYU / Brown University / Meta FAIR",
+      "venue": "ICLR 2026",
+      "summary": "在标准自回归 Next-Token Prediction 之外引入 JEPA 抽象嵌入空间预测目标，使大语言模型同时在表层词元与深层语义表征空间学习，在 Llama 与 OpenELM 等族系上显著抑制过拟合并提升泛化精度。",
+      "impact": "ICLR 2026 关键代表作，首次系统验证 JEPA 范式在纯语言大模型中的协同增益",
+      "tags": [
+        "JEPA",
+        "LLM",
+        "ICLR 2026"
+      ],
+      "url": "https://arxiv.org/abs/2509.14252",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2509.14252",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "i-jepa-2023",
+        "llama-2023"
+      ]
+    },
+    {
       "id": "caltech-6100-atoms-2025",
       "title": "A tweezer array with 6,100 highly coherent atomic qubits",
       "titleZh": "加州理工构建 6100 个高相干中性原子光镊量子阵列",
@@ -13050,6 +13264,40 @@
       ]
     },
     {
+      "id": "lejepa-2025",
+      "title": "LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics",
+      "titleZh": "LeJEPA：基于 SIGReg 的理论可证明无启发式自监督学习框架",
+      "shortLabel": "LeJEPA",
+      "year": 2025,
+      "month": 11,
+      "pillar": "visual-embodied",
+      "domain": "vision-vlm",
+      "track": "cv-core",
+      "tier": 1,
+      "authors": "Randall Balestriero, Yann LeCun",
+      "org": "Brown University / NYU / Meta FAIR",
+      "venue": "arXiv 2025",
+      "summary": "从理论上证明 JEPA 最优潜空间应服从各向同性高斯分布，提出 Sketched Isotropic Gaussian Regularization（SIGReg）正则项，彻底摆脱 Stop-Gradient、EMA 动量教师与不对称架构等启发式防坍塌技巧。",
+      "impact": "补齐 JEPA 路线最核心的理论拼图，以线性复杂度解锁无坍塌大规模自监督扩展",
+      "tags": [
+        "JEPA",
+        "SIGReg",
+        "自监督理论"
+      ],
+      "url": "https://arxiv.org/abs/2511.08544",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2511.08544",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "i-jepa-2023",
+        "vjepa2-2025"
+      ]
+    },
+    {
       "id": "pi-star-06-2025",
       "title": "π*0.6: a VLA That Learns From Experience",
       "titleZh": "π*0.6：通过 RECAP 优势条件强化学习从真实部署经验中持续进化的 VLA",
@@ -13285,6 +13533,42 @@
       "parents": [
         "genie2-2024",
         "sora-2024"
+      ]
+    },
+    {
+      "id": "vl-jepa-2025",
+      "title": "VL-JEPA: Joint Embedding Predictive Architecture for Vision-language",
+      "titleZh": "VL-JEPA：非自回归潜空间语义预测的视觉-语言新范式",
+      "shortLabel": "VL-JEPA",
+      "year": 2025,
+      "month": 12,
+      "pillar": "visual-embodied",
+      "domain": "vision-vlm",
+      "track": "mm-vlm",
+      "tier": 1,
+      "authors": "Delong Chen, Mustafa Shukor, Theo Moutakanni, Willy Chung, Yann LeCun, Pascale Fung, et al.",
+      "org": "Meta FAIR / HKUST",
+      "venue": "ICLR 2026",
+      "summary": "打破传统 VLM 逐词自回归解码瓶颈，直接在连续语义嵌入空间预测目标文本表征，仅在需要输出文字时按需调用轻量解码器（选择性解码），以约 50% 可训练参数实现 2.85× 推理提速并刷新多项视频理解与检索指标。",
+      "impact": "ICLR 2026 引发热议的 VLM + JEPA 里程碑，证明“先潜空间思考、后按需解码”的高效多模态路线",
+      "tags": [
+        "VL-JEPA",
+        "VLM",
+        "JEPA",
+        "ICLR 2026"
+      ],
+      "url": "https://arxiv.org/abs/2512.10942",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2512.10942",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "vjepa2-2025",
+        "siglip2-2025",
+        "llm-jepa-2025"
       ]
     },
     {
@@ -14085,6 +14369,40 @@
       ]
     },
     {
+      "id": "vla-jepa-2026",
+      "title": "VLA-JEPA: Enhancing Vision-Language-Action Model with Latent World Model",
+      "titleZh": "VLA-JEPA：以无泄露潜空间世界模型增强视觉-语言-动作策略",
+      "shortLabel": "VLA-JEPA",
+      "year": 2026,
+      "month": 2,
+      "pillar": "visual-embodied",
+      "domain": "embodied",
+      "track": "emb-vla",
+      "tier": 2,
+      "authors": "Jingwen Sun, Wenyao Zhang, Zekun Qi, Shaojie Ren, et al.",
+      "org": "Tsinghua / SJTU / Multi-Inst",
+      "venue": "arXiv 2026",
+      "summary": "针对像素级视频预训练易受外观偏差与相机抖动干扰的问题，将无信息泄露的 JEPA 潜空间状态预测模块深度耦合进 VLA 框架，引导机器人策略聚焦物理因果变化而非无关背景纹理。",
+      "impact": "打通 VLA 策略与 JEPA 潜空间世界模型融合链路，显著提升跨场景操作成功率",
+      "tags": [
+        "VLA",
+        "JEPA",
+        "世界模型"
+      ],
+      "url": "https://arxiv.org/abs/2602.10098",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2602.10098",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "vjepa2-2025",
+        "pi05-2025"
+      ]
+    },
+    {
       "id": "dreamzero-2026",
       "title": "World Action Models are Zero-shot Policies",
       "titleZh": "DreamZero：基于 14B 视频扩散联合预测未来世界与动作的零样本策略",
@@ -14150,6 +14468,41 @@
       "parents": [
         "car-t-leukemia-2014",
         "in-vivo-car-t-2025"
+      ]
+    },
+    {
+      "id": "vjepa21-2026",
+      "title": "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+      "titleZh": "V-JEPA 2.1：稠密预测损失与深层自监督全面解锁视频细粒度表征",
+      "shortLabel": "V-JEPA 2.1",
+      "year": 2026,
+      "month": 3,
+      "pillar": "visual-embodied",
+      "domain": "gen-world",
+      "track": "gen-world",
+      "tier": 1,
+      "authors": "Lorenzo Mur-Labadia, Matthew Muckley, Amir Bar, Mido Assran, et al.",
+      "org": "Meta FAIR",
+      "venue": "arXiv 2026",
+      "summary": "在 V-JEPA 2 基础上引入覆盖可见与掩码块的双重稠密预测损失、跨中间层深层自监督与多模态词元化，显著补强细粒度时空定位、深度估计与物体接触追踪能力，在机器人抓取与操控基准上大幅跃升。",
+      "impact": "2026 年公认的新一代通用视频潜空间骨干，支撑后续多篇 NeurIPS/CoRL 2026 机器人世界模型研究",
+      "tags": [
+        "V-JEPA",
+        "JEPA",
+        "稠密表征",
+        "世界模型"
+      ],
+      "url": "https://arxiv.org/abs/2603.14482",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2603.14482",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "vjepa2-2025",
+        "dinov3-2025"
       ]
     },
     {
@@ -15087,6 +15440,42 @@
       ]
     },
     {
+      "id": "recon-vs-sem-wm-2026",
+      "title": "Reconstruction or Semantics? What Makes a Latent Space Useful for Robotic World Models",
+      "titleZh": "重建还是语义？系统揭示机器人世界模型的最优潜空间本质",
+      "shortLabel": "语义潜空间WM",
+      "year": 2026,
+      "month": 5,
+      "pillar": "visual-embodied",
+      "domain": "gen-world",
+      "track": "gen-world",
+      "tier": 2,
+      "authors": "Nilaksh, Saurav Jha, Artem Zholus, Sarath Chandar",
+      "org": "Mila / Polytechnique Montréal",
+      "venue": "NeurIPS 2026",
+      "summary": "系统对比 6 类像素重建编码器（VAE/Cosmos）与语义表征编码器（V-JEPA 2.1、SigLIP 2、Web-DINO）在动作条件机器人世界模型中的表现，证实高画质像素重建并不等价于强控制能力，语义对齐潜空间在长程规划与动作可恢复性上全面胜出。",
+      "impact": "NeurIPS 2026 关键实证研究，为学术界从像素扩散世界模型转向 JEPA/VLM 语义潜空间提供决定性依据",
+      "tags": [
+        "JEPA",
+        "世界模型",
+        "NeurIPS 2026",
+        "VLM"
+      ],
+      "url": "https://arxiv.org/abs/2605.06388",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2605.06388",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "vjepa21-2026",
+        "siglip2-2025",
+        "dino-wm-2024"
+      ]
+    },
+    {
       "id": "robin-scientific-discovery-2026",
       "title": "A multi-agent system for automating scientific discovery",
       "titleZh": "Robin：打通文献检索与实验分析的生物科研多智能体",
@@ -16009,6 +16398,40 @@
       ]
     },
     {
+      "id": "levljepa-2026",
+      "title": "LeVLJEPA: End-to-End Vision-Language Pretraining Without Negatives",
+      "titleZh": "LeVLJEPA：无需负样本对的端到端视觉-语言联合嵌入预训练",
+      "shortLabel": "LeVLJEPA",
+      "year": 2026,
+      "month": 7,
+      "pillar": "visual-embodied",
+      "domain": "vision-vlm",
+      "track": "mm-vlm",
+      "tier": 2,
+      "authors": "Lukas Kuhn, Giuseppe Serra, Randall Balestriero, Florian Buettner",
+      "org": "Goethe Univ. / Brown Univ.",
+      "venue": "arXiv 2026",
+      "summary": "将 LeJEPA 的各向同性高斯正则（SIGReg）拓展至图文端到端预训练，彻底摒弃 CLIP/SigLIP 依赖的大批量负样本对比与动量教师网络，实现无坍塌、计算友好的非对比多模态表征学习。",
+      "impact": "打通理论可证明的无启发式正则与多模态 VLM 预训练，降低视觉-语言基础模型训练门槛",
+      "tags": [
+        "JEPA",
+        "VLM",
+        "无负样本学习"
+      ],
+      "url": "https://arxiv.org/abs/2607.00784",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2607.00784",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "lejepa-2025",
+        "vl-jepa-2025"
+      ]
+    },
+    {
       "id": "local-attention-expressivity-2026",
       "title": "Characterizing the Expressivity of Local Attention in Transformers",
       "titleZh": "局部注意力增强 Transformer 表达能力的逻辑刻画",
@@ -16274,6 +16697,40 @@
       ]
     },
     {
+      "id": "levjepa-2026",
+      "title": "LeVJEPA: Efficient & Scalable Video Pretraining without the Heuristics",
+      "titleZh": "LeVJEPA：免动量教师与启发式技巧的高效视频 JEPA 预训练",
+      "shortLabel": "LeVJEPA",
+      "year": 2026,
+      "month": 8,
+      "pillar": "visual-embodied",
+      "domain": "gen-world",
+      "track": "gen-world",
+      "tier": 2,
+      "authors": "Lukas Kuhn, Lucas Maes, Giuseppe Serra, Quentin Le Lidec, Yann LeCun, Randall Balestriero, et al.",
+      "org": "Brown Univ. / NYU / Meta FAIR",
+      "venue": "arXiv 2026",
+      "summary": "将 LeJEPA 的 SIGReg 正则直接应用于大规模视频自监督预训练，移除 EMA 目标编码器、Stop-Gradient 与受限预测器等传统启发式组件，以显著更低算力追平甚至超越 V-JEPA 2 系列表现。",
+      "impact": "证明极简理论正则化可在大规模视频世界模型预训练中稳定扩展",
+      "tags": [
+        "JEPA",
+        "视频世界模型",
+        "SIGReg"
+      ],
+      "url": "https://arxiv.org/abs/2608.27395",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2608.27395",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "lejepa-2025",
+        "vjepa21-2026"
+      ]
+    },
+    {
       "id": "weathernext-cyclone-2026",
       "title": "Operational tropical cyclone forecasting with AI",
       "titleZh": "WeatherNext：业务级 AI 热带气旋集合预报",
@@ -16305,6 +16762,40 @@
       "parents": [
         "graphcast-2023",
         "gencast-2024"
+      ]
+    },
+    {
+      "id": "jepa-wam-2026",
+      "title": "JEPA-WAM: Learning Vision-Language-Action Policies with Joint-Embedding World Modeling",
+      "titleZh": "JEPA-WAM：融合联合嵌入世界建模的视觉-语言-动作策略",
+      "shortLabel": "JEPA-WAM",
+      "year": 2026,
+      "month": 8,
+      "pillar": "visual-embodied",
+      "domain": "embodied",
+      "track": "emb-vla",
+      "tier": 3,
+      "authors": "Yihan Lin, Jiawei He, Shifeng Bao, Chen Zhao, et al.",
+      "org": "Multi-Institution Robotics",
+      "venue": "arXiv 2026",
+      "summary": "将 JEPA 潜空间状态转移预测与连续机器人动作生成统一在共享预测器中，克服传统视频扩散世界动作模型（WAM）推理过慢的瓶颈，显著增强跨物体、跨背景分布外（OOD）泛化能力。",
+      "impact": "融合 WAM 与 JEPA 两条 2026 具身热点主线，实现兼顾实时性与 OOD 鲁棒性的策略学习",
+      "tags": [
+        "JEPA",
+        "WAM",
+        "VLA"
+      ],
+      "url": "https://arxiv.org/abs/2608.09381",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2608.09381",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "vla-jepa-2026",
+        "dreamzero-2026"
       ]
     },
     {
@@ -16529,6 +17020,41 @@
       ]
     },
     {
+      "id": "ecomem-2026",
+      "title": "ECoMEM: Explicit Concept Memory for Memory-Dependent Robot Control",
+      "titleZh": "ECoMEM：面向长程记忆依赖机器人控制的显式概念记忆架构",
+      "shortLabel": "ECoMEM",
+      "year": 2026,
+      "month": 9,
+      "pillar": "visual-embodied",
+      "domain": "embodied",
+      "track": "emb-vla",
+      "tier": 2,
+      "award": "CoRL 2026 RoboMem Workshop Best Paper",
+      "authors": "Yize Liu, Ke Wang, Mac Schwager, Yiqing Xu, Jiajun Wu",
+      "org": "Stanford University",
+      "venue": "CoRL 2026",
+      "summary": "直击 VLA 策略在关键物体移出视野后即“失忆”的痛点，通过解耦的证据驱动 Writer 维护显式结构化概念记忆库，并由可学习 Reader 按需生成记忆词元注入控制策略，攻克遮挡与跨步记忆操作难题。",
+      "impact": "CoRL 2026 记忆控制代表作，为长程具身任务补齐显式记忆模块",
+      "tags": [
+        "VLA",
+        "具身记忆",
+        "CoRL 2026"
+      ],
+      "url": "https://arxiv.org/abs/2610.00801",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2610.00801",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "pi05-2025",
+        "pi07-2026"
+      ]
+    },
+    {
       "id": "lsrm-2026",
       "title": "LSRM: High-Fidelity Object-Centric Reconstruction via Scaled Context Windows",
       "titleZh": "LSRM：基于长上下文窗口扩展的高保真物体级前馈 3D 重建",
@@ -16599,6 +17125,40 @@
       ]
     },
     {
+      "id": "deepjepa-2026",
+      "title": "DeepJEPA: Scaling World Models from Within",
+      "titleZh": "DeepJEPA：以动态状态转移深度实现世界模型内在测试时扩展",
+      "shortLabel": "DeepJEPA",
+      "year": 2026,
+      "month": 9,
+      "pillar": "visual-embodied",
+      "domain": "gen-world",
+      "track": "gen-world",
+      "tier": 3,
+      "authors": "Zijian Jin, Yunbei Zhang, Yuanzhe Liu, Ming Liu, et al.",
+      "org": "Multi-Institution AI",
+      "venue": "arXiv 2026",
+      "summary": "突破以往世界模型每步推演固定深度的限制，将潜空间状态转移深度作为内在测试时计算扩展维度，在接触发生与物体交互等关键决策瞬间动态分配更多推演深度，大幅提升长程物理规划精度。",
+      "impact": "把 LLM 领域的 Test-Time Compute 思想引入 JEPA 世界模型规划推演",
+      "tags": [
+        "JEPA",
+        "测试时扩展",
+        "世界模型"
+      ],
+      "url": "https://arxiv.org/abs/2610.00368",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2610.00368",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "vjepa21-2026",
+        "dino-wm-2024"
+      ]
+    },
+    {
       "id": "genie4-2026",
       "title": "Genie 4: A new generation of world simulation",
       "titleZh": "Genie 4：原生音画同步的实时可交互通用世界仿真系统",
@@ -16630,6 +17190,41 @@
       "parents": [
         "genie3-2025",
         "veo3-reasoning-2025"
+      ]
+    },
+    {
+      "id": "openrua-2026",
+      "title": "OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies",
+      "titleZh": "OpenRUA：机器人使用代理（RUA）即零样本视觉运动策略",
+      "shortLabel": "OpenRUA",
+      "year": 2026,
+      "month": 10,
+      "pillar": "visual-embodied",
+      "domain": "embodied",
+      "track": "emb-vla",
+      "tier": 1,
+      "authors": "Zhaoyang Chu, Earl T. Barr, Claire Le Goues, Peter O'Hearn, et al.",
+      "org": "UCL / CMU / OpenRUA",
+      "venue": "arXiv 2026",
+      "summary": "提出零抽象层 Robot-Use Agent（RUA）范式：放弃复杂定制编排，直接赋予通用多模态编码代理对原生 ROS 2 终端与话题的读写权限，将感知视作文件 I/O、操控视作代码执行，无需机器人专项微调即可达成强零样本视觉运动控制。",
+      "impact": "引爆 2026 年底 RUA（Robot-Use Agents）新路线，将 Computer Use / Coding Agent 范式正式推向物理机器人",
+      "tags": [
+        "RUA",
+        "VLM",
+        "ROS 2",
+        "具身智能体"
+      ],
+      "url": "https://arxiv.org/abs/2610.02459",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2610.02459",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "claude-computer-use-2024",
+        "pi07-2026"
       ]
     },
     {
@@ -16699,6 +17294,41 @@
       "parents": [
         "syringe-mesh-2015",
         "minimally-invasive-uecog-2026"
+      ]
+    },
+    {
+      "id": "robojepa-2026",
+      "title": "RoboJEPA: Scaling Robotic Latent World Models",
+      "titleZh": "RoboJEPA：从 22M 到 8B 参数的机器人潜空间世界模型扩展定律",
+      "shortLabel": "RoboJEPA",
+      "year": 2026,
+      "month": 10,
+      "pillar": "visual-embodied",
+      "domain": "embodied",
+      "track": "emb-ctrl",
+      "tier": 2,
+      "authors": "Artem Zholus, Nicolas Beltran-Velez, Jianhao Yuan, Sarath Chandar, et al.",
+      "org": "Mila / Multi-Inst",
+      "venue": "arXiv 2026",
+      "summary": "基于冻结 V-JEPA 视觉编码器，在海量跨本体机器人操控数据上系统性将潜空间世界模型从 22M 扩展至 8B 参数，首次刻画机器人潜空间世界模型在规划精度与跨本体迁移上的清晰 Scaling Laws。",
+      "impact": "验证 JEPA 潜空间世界模型在具身控制领域的规模扩展红利，加速机器人规划模型走向大模型化",
+      "tags": [
+        "JEPA",
+        "世界模型",
+        "Scaling Laws",
+        "具身规划"
+      ],
+      "url": "https://arxiv.org/abs/2610.10515",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2610.10515",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "vjepa21-2026",
+        "recon-vs-sem-wm-2026"
       ]
     },
     {
@@ -16943,6 +17573,40 @@
       ]
     },
     {
+      "id": "democratizing-rua-2026",
+      "title": "Democratizing Robot-Use Agents: A Unified Harness with Open Models",
+      "titleZh": "开源 RUA 统一底座：让开源 VLM 实现通用机器人控制代理",
+      "shortLabel": "开源 RUA",
+      "year": 2026,
+      "month": 11,
+      "pillar": "visual-embodied",
+      "domain": "embodied",
+      "track": "emb-vla",
+      "tier": 2,
+      "authors": "Jiarui Yuan, Yuxin Zuo, Xiaoyu Huang, Wenbo Zhang, Pieter Abbeel, et al.",
+      "org": "UC Berkeley / Multi-Inst",
+      "venue": "arXiv 2026",
+      "summary": "构建模块化开源机器人代理框架（uni-robot-agent）与统一评测环境，打破 RUA 依赖闭源前沿模型的门槛，让 Qwen 等开源权重 VLM 也能在多轮工具调用与物理执行闭环中实现具竞争力的真机操控。",
+      "impact": "推动 RUA 从闭源演示走向开源生态普及，建立可复现的 Robot-Use Agent 评测与工程底座",
+      "tags": [
+        "RUA",
+        "开源 VLM",
+        "具身智能体"
+      ],
+      "url": "https://arxiv.org/abs/2611.01560",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2611.01560",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "openrua-2026",
+        "qwen3-vl-2025"
+      ]
+    },
+    {
       "id": "hiuni-2026",
       "title": "HiUni: Harmonizing Understanding and Generation in Shared Visual Space",
       "titleZh": "HiUni：共享视觉空间统一理解与生成的架构协调",
@@ -17010,6 +17674,76 @@
         "deepseek-r1-2025",
         "dapo-2025",
         "rlvr-entropy-change-2026"
+      ]
+    },
+    {
+      "id": "unified-rua-2026",
+      "title": "Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent",
+      "titleZh": "Unified-RUA：单一 VLM 统一多模态推理、工具调用与连续轨迹并行生成",
+      "shortLabel": "Unified-RUA",
+      "year": 2026,
+      "month": 12,
+      "pillar": "visual-embodied",
+      "domain": "embodied",
+      "track": "emb-vla",
+      "tier": 1,
+      "authors": "Dijia Zhan, Zhuo Li, Songhua Yang, Xuemiao Xu, et al.",
+      "org": "Multi-Institution Robotics",
+      "venue": "arXiv 2026",
+      "summary": "提出端到端原生预训练 VLM 架构，在单一模型内通过统一输出接口、Logit 掩码与并行动作查询（单次前向解码整段连续轨迹块），将高层多模态推理、通用工具调用与高频连续机器人轨迹生成合二为一，消除外挂 3D 感知与独立动作头的特征漂移和延迟。",
+      "impact": "2026 年底将 VLM、VLA 与 RUA 融为一体的代表性架构，标志具身通用代理走向端到端统一",
+      "tags": [
+        "RUA",
+        "VLM",
+        "统一架构",
+        "轨迹生成"
+      ],
+      "url": "https://arxiv.org/abs/2612.16356",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2612.16356",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "openrua-2026",
+        "qwen3-vl-2025",
+        "pi07-2026"
+      ]
+    },
+    {
+      "id": "specrua-2026",
+      "title": "SpecRUA: Speculative Robot-Use Agents",
+      "titleZh": "SpecRUA：面向低延迟物理执行的投机式机器人使用代理",
+      "shortLabel": "SpecRUA",
+      "year": 2026,
+      "month": 12,
+      "pillar": "visual-embodied",
+      "domain": "embodied",
+      "track": "emb-vla",
+      "tier": 2,
+      "authors": "Yu-Yang Qian, Xinghao Xie, Yuanbo Yang, Lanxiang Hu, et al.",
+      "org": "Multi-Institution Robotics",
+      "venue": "arXiv 2026",
+      "summary": "直击多轮 RUA 交互端到端延迟过高的核心痛点，将投机解码思想引入物理世界：本地轻量草稿器同时执行“只读投机”（与大模型推理并行预执行感知工具）和“动作投机”（在机械臂运动期间预准备下一轮调用），大幅削减空等耗时。",
+      "impact": "显著缩短 VLM-RUA 物理控制响应延迟，解决机器人代理落地的实时性瓶颈",
+      "tags": [
+        "RUA",
+        "投机执行",
+        "实时控制"
+      ],
+      "url": "https://arxiv.org/abs/2612.14929",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2612.14929",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "openrua-2026",
+        "democratizing-rua-2026"
       ]
     }
   ]

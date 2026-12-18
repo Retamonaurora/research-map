@@ -28,8 +28,24 @@
     venue: '期刊/会议',
   };
 
-  // Curated Flagship Reading Paths (every ID verified in merged 471-paper dataset)
+  // Curated Flagship Reading Paths (every ID verified in merged 492-paper dataset)
   const READING_PATHS = [
+    {
+      id: 'jepa-world',
+      pillar: 'visual-embodied',
+      hot: true,
+      title: 'JEPA 潜空间预测与世界模型主线',
+      desc: 'I-JEPA → V-JEPA → DINO-WM → V-JEPA 2 → LeJEPA → VL-JEPA → V-JEPA 2.1 → LeVJEPA → RoboJEPA',
+      steps: ['i-jepa-2023', 'v-jepa-2024', 'dino-wm-2024', 'vjepa2-2025', 'lejepa-2025', 'vl-jepa-2025', 'vjepa21-2026', 'levjepa-2026', 'robojepa-2026'],
+    },
+    {
+      id: 'vlm-rua-embodied',
+      pillar: 'visual-embodied',
+      hot: true,
+      title: 'VLM → VLA → RUA 机器人代理主线',
+      desc: 'CLIP → LLaVA → SigLIP 2 → Qwen3-VL → VL-JEPA → OpenRUA → 开源 RUA → SpecRUA → Unified-RUA',
+      steps: ['clip-2021', 'llava-2023', 'siglip2-2025', 'qwen3-vl-2025', 'vl-jepa-2025', 'openrua-2026', 'democratizing-rua-2026', 'specrua-2026', 'unified-rua-2026'],
+    },
     {
       id: '3d-recon',
       pillar: 'visual-embodied',
@@ -54,9 +70,9 @@
     {
       id: 'vision-foundation',
       pillar: 'visual-embodied',
-      title: '2D 视觉到统一多模态主线',
-      desc: 'AlexNet → ResNet → Mask R-CNN → ViT → CLIP → Swin → SAM → DINOv2/3 → SAM 3',
-      steps: ['alexnet-2012', 'resnet-2015', 'mask-rcnn-2017', 'vit-2020', 'clip-2021', 'swin-transformer-2021', 'sam-2023', 'dinov2-2023', 'dinov3-2025', 'sam3-2025'],
+      title: '2D 视觉到统一 VLM / VL-JEPA 主线',
+      desc: 'AlexNet → ResNet → ViT → CLIP → SAM → DINOv2 → SigLIP 2 → InternVL3 → Qwen3-VL → VL-JEPA',
+      steps: ['alexnet-2012', 'resnet-2015', 'vit-2020', 'clip-2021', 'sam-2023', 'dinov2-2023', 'siglip2-2025', 'internvl3-2025', 'qwen3-vl-2025', 'vl-jepa-2025'],
     },
     {
       id: 'llm-scaling',
@@ -1264,7 +1280,7 @@
       return `
         <button class="path-option${active}" data-pick-path="${escapeHtml(rp.id)}" type="button">
           <div class="path-opt-top">
-            <span class="path-opt-title">${escapeHtml(rp.title)}</span>
+            <span class="path-opt-title">${escapeHtml(rp.title)}${rp.hot ? '<span class="path-hot-badge">2026 热点</span>' : ''}</span>
             <span class="path-opt-meta">已读 ${readCount}/${rp.steps.length} · ${escapeHtml(pObj ? pObj.shortName : '')}</span>
           </div>
           <div class="path-opt-desc">${escapeHtml(rp.desc)}</div>

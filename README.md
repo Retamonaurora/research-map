@@ -9,8 +9,8 @@
     <a href="https://github.com/Retamonaurora/research-map/actions/workflows/deploy.yml">
       <img src="https://img.shields.io/github/actions/workflow/status/Retamonaurora/research-map/deploy.yml?branch=main&style=for-the-badge&label=CI%2FCD" alt="CI/CD Status" />
     </a>
-    <img src="https://img.shields.io/badge/Papers-471_Verified-0F766E?style=for-the-badge" alt="471 Papers" />
-    <img src="https://img.shields.io/badge/Lineage-815_Edges-6D28D9?style=for-the-badge" alt="815 Lineage Edges" />
+    <img src="https://img.shields.io/badge/Papers-492_Verified-0F766E?style=for-the-badge" alt="492 Papers" />
+    <img src="https://img.shields.io/badge/Lineage-859_Edges-6D28D9?style=for-the-badge" alt="859 Lineage Edges" />
     <a href="./LICENSE">
       <img src="https://img.shields.io/badge/License-MIT-334155?style=for-the-badge" alt="MIT License" />
     </a>
@@ -43,14 +43,14 @@
 
 ## 核心特性
 
-- **471 篇经联网核验的里程碑论文（2012–2026.12）**：含 **104 篇 2026 全年前沿工作**、**815 条 DAG 技术血缘连线**（其中 136 条跨领域桥接），覆盖 Best Paper、Test-of-Time 时间检验奖与诺贝尔奖级成果。
+- **492 篇经联网核验的里程碑论文（2012–2026.12）**：含 **117 篇 2026 全年前沿工作**、**859 条 DAG 技术血缘连线**（其中 151 条跨领域桥接），覆盖 Best Paper、Test-of-Time 时间检验奖、ICLR/NeurIPS/CoRL 2026 新热点（VLM / JEPA / RUA）与诺贝尔奖级成果。
 - **三大板块 · 14 核心领域 · 28 子方向**：
-  - **基础模型与系统（160 篇）**：LLM 架构与扩展 · 对齐、推理与强化学习 · AI 智能体与自主系统 · AI Infra 与高效系统
-  - **视觉、3D 与具身（162 篇）**：2D 视觉与统一多模态 · 生成模型、视频与世界模型 · 3D 视觉、空间重建与 SLAM（COLMAP / ORB-SLAM / NeRF / 3DGS / VGGT 等） · 具身智能与机器人（π0 / π0.5 / π*0.6 / π0.7 等）
+  - **基础模型与系统（161 篇）**：LLM 架构与扩展（含 LLM-JEPA） · 对齐、推理与强化学习 · AI 智能体与自主系统 · AI Infra 与高效系统
+  - **视觉、3D 与具身（182 篇）**：视觉、VLM 与 VL-JEPA（I-JEPA / LeJEPA / SigLIP 2 / InternVL3 / Qwen3-VL / VL-JEPA） · 生成、视频与 JEPA 世界模型（V-JEPA 1/2/2.1 / LeVJEPA / DINO-WM / Genie 4 / Cosmos 3） · 3D 视觉、空间重建与 SLAM（COLMAP / ORB-SLAM / NeRF / 3DGS / VGGT） · 具身智能、VLA 与 RUA 代理（π0~π0.7 / GR00T 2 / OpenRUA / SpecRUA / Unified-RUA / RoboJEPA）
   - **前沿科学（149 篇）**：AI for Science · 生命科学与生物医药 · 量子计算与量子信息 · 可控核聚变与新能源 · 前沿新材料与凝聚态 · 脑机接口与神经工程
 - **一屏 `100vh` 零卡顿毛玻璃画布**：Canvas 精确测宽排布实现 0 截断 / 0 重叠；`requestAnimationFrame` + GPU `translate3d` 悬停渲染（平均 `0.01ms`），无巨型模糊层与重排卡顿。
 - **渐进式非线性时间标尺 & 年份快聚**：近年高密度区自动拉伸，**点击标尺上的任意年份**（如 `2026`）可全宽展开聚焦并展示季度/月度刻度。
-- **8 条精选学习主线（Reading Paths）**：自带 `1→N` 编号、金色顺序连线、阅读进度条与键盘 `← / →` 步进学习，并支持跨板块血缘一键跳转。
+- **10 条精选学习主线（Reading Paths）**：置顶新增 **「JEPA 潜空间预测与世界模型主线」** 与 **「VLM → VLA → RUA 机器人代理主线」**，自带 `1→N` 编号、金色顺序连线、阅读进度条与键盘 `← / →` 步进学习，并支持跨板块血缘一键跳转。
 - **效率工具全家桶**：
   - 全局 `Ctrl+K` / `/` 跨板块瞬时搜索，支持上下键直接跳转；详情抽屉内点击机构/顶会即可一键过滤；
   - 一键复制 **BibTeX** 引用与 **Markdown 笔记卡片**；
@@ -66,7 +66,7 @@
 
 ```mermaid
 flowchart LR
-    A["data/*.json<br/>471 篇论文 + taxonomy"] --> B["python3 build.py --strict --dist dist"]
+    A["data/*.json<br/>492 篇论文 + taxonomy"] --> B["python3 build.py --strict --dist dist"]
     C["src/<br/>template.html · styles.css · app.js"] --> B
     D["add_arxiv.py<br/>arXiv API / Zotero 导入"] -.-> A
     B --> E["verify_data.py<br/>Schema & DAG 校验"]
@@ -145,7 +145,7 @@ research-map/
 │   └── logos/                    # 品牌 Logo SVG / PNG / Windows ICO
 ├── data/
 │   ├── taxonomy.json             # 3 板块 / 14 领域 / 28 子方向分类树
-│   └── *.json                    # 按板块与年份拆分的 9 份论文数据（共 471 篇）
+│   └── *.json                    # 按板块与年份拆分的 10 份论文数据（共 492 篇）
 ├── docs/screenshots/             # README 高清界面截图
 ├── src/
 │   ├── template.html             # 单文件页面骨架与 PWA 注册

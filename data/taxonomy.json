@@ -15,7 +15,7 @@
           "color": "#2563EB",
           "colorDark": "#60A5FA",
           "tracks": [
-            { "id": "llm-arch", "name": "架构、MoE 与长上下文", "nameEn": "Architecture, MoE & Long Context" },
+            { "id": "llm-arch", "name": "架构、MoE、长上下文与 LLM-JEPA", "nameEn": "Architecture, MoE, Long Context & LLM-JEPA" },
             { "id": "llm-scaling", "name": "预训练、基础模型与扩展定律", "nameEn": "Pretraining & Scaling Laws" }
           ]
         },
@@ -64,24 +64,24 @@
       "domains": [
         {
           "id": "vision-vlm",
-          "name": "2D 视觉与统一多模态",
-          "nameEn": "2D Vision & Unified VLMs",
+          "name": "视觉、VLM 与 VL-JEPA",
+          "nameEn": "Vision, VLMs & VL-JEPA",
           "color": "#D97706",
           "colorDark": "#FBBF24",
           "tracks": [
-            { "id": "cv-core", "name": "视觉骨干、检测分割与自监督", "nameEn": "Backbones, Detection, Segmentation & SSL" },
-            { "id": "mm-vlm", "name": "图文对齐与统一多模态模型", "nameEn": "Vision-Language & Unified Multimodal" }
+            { "id": "cv-core", "name": "视觉骨干、自监督与 I/LeJEPA", "nameEn": "Backbones, SSL & I-JEPA / LeJEPA" },
+            { "id": "mm-vlm", "name": "VLM、VL-JEPA 与统一多模态", "nameEn": "VLM, VL-JEPA & Unified Multimodal" }
           ]
         },
         {
           "id": "gen-world",
-          "name": "生成模型、视频与世界模型",
-          "nameEn": "Generative, Video & World Models",
+          "name": "生成、视频与 JEPA 世界模型",
+          "nameEn": "Generative, Video & JEPA World Models",
           "color": "#DB2777",
           "colorDark": "#F472B6",
           "tracks": [
             { "id": "gen-img", "name": "变分、对抗、扩散与流匹配", "nameEn": "VAE, GAN, Diffusion & Flow Matching" },
-            { "id": "gen-world", "name": "视频生成与交互世界模型", "nameEn": "Video Generation & World Models" }
+            { "id": "gen-world", "name": "视频世界模型与 JEPA 潜空间", "nameEn": "Video World Models & JEPA Latent Prediction" }
           ]
         },
         {
@@ -97,13 +97,13 @@
         },
         {
           "id": "embodied",
-          "name": "具身智能与机器人",
-          "nameEn": "Embodied AI & Robotics",
+          "name": "具身智能、VLA 与 RUA 代理",
+          "nameEn": "Embodied AI, VLA & Robot-Use Agents",
           "color": "#EA580C",
           "colorDark": "#FB923C",
           "tracks": [
-            { "id": "emb-vla", "name": "视觉-语言-动作大模型 (VLA)", "nameEn": "Vision-Language-Action Models" },
-            { "id": "emb-ctrl", "name": "灵巧操作、策略学习与通用人形", "nameEn": "Manipulation, Policy & Humanoids" }
+            { "id": "emb-vla", "name": "VLA、RUA 机器人代理与 WAM", "nameEn": "VLA, Robot-Use Agents (RUA) & WAM" },
+            { "id": "emb-ctrl", "name": "灵巧操作、JEPA 规划与通用人形", "nameEn": "Manipulation, JEPA Planning & Humanoids" }
           ]
         }
       ]

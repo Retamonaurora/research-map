@@ -4,6 +4,19 @@ All notable changes to **Research Atlas (前沿科研演进图谱)** are documen
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-12-18
+
+### Added
+- **21 Verified JEPA / VLM / RUA Landmark Papers** (`data/exp_2026_jepa_rua_vlm.json`), expanding the atlas to **492 verified papers** (**117 in 2026**) and **859 DAG lineage edges**:
+  - **JEPA Family (2023–2026)**: `I-JEPA`, `V-JEPA`, `DINO-WM`, `LLM-JEPA` (ICLR 2026), `LeJEPA` (SIGReg), `VL-JEPA` (ICLR 2026), `V-JEPA 2.1`, `Reconstruction or Semantics?` (NeurIPS 2026), `LeVLJEPA`, `LeVJEPA`, `DeepJEPA`, `RoboJEPA`, `VLA-JEPA`, and `JEPA-WAM`.
+  - **RUA (Robot-Use Agents) & CoRL 2026**: `OpenRUA`, `Democratizing Robot-Use Agents`, `SpecRUA`, `Unified-RUA`, and `ECoMEM` (CoRL 2026 RoboMem Best Paper).
+  - **VLM Foundations**: `SigLIP 2` and `InternVL3`.
+- **2 New Featured Reading Paths** pinned with `2026 热点` badges (now **10 curated paths** total): *JEPA 潜空间预测与世界模型主线* and *VLM → VLA → RUA 机器人代理主线*.
+
+### Changed
+- Updated domain & track taxonomy labels in `data/taxonomy.json` so **VLM / VL-JEPA / JEPA 潜空间 / RUA 机器人代理 / LLM-JEPA** appear directly on the main timeline swimlane rails.
+- Upgraded `V-JEPA 2` to L1 milestone tier and linked its direct lineage parents (`V-JEPA`, `DINO-WM`).
+
 ## [1.0.0] - 2026-12-11
 
 ### Added

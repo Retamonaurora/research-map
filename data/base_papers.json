@@ -1875,7 +1875,7 @@
     "pillar": "visual-embodied",
     "domain": "gen-world",
     "track": "gen-world",
-    "tier": 3,
+    "tier": 1,
     "authors": "Mido Assran, Adrien Bardes, David Fan, Quentin Garrido, Yann LeCun, Nicolas Ballas, et al.",
     "org": "Meta FAIR",
     "venue": "arXiv 2025",
@@ -1900,8 +1900,8 @@
       }
     ],
     "parents": [
-      "vit-2020",
-      "genie-2024"
+      "v-jepa-2024",
+      "dino-wm-2024"
     ]
   },
   {
