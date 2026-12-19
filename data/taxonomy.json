@@ -10,46 +10,46 @@
       "domains": [
         {
           "id": "llm",
-          "name": "LLM 架构与扩展",
-          "nameEn": "LLM Architecture & Scaling",
+          "name": "LLM、扩散模型与 RLM",
+          "nameEn": "LLMs, dLLMs, Linear Attn & RLMs",
           "color": "#2563EB",
           "colorDark": "#60A5FA",
           "tracks": [
-            { "id": "llm-arch", "name": "架构、MoE、长上下文与 LLM-JEPA", "nameEn": "Architecture, MoE, Long Context & LLM-JEPA" },
-            { "id": "llm-scaling", "name": "预训练、基础模型与扩展定律", "nameEn": "Pretraining & Scaling Laws" }
+            { "id": "llm-arch", "name": "dLLM、LoopLM 与 Gated DeltaNet", "nameEn": "dLLM, LoopLM, Gated DeltaNet & LLM-JEPA" },
+            { "id": "llm-scaling", "name": "预训练、千亿扩展与 RLM 递归", "nameEn": "Pretraining, Scaling & Recursive LMs" }
           ]
         },
         {
           "id": "reasoning",
-          "name": "对齐、推理与强化学习",
-          "nameEn": "Alignment, Reasoning & RL",
+          "name": "对齐、自验证推理与 RL",
+          "nameEn": "Alignment, Self-Verifiable Reasoning & RL",
           "color": "#0D9488",
           "colorDark": "#2DD4BF",
           "tracks": [
-            { "id": "rl-align", "name": "指令微调、对齐与安全", "nameEn": "Instruction Tuning & Alignment" },
-            { "id": "rl-reasoning", "name": "思维链、测试时计算与 RLVR", "nameEn": "CoT, Test-Time Compute & RLVR" }
+            { "id": "rl-align", "name": "安全对齐与流形几何表征", "nameEn": "Safety Alignment & Manifold Geometry" },
+            { "id": "rl-reasoning", "name": "CoT、RLVR 与自验证数学证明", "nameEn": "CoT, RLVR & Self-Verifiable Math" }
           ]
         },
         {
           "id": "agents",
-          "name": "AI 智能体与自主系统",
-          "nameEn": "AI Agents & Autonomous Systems",
+          "name": "智能体、记忆 RL 与 A2A",
+          "nameEn": "AI Agents, Memory RL & A2A",
           "color": "#0284C7",
           "colorDark": "#38BDF8",
           "tracks": [
-            { "id": "agent-tool", "name": "工具调用、规划与编码代理", "nameEn": "Tool Use, Planning & Coding Agents" },
-            { "id": "agent-multi", "name": "多智能体、GUI 操作与科研代理", "nameEn": "Multi-Agent, Computer Use & Research" }
+            { "id": "agent-tool", "name": "编码代理与 RL 长期记忆管理", "nameEn": "Coding Agents & RL Agent Memory" },
+            { "id": "agent-multi", "name": "MCP/A2A 互操作、GUI 与科研代理", "nameEn": "MCP/A2A, Computer Use & Research" }
           ]
         },
         {
           "id": "infra",
-          "name": "AI Infra 与高效系统",
-          "nameEn": "AI Infra, Training & Serving",
+          "name": "AI Infra、FP4 与高效系统",
+          "nameEn": "AI Infra, FP4 Serving & Systems",
           "color": "#7C3AED",
           "colorDark": "#A78BFA",
           "tracks": [
-            { "id": "infra-train", "name": "分布式训练、高效注意力与低比特", "nameEn": "Distributed Training, Kernels & FP8" },
-            { "id": "infra-serve", "name": "推理引擎、参数微调与模型压缩", "nameEn": "Serving Engines, PEFT & Quantization" }
+            { "id": "infra-train", "name": "分布式训练、Kernel 与低比特", "nameEn": "Distributed Training, Kernels & FP8" },
+            { "id": "infra-serve", "name": "FP4 KV 解码、块投机与张量存储", "nameEn": "FP4 KV Cache, DFlash & Tensor Storage" }
           ]
         }
       ]
@@ -86,13 +86,13 @@
         },
         {
           "id": "3d-spatial",
-          "name": "3D 视觉、空间重建与 SLAM",
-          "nameEn": "3D Vision, Neural Rendering & SLAM",
+          "name": "3D 视觉、前馈重建与 SLAM",
+          "nameEn": "3D Vision, Feed-Forward 3D & SLAM",
           "color": "#0891B2",
           "colorDark": "#22D3EE",
           "tracks": [
-            { "id": "3d-recon", "name": "SfM、神经渲染与高斯泼溅", "nameEn": "SfM, NeRF & Gaussian Splatting" },
-            { "id": "3d-slam", "name": "SLAM、点云几何与前馈 3D", "nameEn": "SLAM, 3D Geometry & Feed-Forward 3D" }
+            { "id": "3d-recon", "name": "SfM、3DGS 与 SAM 3D 万物重建", "nameEn": "SfM, 3DGS & SAM 3D Reconstruction" },
+            { "id": "3d-slam", "name": "流式前馈 π³/CUT3R 与惯导高斯 SLAM", "nameEn": "StreamVGGT, π³, CUT3R & VIGS-SLAM" }
           ]
         },
         {
@@ -123,8 +123,8 @@
           "color": "#16A34A",
           "colorDark": "#4ADE80",
           "tracks": [
-            { "id": "sci-bio", "name": "蛋白质、分子与基因组智能", "nameEn": "Protein, Molecular & Genomic AI" },
-            { "id": "sci-phys", "name": "气象、数学与科学发现 AI", "nameEn": "Weather, Math & Discovery AI" }
+            { "id": "sci-bio", "name": "全原子设计、基因组与 4D 虚拟细胞", "nameEn": "All-Atom Design, Genomics & 4D Virtual Cell" },
+            { "id": "sci-phys", "name": "气象、形式化数学与发现 AI", "nameEn": "Weather, Math & Discovery AI" }
           ]
         },
         {
@@ -145,8 +145,8 @@
           "color": "#4F46E5",
           "colorDark": "#818CF8",
           "tracks": [
-            { "id": "q-ec", "name": "量子优越性与容错纠错", "nameEn": "Quantum Advantage & Error Correction" },
-            { "id": "q-hw", "name": "中性原子、超导与光量子平台", "nameEn": "Neutral Atoms, Superconducting & Photonic" }
+            { "id": "q-ec", "name": "容错纠错与擦除量子比特", "nameEn": "Fault-Tolerant QEC & Erasure Qubits" },
+            { "id": "q-hw", "name": "中性原子、超导与 229Th 核光钟", "nameEn": "Neutral Atoms, Superconducting & Nuclear Clocks" }
           ]
         },
         {
@@ -178,8 +178,8 @@
           "color": "#0E7490",
           "colorDark": "#2DD4BF",
           "tracks": [
-            { "id": "bci-decode", "name": "侵入式高通量与语音神经解码", "nameEn": "High-Channel & Speech BCI" },
-            { "id": "bci-hw", "name": "柔性微电极与神经调控接口", "nameEn": "Flexible Interfaces & Neuromodulation" }
+            { "id": "bci-decode", "name": "高通量、内心独白与语音解码", "nameEn": "High-Channel, Inner Speech & Speech BCI" },
+            { "id": "bci-hw", "name": "柔性微电极与经颅超声闭环接口", "nameEn": "Flexible Microelectrodes & Ultrasonic BCI" }
           ]
         }
       ]

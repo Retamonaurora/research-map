@@ -4,6 +4,22 @@ All notable changes to **Research Atlas (前沿科研演进图谱)** are documen
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [1.2.0] - 2026-12-19
+
+### Added
+- **39 Verified Cross-Domain SOTA Papers** (`data/exp_2026_all_frontiers.json`), expanding the atlas to **531 verified papers** (**136 in 2026**) and **927 DAG lineage edges** (**161 cross-domain**):
+  - **LLMs, dLLMs & RLMs**: `Gated DeltaNet` (ICLR 2025), `LLaDA`, `Block Diffusion` (ICLR 2025 Oral), `Mercury`, `Ouro (LoopLM)`, `LLaDA 2.0` (100B MoE), `LLaDA 2.1`, `Recursive Language Models (RLM)`.
+  - **Self-Verifiable Reasoning & Geometry**: `DeepSeekMath-V2`, `Aletheia` (Google DeepMind autonomous math), `Geometry-Aware Similarity Metrics` (**NeurIPS 2026 Best Paper**).
+  - **Agent Memory & Interoperability**: `A2A Protocol` (Google / Linux Foundation), `Mem0`, `Memory-R1`, `CAMG-RL`.
+  - **AI Infra & Serving**: `DFlash` (block-diffusion speculative decoding), `TensorDex` (**SOSP 2026 Distinguished Artifact**), `BitDecoding-FP4` (native Blackwell FP4 KV cache).
+  - **3D Vision, Feed-Forward Geometry & SLAM**: `CUT3R`, `StreamVGGT`, `π³ (Pi3)`, `G-CUT3R`, `SAM 3D`, `VIGS-SLAM` (ECCV 2026).
+  - **AI4Sci & Frontier Science**: `BoltzGen`, `4D Minimal Virtual Cell` (*Cell* 2026), `SynTnpB` (*Science* 2026), `Dual-Rail Erasure Entangling Gate` (*Nature* 2026), `229Th Optical Nuclear Clocks` (TU Wien & Tsinghua *Nature* 2026, Physics World Breakthrough of the Year), `LM26 Fusion Heating`, `PPPL Generalized Lawson Criterion` (*PRL* 2026), `Molecular Locking Perovskite` (*Nature Energy* 2026), `Solid-State Battery Interface Contouring` (*Nature Energy* 2026), `MatterSim`, `Autonomous Perovskite Closed-Loop Lab` (*Nature* 2026), `Moire Bilayer MoTe2 Quantum Phase Diagrams` (*Nature* 2026), `Inner Speech BCI` (*Cell* 2025), and `Ultrasound Closed-Loop BCI` (*BME Frontiers* 2026).
+- **4 New Curated Reading Paths** (now **14 total**): *dLLM 扩散语言、LoopLM 与 RLM 主线*, *AI Agent 长期记忆、RL 与 A2A 主线*, *前馈 3D 几何与流式 GS-SLAM 主线*, and *量子容错、核光钟与聚变能源主线*, alongside enriched `3D 重建`, `推理 RLVR`, `AI Infra FP4`, and `AI4Sci 4D 虚拟细胞` paths.
+
+### Changed
+- Updated domain & track labels in `data/taxonomy.json` across `llm`, `reasoning`, `agents`, `infra`, `3d-spatial`, `ai4sci`, `quantum`, and `bci` to reflect the latest 2026 research frontiers.
+- Connected `SAM 3D`, `CUT3R`, `π³`, `StreamVGGT`, `VIGS-SLAM`, `Gated DeltaNet`, and `MatterSim` as direct lineage parents into existing downstream 2025–2026 papers.
+
 ## [1.1.0] - 2026-12-18
 
 ### Added

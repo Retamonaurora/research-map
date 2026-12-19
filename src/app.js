@@ -28,7 +28,7 @@
     venue: '期刊/会议',
   };
 
-  // Curated Flagship Reading Paths (every ID verified in merged 492-paper dataset)
+  // Curated Flagship Reading Paths (every ID verified in merged dataset)
   const READING_PATHS = [
     {
       id: 'jepa-world',
@@ -47,11 +47,34 @@
       steps: ['clip-2021', 'llava-2023', 'siglip2-2025', 'qwen3-vl-2025', 'vl-jepa-2025', 'openrua-2026', 'democratizing-rua-2026', 'specrua-2026', 'unified-rua-2026'],
     },
     {
+      id: 'dllm-rlm',
+      pillar: 'foundation',
+      hot: true,
+      title: 'dLLM 扩散语言、LoopLM 与 RLM 主线',
+      desc: 'Transformer → Mamba → Gated DeltaNet → LLaDA → Block Diff → Ouro Loop → LLaDA 2 → RLM → LLaDA 2.1',
+      steps: ['transformer-2017', 'mamba-2023', 'gated-deltanet-2024', 'llada-2025', 'block-diffusion-2025', 'ouro-looplm-2025', 'llada2-2025', 'rlm-2025', 'llada21-2026'],
+    },
+    {
+      id: 'agent-memory-a2a',
+      pillar: 'foundation',
+      hot: true,
+      title: 'AI Agent 长期记忆、RL 与 A2A 主线',
+      desc: 'ReAct → Toolformer → SWE-bench → MCP → A2A → Mem0 → Memory-R1 → OSWorld 2 → CAMG-RL',
+      steps: ['react-2022', 'toolformer-2023', 'swebench-2023', 'mcp-2024', 'a2a-protocol-2025', 'mem0-2025', 'memory-r1-2025', 'osworld2-2026', 'camg-rl-2026'],
+    },
+    {
+      id: 'feedforward-3d-slam',
+      pillar: 'visual-embodied',
+      title: '前馈 3D 几何与流式 GS-SLAM 主线',
+      desc: 'ORB-SLAM → COLMAP → 3DGS → DUSt3R → CUT3R → VGGT → StreamVGGT → π³ → VIGS-SLAM → VGGT-GS SLAM',
+      steps: ['orb-slam-2015', 'colmap-sfm-2016', '3dgs-2023', 'dust3r-2024', 'cut3r-2025', 'vggt-2025', 'streamvggt-2025', 'pi3-2025', 'vigs-slam-2025', 'vggt-gs-slam-2026'],
+    },
+    {
       id: '3d-recon',
       pillar: 'visual-embodied',
-      title: '3D 重建与空间智能主线',
-      desc: 'COLMAP → NeRF → Instant-NGP → 3DGS → DUSt3R → VGGT → D4RT',
-      steps: ['colmap-sfm-2016', 'nerf-2020', 'instant-ngp-2022', '3dgs-2023', 'mip-splatting-2024', 'dust3r-2024', 'vggt-2025', 'd4rt-2026'],
+      title: '3D 重建、SAM 3D 与空间生成主线',
+      desc: 'COLMAP → NeRF → Instant-NGP → 3DGS → SAM 3D → MapAnything → SAM 3D Body → TRELLIS.2 → D4RT',
+      steps: ['colmap-sfm-2016', 'nerf-2020', 'instant-ngp-2022', '3dgs-2023', 'sam3d-2025', 'mapanything-2026', 'sam3d-body-2026', 'trellis2-2026', 'd4rt-2026'],
     },
     {
       id: 'embodied-vla',
@@ -84,23 +107,30 @@
     {
       id: 'reasoning-rlvr',
       pillar: 'foundation',
-      title: '对齐、思维链与 RLVR 推理主线',
-      desc: 'PPO → InstructGPT → CoT → DPO → GRPO → OpenAI o1 → DeepSeek-R1 → o3 → Nemotron-Cascade',
-      steps: ['ppo-2017', 'instructgpt-2022', 'cot-2022', 'dpo-2023', 'deepseekmath-grpo-2024', 'openai-o1-2024', 'deepseek-r1-2025', 'openai-o3-2025', 'nemotron-cascade-2026'],
+      title: '对齐、自验证数学与 RLVR 推理主线',
+      desc: 'PPO → InstructGPT → CoT → DPO → GRPO → o1 → R1 → DeepSeekMath-V2 → Aletheia → Nemotron-Cascade',
+      steps: ['ppo-2017', 'instructgpt-2022', 'cot-2022', 'dpo-2023', 'deepseekmath-grpo-2024', 'openai-o1-2024', 'deepseek-r1-2025', 'deepseekmath-v2-2025', 'aletheia-math-2026', 'nemotron-cascade-2026'],
     },
     {
       id: 'ai-infra',
       pillar: 'foundation',
-      title: 'AI Infra 训练与推理系统主线',
-      desc: 'Megatron → ZeRO → LoRA → FlashAttn → vLLM → SGLang → Mooncake → NSA → FlashAttn-4',
-      steps: ['megatron-lm-2019', 'zero-deepspeed-2019', 'lora-2021', 'flashattention-2022', 'vllm-2023', 'sglang-2023', 'mooncake-2024', 'deepseek-nsa-2025', 'flashattention4-2026'],
+      title: 'AI Infra 训练与 FP4 推理系统主线',
+      desc: 'Megatron → ZeRO → LoRA → FlashAttn → vLLM → SGLang → DFlash → FlashAttn-4 → BitDecoding-FP4',
+      steps: ['megatron-lm-2019', 'zero-deepspeed-2019', 'lora-2021', 'flashattention-2022', 'vllm-2023', 'sglang-2023', 'dflash-2026', 'flashattention4-2026', 'bitdecoding-fp4-2026'],
     },
     {
       id: 'ai4sci-bio',
       pillar: 'science',
-      title: 'AI4Sci 与生命科学革命主线',
-      desc: 'CRISPR-Cas9 → AlphaFold 2 → RFdiffusion → AlphaFold 3 → AlphaEvolve → AlphaGenome → RFdiffusion3',
-      steps: ['crispr-cas9-2012', 'alphafold2-2021', 'rfdiffusion-2023', 'alphafold3-2024', 'alphaevolve-2025', 'alphagenome-2026', 'rfdiffusion3-2026'],
+      title: 'AI4Sci 与 4D 虚拟细胞主线',
+      desc: 'CRISPR-Cas9 → AlphaFold 2 → AlphaFold 3 → BoltzGen → 4D虚拟细胞 → SynTnpB → RFdiffusion3',
+      steps: ['crispr-cas9-2012', 'alphafold2-2021', 'alphafold3-2024', 'boltzgen-2025', 'virtual-cell-4d-2026', 'syntnpb-2026', 'rfdiffusion3-2026'],
+    },
+    {
+      id: 'quantum-fusion-frontiers',
+      pillar: 'science',
+      title: '量子容错、核光钟与聚变能源主线',
+      desc: 'Sycamore → Willow → 448原子 → 擦除纠缠门 → 229Th核光钟 → 广义劳森聚变 → 分子锁锂钙钛矿 → 固态电池抑空洞',
+      steps: ['sycamore-2019', 'google-willow-2024', 'neutral-atom-ft-arch-2026', 'dwave-erasure-2026', 'thorium-clock-wien-2026', 'pppl-lawson-2026', 'perovskite-li-locking-2026', 'ssb-void-contouring-2026'],
     },
   ];
 

@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "前沿科研演进图谱 (2012–2026)",
-    "builtAt": "2026-12-18T13:43:02Z",
+    "builtAt": "2026-12-19T01:18:13Z",
     "mode": "production",
-    "paperCount": 492,
+    "paperCount": 531,
     "sources": [
       "base_papers.json",
       "exp_tab1_llm_reasoning.json",
@@ -11,6 +11,7 @@
       "exp_tab2_vision_gen.json",
       "exp_tab2_3d_embodied.json",
       "exp_tab3_science.json",
+      "exp_2026_all_frontiers.json",
       "exp_2026_jepa_rua_vlm.json",
       "exp_2026_tab1.json",
       "exp_2026_tab2.json",
@@ -29,77 +30,77 @@
         "domains": [
           {
             "id": "llm",
-            "name": "LLM 架构与扩展",
-            "nameEn": "LLM Architecture & Scaling",
+            "name": "LLM、扩散模型与 RLM",
+            "nameEn": "LLMs, dLLMs, Linear Attn & RLMs",
             "color": "#2563EB",
             "colorDark": "#60A5FA",
             "tracks": [
               {
                 "id": "llm-arch",
-                "name": "架构、MoE、长上下文与 LLM-JEPA",
-                "nameEn": "Architecture, MoE, Long Context & LLM-JEPA"
+                "name": "dLLM、LoopLM 与 Gated DeltaNet",
+                "nameEn": "dLLM, LoopLM, Gated DeltaNet & LLM-JEPA"
               },
               {
                 "id": "llm-scaling",
-                "name": "预训练、基础模型与扩展定律",
-                "nameEn": "Pretraining & Scaling Laws"
+                "name": "预训练、千亿扩展与 RLM 递归",
+                "nameEn": "Pretraining, Scaling & Recursive LMs"
               }
             ]
           },
           {
             "id": "reasoning",
-            "name": "对齐、推理与强化学习",
-            "nameEn": "Alignment, Reasoning & RL",
+            "name": "对齐、自验证推理与 RL",
+            "nameEn": "Alignment, Self-Verifiable Reasoning & RL",
             "color": "#0D9488",
             "colorDark": "#2DD4BF",
             "tracks": [
               {
                 "id": "rl-align",
-                "name": "指令微调、对齐与安全",
-                "nameEn": "Instruction Tuning & Alignment"
+                "name": "安全对齐与流形几何表征",
+                "nameEn": "Safety Alignment & Manifold Geometry"
               },
               {
                 "id": "rl-reasoning",
-                "name": "思维链、测试时计算与 RLVR",
-                "nameEn": "CoT, Test-Time Compute & RLVR"
+                "name": "CoT、RLVR 与自验证数学证明",
+                "nameEn": "CoT, RLVR & Self-Verifiable Math"
               }
             ]
           },
           {
             "id": "agents",
-            "name": "AI 智能体与自主系统",
-            "nameEn": "AI Agents & Autonomous Systems",
+            "name": "智能体、记忆 RL 与 A2A",
+            "nameEn": "AI Agents, Memory RL & A2A",
             "color": "#0284C7",
             "colorDark": "#38BDF8",
             "tracks": [
               {
                 "id": "agent-tool",
-                "name": "工具调用、规划与编码代理",
-                "nameEn": "Tool Use, Planning & Coding Agents"
+                "name": "编码代理与 RL 长期记忆管理",
+                "nameEn": "Coding Agents & RL Agent Memory"
               },
               {
                 "id": "agent-multi",
-                "name": "多智能体、GUI 操作与科研代理",
-                "nameEn": "Multi-Agent, Computer Use & Research"
+                "name": "MCP/A2A 互操作、GUI 与科研代理",
+                "nameEn": "MCP/A2A, Computer Use & Research"
               }
             ]
           },
           {
             "id": "infra",
-            "name": "AI Infra 与高效系统",
-            "nameEn": "AI Infra, Training & Serving",
+            "name": "AI Infra、FP4 与高效系统",
+            "nameEn": "AI Infra, FP4 Serving & Systems",
             "color": "#7C3AED",
             "colorDark": "#A78BFA",
             "tracks": [
               {
                 "id": "infra-train",
-                "name": "分布式训练、高效注意力与低比特",
+                "name": "分布式训练、Kernel 与低比特",
                 "nameEn": "Distributed Training, Kernels & FP8"
               },
               {
                 "id": "infra-serve",
-                "name": "推理引擎、参数微调与模型压缩",
-                "nameEn": "Serving Engines, PEFT & Quantization"
+                "name": "FP4 KV 解码、块投机与张量存储",
+                "nameEn": "FP4 KV Cache, DFlash & Tensor Storage"
               }
             ]
           }
@@ -153,20 +154,20 @@
           },
           {
             "id": "3d-spatial",
-            "name": "3D 视觉、空间重建与 SLAM",
-            "nameEn": "3D Vision, Neural Rendering & SLAM",
+            "name": "3D 视觉、前馈重建与 SLAM",
+            "nameEn": "3D Vision, Feed-Forward 3D & SLAM",
             "color": "#0891B2",
             "colorDark": "#22D3EE",
             "tracks": [
               {
                 "id": "3d-recon",
-                "name": "SfM、神经渲染与高斯泼溅",
-                "nameEn": "SfM, NeRF & Gaussian Splatting"
+                "name": "SfM、3DGS 与 SAM 3D 万物重建",
+                "nameEn": "SfM, 3DGS & SAM 3D Reconstruction"
               },
               {
                 "id": "3d-slam",
-                "name": "SLAM、点云几何与前馈 3D",
-                "nameEn": "SLAM, 3D Geometry & Feed-Forward 3D"
+                "name": "流式前馈 π³/CUT3R 与惯导高斯 SLAM",
+                "nameEn": "StreamVGGT, π³, CUT3R & VIGS-SLAM"
               }
             ]
           },
@@ -208,12 +209,12 @@
             "tracks": [
               {
                 "id": "sci-bio",
-                "name": "蛋白质、分子与基因组智能",
-                "nameEn": "Protein, Molecular & Genomic AI"
+                "name": "全原子设计、基因组与 4D 虚拟细胞",
+                "nameEn": "All-Atom Design, Genomics & 4D Virtual Cell"
               },
               {
                 "id": "sci-phys",
-                "name": "气象、数学与科学发现 AI",
+                "name": "气象、形式化数学与发现 AI",
                 "nameEn": "Weather, Math & Discovery AI"
               }
             ]
@@ -246,13 +247,13 @@
             "tracks": [
               {
                 "id": "q-ec",
-                "name": "量子优越性与容错纠错",
-                "nameEn": "Quantum Advantage & Error Correction"
+                "name": "容错纠错与擦除量子比特",
+                "nameEn": "Fault-Tolerant QEC & Erasure Qubits"
               },
               {
                 "id": "q-hw",
-                "name": "中性原子、超导与光量子平台",
-                "nameEn": "Neutral Atoms, Superconducting & Photonic"
+                "name": "中性原子、超导与 229Th 核光钟",
+                "nameEn": "Neutral Atoms, Superconducting & Nuclear Clocks"
               }
             ]
           },
@@ -303,13 +304,13 @@
             "tracks": [
               {
                 "id": "bci-decode",
-                "name": "侵入式高通量与语音神经解码",
-                "nameEn": "High-Channel & Speech BCI"
+                "name": "高通量、内心独白与语音解码",
+                "nameEn": "High-Channel, Inner Speech & Speech BCI"
               },
               {
                 "id": "bci-hw",
-                "name": "柔性微电极与神经调控接口",
-                "nameEn": "Flexible Interfaces & Neuromodulation"
+                "name": "柔性微电极与经颅超声闭环接口",
+                "nameEn": "Flexible Microelectrodes & Ultrasonic BCI"
               }
             ]
           }
@@ -9008,6 +9009,44 @@
       ]
     },
     {
+      "id": "mattersim-2024",
+      "title": "MatterSim: A Deep Learning Atomistic Model Across Elements, Temperatures and Pressures",
+      "titleZh": "微软 MatterSim：覆盖全周期表与宽温压的第一性原理精度原子模拟底座",
+      "shortLabel": "MatterSim",
+      "year": 2024,
+      "month": 5,
+      "pillar": "science",
+      "domain": "materials",
+      "track": "mat-auto",
+      "tier": 2,
+      "authors": "Han Yang, Chenxi Hu, Yichi Zhou, Xixian Liu, Yu Shi, Tie-Yan Liu, et al.",
+      "org": "Microsoft Research AI for Science",
+      "venue": "arXiv 2024",
+      "summary": "训练跨越 89 种元素、0–5000 K 温度与超高压强空间的大规模等变机器学习原子间势函数，以第一性原理精度快速预测声子、吉布斯自由能与分子动力学演化，与 MatterGen 协同构成生成-模拟材料闭环飞轮。",
+      "impact": "成为通用无机材料生成与跨尺度物性筛选的核心原子级 AI 物理引擎",
+      "tags": [
+        "MatterSim",
+        "机器学习力场",
+        "AI4Materials"
+      ],
+      "url": "https://arxiv.org/abs/2405.04967",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2405.04967",
+          "type": "paper"
+        },
+        {
+          "label": "GitHub 开源",
+          "url": "https://github.com/microsoft/mattersim",
+          "type": "code"
+        }
+      ],
+      "parents": [
+        "a-lab-2023"
+      ]
+    },
+    {
       "id": "octo-2024",
       "title": "Octo: An Open-Source Generalist Robot Policy",
       "titleZh": "Octo：基于 80 万条跨本体轨迹预训练的开源通用机器人策略",
@@ -10495,6 +10534,39 @@
       ]
     },
     {
+      "id": "gated-deltanet-2024",
+      "title": "Gated Delta Networks: Improving Mamba2 with Delta Rule",
+      "titleZh": "Gated DeltaNet：融合门控遗忘与 Delta 法则的高效线性注意力",
+      "shortLabel": "Gated DeltaNet",
+      "year": 2024,
+      "month": 12,
+      "pillar": "foundation",
+      "domain": "llm",
+      "track": "llm-arch",
+      "tier": 2,
+      "authors": "Songlin Yang, Jan Kautz, Ali Hatamizadeh",
+      "org": "MIT / NVIDIA",
+      "venue": "ICLR 2025",
+      "summary": "指出单纯门控线性注意力缺乏精确改写记忆能力，将指数衰减门控与 Delta 更新法则统一进平行分块算法，在长上下文检索、语言建模与推理基准上全面超越 Mamba2，成为混合线性注意力（如 Qwen3.5）核心算子。",
+      "impact": "确立 2025–2026 混合次二次方（Hybrid Linear-Attention）大模型架构的主流基石模块",
+      "tags": [
+        "线性注意力",
+        "Gated DeltaNet",
+        "混合架构"
+      ],
+      "url": "https://arxiv.org/abs/2412.06464",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2412.06464",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "mamba-2023"
+      ]
+    },
+    {
       "id": "gencast-2024",
       "title": "Probabilistic weather forecasting with machine learning",
       "titleZh": "GenCast：基于球面扩散模型的全球概率天气预报",
@@ -10659,6 +10731,40 @@
       "parents": [
         "constitutional-ai-2022",
         "openai-o1-2024"
+      ]
+    },
+    {
+      "id": "cut3r-2025",
+      "title": "Continuous 3D Perception Model with Persistent State",
+      "titleZh": "CUT3R：携带持久隐状态的流式连续 3D 几何感知大模型",
+      "shortLabel": "CUT3R 流式3D",
+      "year": 2025,
+      "month": 1,
+      "pillar": "visual-embodied",
+      "domain": "3d-spatial",
+      "track": "3d-slam",
+      "tier": 1,
+      "authors": "Qianqian Wang, Yifei Zhang, Aleksander Holynski, Alexei A. Efros, Angjoo Kanazawa",
+      "org": "UC Berkeley / Google DeepMind",
+      "venue": "CVPR 2025",
+      "summary": "将固定双视角/小批次前馈 3D 重建推进至可在线迭代更新的流式状态空间模型：新图像流经编码器持续更新场景持久隐状态并即时输出度量点云与相机位姿，原生统一静态与动态连续 3D/4D 感知。",
+      "impact": "开启循环状态式（Stateful Recurrent）在线前馈三维重建新流派",
+      "tags": [
+        "前馈3D",
+        "流式重建",
+        "持续状态"
+      ],
+      "url": "https://arxiv.org/abs/2501.12387",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2501.12387",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "dust3r-2024",
+        "mast3r-2024"
       ]
     },
     {
@@ -10987,6 +11093,39 @@
       "parents": [
         "osworld-2024",
         "webarena-2023"
+      ]
+    },
+    {
+      "id": "llada-2025",
+      "title": "Large Language Diffusion Models",
+      "titleZh": "LLaDA：从零预训练的大规模离散扩散语言模型范式",
+      "shortLabel": "LLaDA 扩散LLM",
+      "year": 2025,
+      "month": 2,
+      "pillar": "foundation",
+      "domain": "llm",
+      "track": "llm-arch",
+      "tier": 1,
+      "authors": "Shen Nie, Fengqi Zhu, Zebin You, Xiaolu Zhang, Chongxuan Li, et al.",
+      "org": "Renmin Univ. / Ant Group",
+      "venue": "arXiv 2025",
+      "summary": "首次完整验证从零预训练与监督微调的 8B 掩码离散扩散大语言模型可匹敌 Llama 3 8B 的上下文学习与指令遵循能力，天然具备双向上下文且彻底规避自回归“反转诅咒（Reversal Curse）”。",
+      "impact": "开启非自回归扩散语言模型（dLLM）大规模扩展路线，打破 Next-Token Prediction 唯一垄断",
+      "tags": [
+        "dLLM",
+        "离散扩散",
+        "非自回归"
+      ],
+      "url": "https://arxiv.org/abs/2502.09992",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2502.09992",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "llama3-2024"
       ]
     },
     {
@@ -11383,7 +11522,8 @@
       ],
       "parents": [
         "a-lab-2023",
-        "ddpm-2020"
+        "ddpm-2020",
+        "mattersim-2024"
       ]
     },
     {
@@ -11420,6 +11560,41 @@
         "dust3r-2024",
         "colmap-sfm-2016",
         "vit-2020"
+      ]
+    },
+    {
+      "id": "block-diffusion-2025",
+      "title": "Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models",
+      "titleZh": "Block Diffusion：块级自回归与离散扩散混合语言模型",
+      "shortLabel": "Block Diffusion",
+      "year": 2025,
+      "month": 3,
+      "pillar": "foundation",
+      "domain": "llm",
+      "track": "llm-arch",
+      "tier": 2,
+      "award": "ICLR 2025 Oral",
+      "authors": "Marianne Arriola, Aaron Gokaslan, Justin T. Chiu, Zhihan Yang, Volodymyr Kuleshov, et al.",
+      "org": "Cornell University / NYU",
+      "venue": "ICLR 2025 Oral",
+      "summary": "在块间保持自回归因果复用 KV Cache、块内执行并行离散扩散去噪，一举攻克纯扩散语言模型难以变长生成与无法复用 KV 缓存的两大工程死穴，刷新离散扩散似然度 SOTA。",
+      "impact": "成为后续 Mercury、LLaDA 2.x 与 DFlash 投机解码共同采纳的标准块扩散底座",
+      "tags": [
+        "dLLM",
+        "Block Diffusion",
+        "KV Cache"
+      ],
+      "url": "https://arxiv.org/abs/2503.09573",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2503.09573",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "llada-2025",
+        "transformer-2017"
       ]
     },
     {
@@ -11751,6 +11926,39 @@
       ]
     },
     {
+      "id": "a2a-protocol-2025",
+      "title": "Agent2Agent (A2A) Open Interoperability Protocol",
+      "titleZh": "A2A 协议：跨框架多智能体发现与协同开放标准",
+      "shortLabel": "A2A 智能体协议",
+      "year": 2025,
+      "month": 4,
+      "pillar": "foundation",
+      "domain": "agents",
+      "track": "agent-multi",
+      "tier": 1,
+      "authors": "Google Cloud & Linux Foundation A2A Contributors",
+      "org": "Google / Linux Foundation",
+      "venue": "Linux Foundation Open Standard",
+      "summary": "与连接工具/上下文的 MCP 互补，定义基于标准 Agent Card、任务生命周期与 JSON-RPC/gRPC/SSE 的端到端多智能体互操作开放协议，并在 2026 年 3 月于 Linux 基金会下迈入 v1.0 行业统一标准。",
+      "impact": "与 MCP 并称智能体生态双柱协议，打通异构企业多智能体网络的发现与协同通信",
+      "tags": [
+        "A2A协议",
+        "多智能体",
+        "开放标准"
+      ],
+      "url": "https://github.com/a2aproject/A2A",
+      "links": [
+        {
+          "label": "GitHub 官方标准仓库",
+          "url": "https://github.com/a2aproject/A2A",
+          "type": "code"
+        }
+      ],
+      "parents": [
+        "mcp-2024"
+      ]
+    },
+    {
       "id": "openai-o3-2025",
       "title": "OpenAI o3 and o4-mini System Card",
       "titleZh": "OpenAI o3 / o4-mini：原生工具与视觉内嵌思考",
@@ -11821,6 +12029,44 @@
       "parents": [
         "llava-2023",
         "siglip2-2025"
+      ]
+    },
+    {
+      "id": "mem0-2025",
+      "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+      "titleZh": "Mem0：图与向量融合的生产级智能体长期记忆系统",
+      "shortLabel": "Mem0 长期记忆",
+      "year": 2025,
+      "month": 4,
+      "pillar": "foundation",
+      "domain": "agents",
+      "track": "agent-tool",
+      "tier": 2,
+      "authors": "Prateek Chhikara, Dev Khant, Saket Aryan, Taranjeet Singh, Deshraj Yadav",
+      "org": "Mem0 AI",
+      "venue": "arXiv 2025",
+      "summary": "设计单遍实体抽取、增量记忆整合与向量+图谱双模检索管道，使智能体无需暴力塞入全量历史上下文，在 LoCoMo 长程记忆评测中以低一个数量级的 Token 成本与延迟显著超越全上下文和传统 RAG。",
+      "impact": "确立智能体独立记忆中间层（Memory Layer）工程范式，广泛用于生产级 Agent",
+      "tags": [
+        "Agent记忆",
+        "图谱记忆",
+        "工程底座"
+      ],
+      "url": "https://arxiv.org/abs/2504.19413",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2504.19413",
+          "type": "paper"
+        },
+        {
+          "label": "GitHub 开源",
+          "url": "https://github.com/mem0ai/mem0",
+          "type": "code"
+        }
+      ],
+      "parents": [
+        "mcp-2024"
       ]
     },
     {
@@ -12374,6 +12620,40 @@
       ]
     },
     {
+      "id": "mercury-dllm-2025",
+      "title": "Mercury: Ultra-Fast Language Models Based on Diffusion",
+      "titleZh": "Mercury：超千 Token/s 商用并行扩散大语言模型",
+      "shortLabel": "Mercury dLLM",
+      "year": 2025,
+      "month": 6,
+      "pillar": "foundation",
+      "domain": "llm",
+      "track": "llm-scaling",
+      "tier": 2,
+      "authors": "Inception Labs, Samar Khanna, Siddhant Kharbanda, Shufan Li, Stefano Ermon, et al.",
+      "org": "Inception Labs / Stanford",
+      "venue": "arXiv 2025",
+      "summary": "推出首个面向代码与对话场景的商用级并行扩散语言模型家族（Mercury Coder），通过块并行粗到细去噪生成多词元，在 Blackwell 等 GPU 上实现每秒 1,000+ tokens 的超高吞吐且保持前沿代码精度。",
+      "impact": "将扩散语言模型从学术验证推向商业高并发极速推理生产阶段",
+      "tags": [
+        "dLLM",
+        "并行解码",
+        "代码生成"
+      ],
+      "url": "https://arxiv.org/abs/2506.17298",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2506.17298",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "llada-2025",
+        "block-diffusion-2025"
+      ]
+    },
+    {
       "id": "boltz2-2025",
       "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
       "titleZh": "Boltz-2：开源联合复合物结构与结合亲和力预测模型",
@@ -12547,6 +12827,74 @@
       ],
       "parents": [
         "tau-bench-2024"
+      ]
+    },
+    {
+      "id": "pi3-2025",
+      "title": "$\\pi^3$: Permutation-Equivariant Visual Geometry Learning",
+      "titleZh": "π³：彻底消除首帧参考偏置的置换等变视觉几何大模型",
+      "shortLabel": "π³ (Pi3)",
+      "year": 2025,
+      "month": 7,
+      "pillar": "visual-embodied",
+      "domain": "3d-spatial",
+      "track": "3d-slam",
+      "tier": 1,
+      "authors": "Yifan Wang, Jianjun Zhou, Haoyi Zhu, Chunhua Shen, Tong He, et al.",
+      "org": "Shanghai AI Lab / Zhejiang Univ.",
+      "venue": "arXiv 2025",
+      "summary": "一举攻克 DUSt3R/VGGT 依赖特定首帧参考视角所引入的对齐偏置与鲁棒性劣化难题，设计严格置换等变网络直接预测相对仿射不变相机位姿与局部尺度不变点图，训练收敛速度与跨集精度全线刷新。",
+      "impact": "确立“无参考帧偏置的纯对称置换等变”下一代前馈多视图几何范式",
+      "tags": [
+        "置换等变",
+        "多视图几何",
+        "前馈3D"
+      ],
+      "url": "https://arxiv.org/abs/2507.13347",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2507.13347",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "dust3r-2024",
+        "vggt-2025"
+      ]
+    },
+    {
+      "id": "streamvggt-2025",
+      "title": "Streaming 4D Visual Geometry Transformer",
+      "titleZh": "StreamVGGT：基于历史 KV 缓存记忆的实时因果 4D 几何 Transformer",
+      "shortLabel": "StreamVGGT",
+      "year": 2025,
+      "month": 7,
+      "pillar": "visual-embodied",
+      "domain": "3d-spatial",
+      "track": "3d-slam",
+      "tier": 2,
+      "authors": "Dong Zhuo, Wenzhao Zheng, Jiahe Guo, Yuqi Wu, Jie Zhou, Jiwen Lu",
+      "org": "Tsinghua University",
+      "venue": "arXiv 2025",
+      "summary": "把离线全序列输入的 VGGT 改造为时空因果 Transformer，将过往帧几何 token 沉淀为可增量检索的隐式 KV Cache 记忆，以实时低延迟持续追踪并重建流式视频 4D 几何结构。",
+      "impact": "将 VGGT 级别强几何先验带入低延迟在线 SLAM 与实时 4D 空间理解场景",
+      "tags": [
+        "流式4D",
+        "VGGT",
+        "在线SLAM"
+      ],
+      "url": "https://arxiv.org/abs/2507.11539",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2507.11539",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "vggt-2025",
+        "cut3r-2025"
       ]
     },
     {
@@ -12796,6 +13144,106 @@
       ],
       "parents": [
         "genie2-2024"
+      ]
+    },
+    {
+      "id": "inner-speech-bci-2025",
+      "title": "Inner speech in motor cortex and implications for speech neuroprostheses",
+      "titleZh": "运动皮层静默“内心独白（Inner Speech）”高保真神经解码与隐私锁",
+      "shortLabel": "内心独白 BCI",
+      "year": 2025,
+      "month": 8,
+      "pillar": "science",
+      "domain": "bci",
+      "track": "bci-decode",
+      "tier": 1,
+      "authors": "Erin M. Kunz, Benyamin Abramovich Krasa, Foram Kamdar, Francis R. Willett, Jaimie M. Henderson, et al.",
+      "org": "Stanford University / HHMI",
+      "venue": "Cell 2025",
+      "summary": "首次证实运动皮层不仅编码发声尝试，亦以相似但更低强度的空间表征编码完全静默的想象“内心语音”；通过设计私密唤醒词口令解锁实时解码，在 12.5 万词表下达到 74% 准确率并守住意念隐私边界。",
+      "impact": "发表于 Cell，突破“无需费力试图张口发声”的纯意念语音解码与 BCI 心理隐私安全机制",
+      "tags": [
+        "内心独白解码",
+        "隐私机制",
+        "Cell 2025"
+      ],
+      "url": "https://doi.org/10.1016/j.cell.2025.06.015",
+      "links": [
+        {
+          "label": "Cell 原文 (DOI)",
+          "url": "https://doi.org/10.1016/j.cell.2025.06.015",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "speech-neuroprosthesis-2023"
+      ]
+    },
+    {
+      "id": "g-cut3r-2025",
+      "title": "G-CUT3R: Guided 3D Reconstruction with Camera and Depth Prior Integration",
+      "titleZh": "G-CUT3R：融合相机与深度几何先验的可控流式 3D 重建",
+      "shortLabel": "G-CUT3R",
+      "year": 2025,
+      "month": 8,
+      "pillar": "visual-embodied",
+      "domain": "3d-spatial",
+      "track": "3d-slam",
+      "tier": 2,
+      "authors": "Ramil Khafizov, Artem Komarichev, Ruslan Rakhimov, Peter Wonka, Evgeny V. Burnaev",
+      "org": "KAUST / Skoltech",
+      "venue": "arXiv 2025",
+      "summary": "在持久状态流式 3D 模型 CUT3R 中引入轻量零卷积调制编码器，无缝吸纳可选已知深度、相机内参或外参位姿先验，有效遏制压缩隐状态在长序列上的几何遗忘与尺度漂移。",
+      "impact": "补齐流式神经 3D 重建在传感器先验可控注入与长程稳定性上的关键短板",
+      "tags": [
+        "传感器先验",
+        "流式3D",
+        "零卷积"
+      ],
+      "url": "https://arxiv.org/abs/2508.11379",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2508.11379",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "cut3r-2025"
+      ]
+    },
+    {
+      "id": "memory-r1-2025",
+      "title": "Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning",
+      "titleZh": "Memory-R1：基于强化学习的智能体外部记忆主动增删改查",
+      "shortLabel": "Memory-R1",
+      "year": 2025,
+      "month": 8,
+      "pillar": "foundation",
+      "domain": "agents",
+      "track": "agent-tool",
+      "tier": 2,
+      "authors": "Sikuan Yan, Xiufeng Yang, Zuchao Huang, Ercong Nie, Zifeng Ding, et al.",
+      "org": "LMU Munich / Multi-Inst",
+      "venue": "arXiv 2025",
+      "summary": "将记忆管理视为强化学习序列决策：分别采用 PPO 与 GRPO 训练 Memory Manager 主动对外部记忆库执行 ADD/UPDATE/DELETE/NOOP 动作并联合推理检索，彻底取代僵化的启发式记忆规则。",
+      "impact": "开创用结果驱动 RL（RL for Memory）端到端塑造 Agent 记忆读写策略的先河",
+      "tags": [
+        "RL记忆控制",
+        "Agent记忆",
+        "GRPO"
+      ],
+      "url": "https://arxiv.org/abs/2508.19828",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2508.19828",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "mem0-2025",
+        "deepseek-r1-2025"
       ]
     },
     {
@@ -13198,6 +13646,40 @@
       ]
     },
     {
+      "id": "ouro-looplm-2025",
+      "title": "Scaling Latent Reasoning via Looped Language Models",
+      "titleZh": "Ouro (LoopLM)：基于循环深度Transformer的原生潜空间推理缩放",
+      "shortLabel": "Ouro LoopLM",
+      "year": 2025,
+      "month": 10,
+      "pillar": "foundation",
+      "domain": "llm",
+      "track": "llm-arch",
+      "tier": 2,
+      "authors": "Rui-Jie Zhu, Zixuan Wang, Kai Hua, Tianyu Zhang, ByteDance Seed, et al.",
+      "org": "ByteDance Seed / UC Santa Cruz",
+      "venue": "arXiv 2025",
+      "summary": "在预训练阶段直接令 Transformer 隐藏状态在共享层间循环迭代多次，并引入熵正则动态早退机制，将推理“思考深度”直接内嵌进权重前向计算而非消耗冗长 CoT 文本，2.6B 参数媲美 12B 稠密模型。",
+      "impact": "代表“隐式潜空间循环推理（LoopLM）”新架构范式，显著提升知识组合与参数效率",
+      "tags": [
+        "LoopLM",
+        "潜空间推理",
+        "架构创新"
+      ],
+      "url": "https://arxiv.org/abs/2510.25741",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2510.25741",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "transformer-2017",
+        "deepseek-r1-2025"
+      ]
+    },
+    {
       "id": "gemini-robotics-15-2025",
       "title": "Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer",
       "titleZh": "Gemini Robotics 1.5：融合思考型 VLA 与跨本体运动迁移的具身智能体",
@@ -13261,6 +13743,40 @@
       ],
       "parents": [
         "visual-cortex-1024ch-2020"
+      ]
+    },
+    {
+      "id": "deepseekmath-v2-2025",
+      "title": "DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning",
+      "titleZh": "DeepSeekMath-V2：面向自验证严谨定理证明的生成-校验闭环推理",
+      "shortLabel": "DeepSeekMath-V2",
+      "year": 2025,
+      "month": 11,
+      "pillar": "foundation",
+      "domain": "reasoning",
+      "track": "rl-reasoning",
+      "tier": 1,
+      "authors": "Zhihong Shao, Yuxiang Luo, Chengda Lu, Z. Z. Ren, DeepSeek-AI, et al.",
+      "org": "DeepSeek-AI",
+      "venue": "arXiv 2025",
+      "summary": "针对“只核验最终数值答案”的 RLVR 无法保证过程严谨与无法训练定理证明的瓶颈，构建高保真证明校验器并用其奖励生成模型自检纠错、扩展验证侧算力自动标注难题，一举夺得 IMO 2025 金牌水准与 Putnam 118/120。",
+      "impact": "推动数学推理 RL 从“唯结果正确率”全面升级为“逐步过程可自验证明”",
+      "tags": [
+        "自验证推理",
+        "定理证明",
+        "RLVR"
+      ],
+      "url": "https://arxiv.org/abs/2511.22570",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2511.22570",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "deepseekmath-grpo-2024",
+        "deepseek-r1-2025"
       ]
     },
     {
@@ -13328,6 +13844,79 @@
       ],
       "parents": [
         "pi05-2025"
+      ]
+    },
+    {
+      "id": "sam3d-2025",
+      "title": "SAM 3D: 3Dfy Anything in Images",
+      "titleZh": "SAM 3D：自然图像万物单图提示式精细 3D 几何与纹理重建",
+      "shortLabel": "SAM 3D",
+      "year": 2025,
+      "month": 11,
+      "pillar": "visual-embodied",
+      "domain": "3d-spatial",
+      "track": "3d-recon",
+      "tier": 1,
+      "authors": "SAM 3D Team, Xingyu Chen, Fu-Jen Chu, Pierre Gleize, Weiyao Wang, et al.",
+      "org": "Meta Superintelligence Labs (FAIR)",
+      "venue": "arXiv 2025",
+      "summary": "将 Segment Anything（SAM）万物分割交互推广至三维世界：由海量人机闭环数据飞轮与合成数据联合驱动，仅凭自然杂乱场景中的单张图像掩码提示即可直接输出完整 3D 物体几何、高精度纹理与空间布局。",
+      "impact": "构建单图万物三维化基础大模型，直接衍生 SAM 3D Body 等三维交互系列",
+      "tags": [
+        "SAM 3D",
+        "单图3D生成",
+        "视觉基础模型"
+      ],
+      "url": "https://arxiv.org/abs/2511.16624",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2511.16624",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "sam2-2024",
+        "3dgs-2023"
+      ]
+    },
+    {
+      "id": "boltzgen-2025",
+      "title": "BoltzGen: Toward Universal Binder Design",
+      "titleZh": "BoltzGen：统一全原子折叠预测与通用生物大分子结合剂生成模型",
+      "shortLabel": "BoltzGen",
+      "year": 2025,
+      "month": 11,
+      "pillar": "science",
+      "domain": "ai4sci",
+      "track": "sci-bio",
+      "tier": 2,
+      "authors": "Hannes Stark, Felix Faltings, MinGyu Choi, Yuxin Xie, Eunsu Hur, et al.",
+      "org": "MIT / Harvard",
+      "venue": "bioRxiv 2025",
+      "summary": "首次将全原子生物分子结构预测（Folding）与多模态从头结合剂设计（Binder Design）统一进同一个扩散生成基座模型，借助灵活结构约束声明语言一站式生成纳米抗体、环肽与蛋白结合分子且经多组湿实验命中验证。",
+      "impact": "打破预测与设计模型割裂，树立全原子通用生物分子按需生成新范式",
+      "tags": [
+        "蛋白质生成",
+        "纳米抗体设计",
+        "全原子扩散"
+      ],
+      "url": "https://doi.org/10.1101/2025.11.20.689494",
+      "links": [
+        {
+          "label": "bioRxiv 原文 (DOI)",
+          "url": "https://doi.org/10.1101/2025.11.20.689494",
+          "type": "paper"
+        },
+        {
+          "label": "GitHub 开源",
+          "url": "https://github.com/HannesStark/boltzgen",
+          "type": "code"
+        }
+      ],
+      "parents": [
+        "boltz2-2025",
+        "rfdiffusion-2023"
       ]
     },
     {
@@ -13536,6 +14125,40 @@
       ]
     },
     {
+      "id": "rlm-2025",
+      "title": "Recursive Language Models",
+      "titleZh": "递归语言模型（RLM）：将超长上下文外部代码化与递归自调用",
+      "shortLabel": "RLM 递归模型",
+      "year": 2025,
+      "month": 12,
+      "pillar": "foundation",
+      "domain": "llm",
+      "track": "llm-scaling",
+      "tier": 1,
+      "authors": "Alex L. Zhang, Tim Kraska, Omar Khattab",
+      "org": "MIT CSAIL",
+      "venue": "arXiv 2025",
+      "summary": "突破单纯堆叠注意力窗口必然触发的“上下文腐烂（Context Rot）”魔咒：将任意规模提示视作 Python REPL 外部环境，由模型编写代码拆解、检索并递归调用自身子实例，无损处理超原生窗口百倍输入。",
+      "impact": "确立“推理时递归代码调用替代硬塞超长窗口”的长程计算新范式",
+      "tags": [
+        "RLM",
+        "无限上下文",
+        "测试时扩展"
+      ],
+      "url": "https://arxiv.org/abs/2512.24601",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2512.24601",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "transformer-2017",
+        "openai-o3-2025"
+      ]
+    },
+    {
       "id": "vl-jepa-2025",
       "title": "VL-JEPA: Joint Embedding Predictive Architecture for Vision-language",
       "titleZh": "VL-JEPA：非自回归潜空间语义预测的视觉-语言新范式",
@@ -13569,6 +14192,74 @@
         "vjepa2-2025",
         "siglip2-2025",
         "llm-jepa-2025"
+      ]
+    },
+    {
+      "id": "llada2-2025",
+      "title": "LLaDA2.0: Scaling Up Diffusion Language Models to 100B",
+      "titleZh": "LLaDA 2.0：借助热启动转换扩展至千亿级 MoE 扩散语言模型",
+      "shortLabel": "LLaDA 2.0",
+      "year": 2025,
+      "month": 12,
+      "pillar": "foundation",
+      "domain": "llm",
+      "track": "llm-scaling",
+      "tier": 2,
+      "authors": "Tiwei Bie, Maosong Cao, Kun Chen, Lun Du, Ant Group, et al.",
+      "org": "Ant Group / Renmin Univ.",
+      "venue": "arXiv 2025",
+      "summary": "提出渐进式三阶段块级 WSD 训练策略，将预训练自回归 MoE 基座高效转化为最高 100B 总参数的 LLaDA2.0-flash 扩散大模型，以极低转化成本解锁千亿级非自回归并行生成。",
+      "impact": "打通 AR 预训练遗产向千亿规模扩散语言模型的低成本演进路径",
+      "tags": [
+        "dLLM",
+        "100B MoE",
+        "规模扩展"
+      ],
+      "url": "https://arxiv.org/abs/2512.15745",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2512.15745",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "llada-2025",
+        "block-diffusion-2025"
+      ]
+    },
+    {
+      "id": "vigs-slam-2025",
+      "title": "VIGS-SLAM: Visual Inertial Gaussian Splatting SLAM",
+      "titleZh": "VIGS-SLAM：紧耦合 IMU 惯导与三维高斯泼溅的实时 SLAM",
+      "shortLabel": "VIGS-SLAM",
+      "year": 2025,
+      "month": 12,
+      "pillar": "visual-embodied",
+      "domain": "3d-spatial",
+      "track": "3d-slam",
+      "tier": 2,
+      "authors": "Zihan Zhu, Wei Zhang, Moyang Li, Norbert Haala, Marc Pollefeys, Daniel Barath",
+      "org": "ETH Zurich / Microsoft",
+      "venue": "ECCV 2026",
+      "summary": "打破此前 3DGS-SLAM 仅依赖纯视觉而易在快速运动模糊或弱纹理走廊失跟的局限，建立鲁棒惯导初始化与时变零偏联合可微优化管线，在真实高速与弱纹理环境下实现高精度实时 3DGS 追踪与建图。",
+      "impact": "ECCV 2026 代表作，确立视觉-惯导紧耦合高斯 SLAM 在工程鲁棒性上的新标杆",
+      "tags": [
+        "视觉惯导SLAM",
+        "3DGS-SLAM",
+        "ECCV 2026"
+      ],
+      "url": "https://arxiv.org/abs/2512.02293",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2512.02293",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "3dgs-2023",
+        "monogs-2024"
       ]
     },
     {
@@ -14232,6 +14923,74 @@
       ]
     },
     {
+      "id": "aletheia-math-2026",
+      "title": "Towards Autonomous Mathematics Research",
+      "titleZh": "Aletheia：具备真伪自查与拒答阈值的自主数学研究智能体",
+      "shortLabel": "Aletheia 自主数学",
+      "year": 2026,
+      "month": 2,
+      "pillar": "foundation",
+      "domain": "reasoning",
+      "track": "rl-reasoning",
+      "tier": 1,
+      "authors": "Tony Feng, Trieu H. Trinh, Garrett Bingham, Dawsen Hwang, Google DeepMind, et al.",
+      "org": "Google DeepMind",
+      "venue": "arXiv 2026",
+      "summary": "基于 Gemini Deep Think 构建生成-自然语言校对-迭代修正闭环与显式幻觉拦截机制，自主攻克 6/10 项未公开 FirstProof 科研引理与 4 个公开 Erdős 猜想，并首次在无人类干预下独立完成前沿算术几何研究论文。",
+      "impact": "标志 AI 数学能力正式跨越竞赛题库边界，迈入原创级学术研究自主发现",
+      "tags": [
+        "自主数学研究",
+        "自验证闭环",
+        "DeepMind"
+      ],
+      "url": "https://arxiv.org/abs/2602.10177",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2602.10177",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "alphaproof-2025",
+        "deepseekmath-v2-2025"
+      ]
+    },
+    {
+      "id": "dflash-2026",
+      "title": "DFlash: Block Diffusion for Flash Speculative Decoding",
+      "titleZh": "DFlash：基于轻量块扩散的单前向并行投机解码",
+      "shortLabel": "DFlash 投机",
+      "year": 2026,
+      "month": 2,
+      "pillar": "foundation",
+      "domain": "infra",
+      "track": "infra-serve",
+      "tier": 2,
+      "authors": "Jian Chen, Yesheng Liang, Zhijian Liu",
+      "org": "UC San Diego / NVIDIA",
+      "venue": "arXiv 2026",
+      "summary": "颠覆传统自回归投机草稿头仍需逐 Token 串行生成的限制，设计轻量块扩散（Block Diffusion）草稿器单次前向并行吐出多 Token 候选块再由目标模型一次性检验，无损加速最高超 6 倍且全面胜过 EAGLE-3。",
+      "impact": "将非自回归块扩散引入自回归推理系统，刷新高吞吐无损投机解码上限",
+      "tags": [
+        "投机解码",
+        "Block Diffusion",
+        "推理加速"
+      ],
+      "url": "https://arxiv.org/abs/2602.06036",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2602.06036",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "block-diffusion-2025",
+        "eagle3-2025"
+      ]
+    },
+    {
       "id": "glm5-2026",
       "title": "GLM-5: from Vibe Coding to Agentic Engineering",
       "titleZh": "GLM-5：面向工程级智能体的 744B 稀疏 MoE 旗舰",
@@ -14335,6 +15094,39 @@
       ]
     },
     {
+      "id": "llada21-2026",
+      "title": "LLaDA2.1: Speeding Up Text Diffusion via Token Editing",
+      "titleZh": "LLaDA 2.1：融合 Token-to-Token 纠错编辑的极速文本扩散",
+      "shortLabel": "LLaDA 2.1",
+      "year": 2026,
+      "month": 2,
+      "pillar": "foundation",
+      "domain": "llm",
+      "track": "llm-arch",
+      "tier": 2,
+      "authors": "Tiwei Bie, Maosong Cao, Xiang Cao, Bingsen Chen, Ant Group, et al.",
+      "org": "Ant Group / Renmin Univ.",
+      "venue": "arXiv 2026",
+      "summary": "突破传统 Mask-to-Token 单向去噪，将可逆 Token-to-Token（T2T）草稿编辑与 M2T 扩散统一联合训练并引入多步扩散强化学习，实现极速并发输出下的自我纠偏与推理提升。",
+      "impact": "标志扩散大模型进化至“并行草拟 + 在线自编辑纠错”新高度",
+      "tags": [
+        "dLLM",
+        "Token Editing",
+        "并行解码"
+      ],
+      "url": "https://arxiv.org/abs/2602.08676",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2602.08676",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "llada2-2025"
+      ]
+    },
+    {
       "id": "sam3d-body-2026",
       "title": "SAM 3D Body: Robust Full-Body Human Mesh Recovery",
       "titleZh": "SAM 3D Body：单图提示式全身 3D 人体网格重建",
@@ -14365,7 +15157,8 @@
       ],
       "parents": [
         "sam2-2024",
-        "sam3-2025"
+        "sam3-2025",
+        "sam3d-2025"
       ]
     },
     {
@@ -14434,6 +15227,40 @@
       "parents": [
         "groot-n1-2025",
         "cosmos-2025"
+      ]
+    },
+    {
+      "id": "geometry-similarity-2026",
+      "title": "Geometry-aware similarity metrics for neural representations on Riemannian and statistical manifolds",
+      "titleZh": "黎曼与统计流形上的神经网络表征几何相似性度量",
+      "shortLabel": "神经流形相似性",
+      "year": 2026,
+      "month": 3,
+      "pillar": "foundation",
+      "domain": "reasoning",
+      "track": "rl-align",
+      "tier": 1,
+      "award": "NeurIPS 2026 最佳论文奖 (Best Paper)",
+      "authors": "N. Alex Cayco-Gajic, Arthur Pellegrino",
+      "org": "École Normale Supérieure (ENS Paris)",
+      "venue": "NeurIPS 2026",
+      "summary": "系统剖析欧氏空间线性表征对齐测度在弯曲神经激活流形与离散概率空间下的失真，引入基于黎曼测地线与 Fisher 信息几何的严密相似性度量体系，揭示异构大模型收敛同构表征的深层几何规律。",
+      "impact": "获 NeurIPS 2026 最佳论文奖，为大模型机理可解释性与表征对齐提供严密几何数学底座",
+      "tags": [
+        "机理可解释",
+        "黎曼流形",
+        "NeurIPS 2026"
+      ],
+      "url": "https://arxiv.org/abs/2603.28764",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2603.28764",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "transformer-2017"
       ]
     },
     {
@@ -14886,7 +15713,9 @@
       "parents": [
         "vggt-2025",
         "mast3r-2024",
-        "colmap-sfm-2016"
+        "colmap-sfm-2016",
+        "cut3r-2025",
+        "pi3-2025"
       ]
     },
     {
@@ -14988,6 +15817,39 @@
       "parents": [
         "seedance15-2025",
         "sora2-2025"
+      ]
+    },
+    {
+      "id": "virtual-cell-4d-2026",
+      "title": "Bringing the genetically minimal cell to life on a computer in 4D",
+      "titleZh": "4D 全周期极简虚拟细胞：纳米尺度计算机重演生命复制与分裂",
+      "shortLabel": "4D 极简虚拟细胞",
+      "year": 2026,
+      "month": 4,
+      "pillar": "science",
+      "domain": "ai4sci",
+      "track": "sci-bio",
+      "tier": 1,
+      "authors": "Zane R. Thornburg, Andrew Maytin, Jiwoong Kwon, John I. Glass, Taekjip Ha, Zaida Luthey-Schulten, et al.",
+      "org": "UIUC / JCVI / Harvard",
+      "venue": "Cell 2026",
+      "summary": "在时空四维（3D+Time）纳米分辨尺度完整模拟极简合成细菌 JCVI-syn3A 长达 100 分钟的整个细胞生命周期，打通基因组复制、转录翻译、代谢网络动态流、细胞膜形变与分裂的跨尺度机理-数据联合模拟。",
+      "impact": "登上 Cell 的里程碑工作，标志着全细胞高精度计算模拟（Virtual Cell）迈入 4D 物理全周期时代",
+      "tags": [
+        "Virtual Cell",
+        "4D模拟",
+        "Cell 2026"
+      ],
+      "url": "https://doi.org/10.1016/j.cell.2026.02.009",
+      "links": [
+        {
+          "label": "Cell 原文 (DOI)",
+          "url": "https://doi.org/10.1016/j.cell.2026.02.009",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "alphafold3-2024"
       ]
     },
     {
@@ -15095,6 +15957,41 @@
       ]
     },
     {
+      "id": "tensordex-2026",
+      "title": "TensorDex: A Compact, Tensor-Centric Storage System for Modern AI Models",
+      "titleZh": "TensorDex：面向现代大模型仓库的张量级无损差分存储系统",
+      "shortLabel": "TensorDex",
+      "year": 2026,
+      "month": 4,
+      "pillar": "foundation",
+      "domain": "infra",
+      "track": "infra-serve",
+      "tier": 2,
+      "award": "SOSP 2026 杰出产物奖 (Distinguished Artifact)",
+      "authors": "Tingfeng Lan, Zirui Wang, Yunjia Zheng, Zhaoyuan Su, Juncheng Yang, Yue Cheng",
+      "org": "University of Virginia / Harvard",
+      "venue": "SOSP 2026",
+      "summary": "直击大模型微调衍生版本引发的 PB 级仓库权重冗余难题，抛弃整文件或盲目块切分方案，在单个张量粒度结合紧凑比特指纹与增量多中心聚类执行无损差分压缩，大幅削减模型库存储与分发成本。",
+      "impact": "获 SOSP 2026 杰出产物奖，为 Hugging Face 级海量微调权重托管建立张量原生存储底座",
+      "tags": [
+        "AI存储",
+        "张量压缩",
+        "SOSP 2026"
+      ],
+      "url": "https://arxiv.org/abs/2604.17104",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2604.17104",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "lora-2021",
+        "llama3-2024"
+      ]
+    },
+    {
       "id": "transformers-succinct-2026",
       "title": "Transformers are Inherently Succinct",
       "titleZh": "Transformer 内在简洁性的形式化表达理论证明",
@@ -15195,7 +16092,8 @@
       ],
       "parents": [
         "qwen3-2025",
-        "bagel-2025"
+        "bagel-2025",
+        "gated-deltanet-2024"
       ]
     },
     {
@@ -15230,6 +16128,45 @@
       "parents": [
         "mobile-robotic-chemist-2020",
         "delocalized-self-driving-lab-2024"
+      ]
+    },
+    {
+      "id": "autonomous-perovskite-2026",
+      "title": "Autonomous closed-loop framework for reproducible perovskite solar cells",
+      "titleZh": "AI 自主闭环实验发现并可复制制造 >27% 钙钛矿光伏器件",
+      "shortLabel": "自主闭环钙钛矿",
+      "year": 2026,
+      "month": 5,
+      "pillar": "science",
+      "domain": "materials",
+      "track": "mat-auto",
+      "tier": 1,
+      "authors": "Danpeng Gao, Shuaihua Lu, Chunlei Zhang, Samuel D. Stranks, Xiao Cheng Zeng, Zonglong Zhu, et al.",
+      "org": "CityU HK / Cambridge / HKUST",
+      "venue": "Nature 2026",
+      "summary": "融合主动机器学习配方优化与自动化高通量制膜机器人平台，建立涵盖工艺误差与长程环境漂移的多目标闭环发现流，自主锁定超 27% 光电转换效率且批间高度可复现的钙钛矿制备协议。",
+      "impact": "登上 Nature，验证 AI 自主实验实验室已能稳定交付顶尖复杂光电子制造工艺",
+      "tags": [
+        "自主材料实验室",
+        "闭环制造",
+        "Nature 2026"
+      ],
+      "url": "https://www.nature.com/articles/s41586-026-10482-y",
+      "links": [
+        {
+          "label": "Nature 原文",
+          "url": "https://www.nature.com/articles/s41586-026-10482-y",
+          "type": "paper"
+        },
+        {
+          "label": "DOI 永久链接",
+          "url": "https://doi.org/10.1038/s41586-026-10482-y",
+          "type": "venue"
+        }
+      ],
+      "parents": [
+        "mattersim-2024",
+        "sdl-reaction-opt-2026"
       ]
     },
     {
@@ -15828,6 +16765,39 @@
       ]
     },
     {
+      "id": "lm26-fusion-2026",
+      "title": "The science of compressional heating on the LM26 magnetized target fusion experiment",
+      "titleZh": "LM26 固态液锂衬套磁化靶压缩聚变等离子体加热实验",
+      "shortLabel": "LM26 磁靶压缩",
+      "year": 2026,
+      "month": 6,
+      "pillar": "science",
+      "domain": "energy",
+      "track": "en-fusion",
+      "tier": 2,
+      "authors": "S. J. Howard, D. P. Brennan, K. Epp, P. Forysinski, Michel Laberge, et al.",
+      "org": "General Fusion",
+      "venue": "Nuclear Fusion 2026",
+      "summary": "在 LM26 大规模磁化靶聚变装置上利用电磁内爆固态锂衬套对球形托卡马克等离子体施加快速磁通压缩加热，系统观测密温跃升、电子温度翻倍与中子产额攀升，验证紧凑低成本商业聚变工程新路线。",
+      "impact": "证明惯性与磁约束混合（MTF）机械压缩路线在实际大型球环中的可行性",
+      "tags": [
+        "磁靶聚变",
+        "球形托卡马克",
+        "商业聚变"
+      ],
+      "url": "https://arxiv.org/abs/2606.23974",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2606.23974",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "east-density-free-2026"
+      ]
+    },
+    {
       "id": "twisted-trilayer-graphene-2026",
       "title": "Link between thermodynamic correlation signatures and superconductivity in twisted trilayer graphene",
       "titleZh": "扫描单电子晶体管揭示转角三层石墨烯热力学强关联与超导耦合",
@@ -16151,6 +17121,40 @@
       "parents": [
         "ibm-eagle-utility-2023",
         "google-willow-2024"
+      ]
+    },
+    {
+      "id": "syntnpb-2026",
+      "title": "Structure and evolution-guided design of minimal RNA-guided nucleases",
+      "titleZh": "SynTnpB：结构与进化引导设计的超微型高活性 CRISPR 核酸酶",
+      "shortLabel": "SynTnpB 微核酸酶",
+      "year": 2026,
+      "month": 7,
+      "pillar": "science",
+      "domain": "life",
+      "track": "life-gene",
+      "tier": 1,
+      "authors": "Petr Skopintsev, Isabel Esain-Garcia, Evan C. DeTurk, Jennifer A. Doudna, et al.",
+      "org": "UC Berkeley / IGI",
+      "venue": "Science 2026",
+      "summary": "诺奖得主 Jennifer Doudna 团队结合蛋白语言模型进化先验与冷冻电镜结构引导，从原始转座子核酸酶重编程设计出超微型合成酶 SynTnpB——体积远小于天然 Cas9、易于单 AAV 病毒载体包装，同时在人源细胞实现极高精准基因编辑活性。",
+      "impact": "发表于 Science，一举破解基因治疗“Cas9 体积过大难以递送”的十年瓶颈",
+      "tags": [
+        "SynTnpB",
+        "微型CRISPR",
+        "Science 2026"
+      ],
+      "url": "https://doi.org/10.1126/science.aed6123",
+      "links": [
+        {
+          "label": "Science 原文 (DOI)",
+          "url": "https://doi.org/10.1126/science.aed6123",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "crispr-cas9-2012",
+        "esm3-2025"
       ]
     },
     {
@@ -16663,6 +17667,45 @@
       ]
     },
     {
+      "id": "dwave-erasure-2026",
+      "title": "An entangling gate for dual-rail erasure qubits",
+      "titleZh": "双轨腔体超导擦除量子比特高速高保真两比特纠缠门",
+      "shortLabel": "双轨擦除纠缠门",
+      "year": 2026,
+      "month": 8,
+      "pillar": "science",
+      "domain": "quantum",
+      "track": "q-ec",
+      "tier": 2,
+      "authors": "Nitish Mehta, James D. Teoh, Taewan Noh, Robert J. Schoelkopf, et al.",
+      "org": "Quantum Circuits / D-Wave / Yale",
+      "venue": "Nature 2026",
+      "summary": "在超导双轨微波腔平台首次演示高速高保真原生两比特纠缠门，硬件实时探测主流光子损失并将其精准转化为已知位置的“擦除错误”，大幅压低表面码容错阈值与物理比特开销。",
+      "impact": "发表于 Nature，验证“硬件级错误转化”显著降低超导量子纠错硬件冗余",
+      "tags": [
+        "双轨擦除比特",
+        "量子纠错",
+        "Nature 2026"
+      ],
+      "url": "https://www.nature.com/articles/s41586-026-10822-y",
+      "links": [
+        {
+          "label": "Nature 原文",
+          "url": "https://www.nature.com/articles/s41586-026-10822-y",
+          "type": "paper"
+        },
+        {
+          "label": "DOI 永久链接",
+          "url": "https://doi.org/10.1038/s41586-026-10822-y",
+          "type": "venue"
+        }
+      ],
+      "parents": [
+        "gkp-breakeven-2023",
+        "erasure-neutral-atom-2026"
+      ]
+    },
+    {
       "id": "in-vivo-tcell-crispr-screen-2026",
       "title": "In vivo genome-wide CRISPR screens of human T cells in solid tumours",
       "titleZh": "实体瘤微环境内人源 T 细胞全基因组体内 CRISPR 筛选",
@@ -17020,6 +18063,40 @@
       ]
     },
     {
+      "id": "camg-rl-2026",
+      "title": "Coding Agent Memory Post-training: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via Reinforcement Learning",
+      "titleZh": "CAMG-RL：基于持久化文件系统后训练的编码智能体长程记忆",
+      "shortLabel": "CAMG-RL 记忆",
+      "year": 2026,
+      "month": 9,
+      "pillar": "foundation",
+      "domain": "agents",
+      "track": "agent-tool",
+      "tier": 2,
+      "authors": "Lirui Luo, Kelong Mao, Heming Xia, Rongqing Li, Zhiyuan Liu, et al.",
+      "org": "Renmin Univ. / Multi-Inst",
+      "venue": "arXiv 2026",
+      "summary": "构建 Coding Agent Memory Gym 评测套件，通过异步强化学习后训练让编码代理把原生 Shell 与持久化工作区文件读写转化为“工作-情景一体记忆”，在跨上下文软件工程任务上大幅减少冗余探索与遗忘。",
+      "impact": "以“原生文件系统即第一公民记忆”解决长程 Coding Agent 上下文边界难题",
+      "tags": [
+        "编码代理",
+        "文件记忆",
+        "RL后训练"
+      ],
+      "url": "https://arxiv.org/abs/2609.34422",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2609.34422",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "memory-r1-2025",
+        "swe-rl-2025"
+      ]
+    },
+    {
       "id": "ecomem-2026",
       "title": "ECoMEM: Explicit Concept Memory for Memory-Dependent Robot Control",
       "titleZh": "ECoMEM：面向长程记忆依赖机器人控制的显式概念记忆架构",
@@ -17091,6 +18168,77 @@
       ]
     },
     {
+      "id": "pppl-lawson-2026",
+      "title": "Generalized Lawson-Cordey-Mills Accessibility of Fusion Ignition",
+      "titleZh": "PPPL 广义劳森-科迪点火判据：先加热后加料最优聚变路径",
+      "shortLabel": "广义劳森聚变判据",
+      "year": 2026,
+      "month": 9,
+      "pillar": "science",
+      "domain": "energy",
+      "track": "en-fusion",
+      "tier": 2,
+      "authors": "Luis F. Delgado-Aparicio, Masayuki Ono, Jonathan E. Menard",
+      "org": "Princeton Plasma Physics Laboratory (PPPL)",
+      "venue": "Physical Review Letters 2026",
+      "summary": "将沿用 70 余年的经典劳森判据拓展为自洽的动力学可达性理论框架，精确刻画穿越“科迪鞍点（Cordey Saddle）”的能量壁垒，证明“先高温加热、后加注燃料”较传统方案可大幅削减点火辅助功率门槛。",
+      "impact": "发表于 PRL，为 SPARC 与下一代高场紧凑聚变堆提供精准低能耗点火控制路线图",
+      "tags": [
+        "劳森判据",
+        "核聚变点火",
+        "PRL 2026"
+      ],
+      "url": "https://doi.org/10.1103/mmc9-nzfx",
+      "links": [
+        {
+          "label": "PRL 原文 (DOI)",
+          "url": "https://doi.org/10.1103/mmc9-nzfx",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "east-density-free-2026"
+      ]
+    },
+    {
+      "id": "ultrasound-bci-2026",
+      "title": "Ultrasound Brain–Computer Interfaces for Transcranial Closed-Loop Neuromodulation",
+      "titleZh": "经颅聚焦超声闭环非侵入式深脑神经接口",
+      "shortLabel": "超声闭环 BCI",
+      "year": 2026,
+      "month": 9,
+      "pillar": "science",
+      "domain": "bci",
+      "track": "bci-hw",
+      "tier": 2,
+      "authors": "Chuhao Yin, Juan Tu",
+      "org": "Nanjing University",
+      "venue": "BME Frontiers 2026",
+      "summary": "系统确立兼顾毫米级深脑穿透空间分辨率与实时功能超声读取/聚焦超声神经调控的闭环非侵入式接口范式，避开开颅手术创伤实现对海马等深层核团的双向精准读取与调控。",
+      "impact": "开辟无创经颅深脑高分辨率双向交互（Ultrasonic BCI）新兴硬件前沿",
+      "tags": [
+        "超声BCI",
+        "无创深脑调控",
+        "闭环接口"
+      ],
+      "url": "https://doi.org/10.34133/bmef.0312",
+      "links": [
+        {
+          "label": "BME Frontiers 原文",
+          "url": "https://doi.org/10.34133/bmef.0312",
+          "type": "paper"
+        },
+        {
+          "label": "同期超声BCI框架 (arXiv)",
+          "url": "https://arxiv.org/abs/2604.00349",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "minimally-invasive-uecog-2026"
+      ]
+    },
+    {
       "id": "vggt-gs-slam-2026",
       "title": "VGGT-GS SLAM: Uncalibrated Monocular Gaussian Splatting SLAM with Feed-Forward Priors",
       "titleZh": "VGGT-GS SLAM：融合前馈先验的无标定高斯 SLAM",
@@ -17121,7 +18269,9 @@
       ],
       "parents": [
         "vggt-2025",
-        "monogs-2024"
+        "monogs-2024",
+        "streamvggt-2025",
+        "vigs-slam-2025"
       ]
     },
     {
@@ -17225,6 +18375,84 @@
       "parents": [
         "claude-computer-use-2024",
         "pi07-2026"
+      ]
+    },
+    {
+      "id": "thorium-clock-thu-2026",
+      "title": "A nuclear clock synchronized to 229Th",
+      "titleZh": "清华大学实现 229Th 原子核跃迁同步核钟",
+      "shortLabel": "清华 229Th 核钟",
+      "year": 2026,
+      "month": 10,
+      "pillar": "science",
+      "domain": "quantum",
+      "track": "q-hw",
+      "tier": 1,
+      "award": "Physics World 2026 年度科学突破",
+      "authors": "Beichen Huang, Gaowei Yan, Qi Xiao, Wenhao Bu, Shiqian Ding, et al.",
+      "org": "Tsinghua University",
+      "venue": "Nature 2026",
+      "summary": "清华大学丁世谦团队独立研制的真空紫外频率梳将连续激光精准锁定至固态晶体中 229Th 原子核同核异能跃迁并实现持续时钟同步运行，与欧洲团队同日背靠背发表于 Nature。",
+      "impact": "中国团队并肩登顶物理学年度头号突破，推动核光钟跨过从光谱探测到真时基同步的关键门槛",
+      "tags": [
+        "229Th核光钟",
+        "清华团队",
+        "Nature 2026"
+      ],
+      "url": "https://www.nature.com/articles/s41586-026-11122-1",
+      "links": [
+        {
+          "label": "Nature 原文",
+          "url": "https://www.nature.com/articles/s41586-026-11122-1",
+          "type": "paper"
+        },
+        {
+          "label": "DOI 永久链接",
+          "url": "https://doi.org/10.1038/s41586-026-11122-1",
+          "type": "venue"
+        }
+      ],
+      "parents": [
+        "neutral-atom-51-2017"
+      ]
+    },
+    {
+      "id": "thorium-clock-wien-2026",
+      "title": "A thorium-229 optical nuclear clock with feedback loop",
+      "titleZh": "世界首批 229Th 固态光学核光钟闭环运行（维也纳-PTB 线）",
+      "shortLabel": "229Th 光学核光钟",
+      "year": 2026,
+      "month": 10,
+      "pillar": "science",
+      "domain": "quantum",
+      "track": "q-hw",
+      "tier": 1,
+      "award": "Physics World 2026 年度科学突破",
+      "authors": "L. Toscani De Col, T. Riebner, I. Morawetz, Thorsten Schumm, Ekkehard Peik, et al.",
+      "org": "TU Wien / PTB",
+      "venue": "Nature 2026",
+      "summary": "半世纪后首次实现由原子核跃迁驱动的连续闭环锁定核光钟——将 229Th 掺入 CaF2 晶体实现极强电磁屏蔽与超稳定计时，并直接将其投入精细结构常数变化与暗物质耦合前沿探测。",
+      "impact": "与清华团队同登 Nature 封面级背靠背里程碑，获选 Physics World 2026 年度突破，开启核计量与基础物理新纪元",
+      "tags": [
+        "229Th核光钟",
+        "量子精密测量",
+        "Nature 2026"
+      ],
+      "url": "https://www.nature.com/articles/s41586-026-11084-4",
+      "links": [
+        {
+          "label": "Nature 原文",
+          "url": "https://www.nature.com/articles/s41586-026-11084-4",
+          "type": "paper"
+        },
+        {
+          "label": "DOI 永久链接",
+          "url": "https://doi.org/10.1038/s41586-026-11084-4",
+          "type": "venue"
+        }
+      ],
+      "parents": [
+        "neutral-atom-51-2017"
       ]
     },
     {
@@ -17401,6 +18629,40 @@
       ]
     },
     {
+      "id": "bitdecoding-fp4-2026",
+      "title": "BitDecoding-FP4: Native FP4 KV Cache Decoding via Algorithm-System Co-Design",
+      "titleZh": "BitDecoding-FP4：Blackwell 原生 FP4 KV 缓存长上下文软硬协同解码",
+      "shortLabel": "BitDecoding-FP4",
+      "year": 2026,
+      "month": 11,
+      "pillar": "foundation",
+      "domain": "infra",
+      "track": "infra-serve",
+      "tier": 1,
+      "authors": "Dayou Du, Woon Yee Ng, Guangming Sheng, Nick Lau, et al.",
+      "org": "HKU / NVIDIA",
+      "venue": "arXiv 2026",
+      "summary": "面向 Blackwell GPU 原生 FP4 张量核心，通过双残差查询量化、防下溢概率缩放与算子核融合解决 4 比特浮点 KV Cache 在超长上下文中的极端离群值与下溢崩溃，实现近乎无损的极限长文本解码吞吐。",
+      "impact": "率先打通 4-bit 浮点原生 KV 缓存工业级长程服务，击穿大模型推理内存墙",
+      "tags": [
+        "FP4量化",
+        "KV Cache",
+        "Blackwell"
+      ],
+      "url": "https://arxiv.org/abs/2611.09825",
+      "links": [
+        {
+          "label": "arXiv 原文",
+          "url": "https://arxiv.org/abs/2611.09825",
+          "type": "paper"
+        }
+      ],
+      "parents": [
+        "nvfp4-pretraining-2025",
+        "flashattention4-2026"
+      ]
+    },
+    {
       "id": "groot2-2026",
       "title": "GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation",
       "titleZh": "GR00T 2：融合十万小时人类视频的新一代世界-动作机器人基座",
@@ -17433,6 +18695,44 @@
         "groot-n1-2025",
         "cosmos-3-2026",
         "dreamzero-2026"
+      ]
+    },
+    {
+      "id": "moire-mote2-phases-2026",
+      "title": "Twist-angle-dependent quantum phase diagrams in moiré bilayer MoTe2",
+      "titleZh": "转角双层 MoTe2 拓扑与强关联全角度量子相图完整测绘",
+      "shortLabel": "转角MoTe2相图",
+      "year": 2026,
+      "month": 11,
+      "pillar": "science",
+      "domain": "materials",
+      "track": "mat-super",
+      "tier": 1,
+      "authors": "Zheng Sun, Fan-Ding Xu, Jia-Yi Li, Yuan-Bo Zhang, Ting-Xin Li, et al.",
+      "org": "Shanghai Jiao Tong Univ. / Fudan / NIMS",
+      "venue": "Nature 2026",
+      "summary": "系统测绘莫尔双层半导体 MoTe2 随连续扭转角演化的全量子相图，清晰揭示分数量子反常霍尔态、广义维格纳晶体与非常规关联超导相界之间的精确竞争与调控规律。",
+      "impact": "发表于 Nature，为无磁场拓扑量子态与摩尔超晶格非常规超导提供完整实验相图指南",
+      "tags": [
+        "莫尔超晶格",
+        "MoTe2",
+        "Nature 2026"
+      ],
+      "url": "https://www.nature.com/articles/s41586-026-11274-0",
+      "links": [
+        {
+          "label": "Nature 原文",
+          "url": "https://www.nature.com/articles/s41586-026-11274-0",
+          "type": "paper"
+        },
+        {
+          "label": "DOI 永久链接",
+          "url": "https://doi.org/10.1038/s41586-026-11274-0",
+          "type": "venue"
+        }
+      ],
+      "parents": [
+        "twisted-trilayer-graphene-2026"
       ]
     },
     {
@@ -17470,6 +18770,45 @@
       ]
     },
     {
+      "id": "perovskite-li-locking-2026",
+      "title": "Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells",
+      "titleZh": "分子锁锂稳定化技术助力 26.73% 高效长寿钙钛矿光伏",
+      "shortLabel": "分子锁锂钙钛矿",
+      "year": 2026,
+      "month": 11,
+      "pillar": "science",
+      "domain": "energy",
+      "track": "en-storage",
+      "tier": 1,
+      "authors": "Tengfei Pan, Biyun Ren, Wan Yang, Qing Yao, Yingdong Xia, Lingfeng Chao, et al.",
+      "org": "Nanjing Tech Univ. / Northwestern Polytech.",
+      "venue": "Nature Energy 2026",
+      "summary": "直击钙钛矿空穴传输层中 LiTFSI 游离锂离子迁移导致光热衰退的核心痛点，引入双齿膦酸酯配体“分子锁定”锂离子，在保持高电导与电荷提取同时彻底抑制界面降解，冠军转换效率达 26.73% 并大幅拉长工况寿命。",
+      "impact": "发表于 Nature Energy，根治 n-i-p 钙钛矿电池掺杂离子漂移顽疾",
+      "tags": [
+        "钙钛矿光伏",
+        "稳定性突破",
+        "Nature Energy"
+      ],
+      "url": "https://www.nature.com/articles/s41560-026-02173-9",
+      "links": [
+        {
+          "label": "Nature Energy 原文",
+          "url": "https://www.nature.com/articles/s41560-026-02173-9",
+          "type": "paper"
+        },
+        {
+          "label": "DOI 永久链接",
+          "url": "https://doi.org/10.1038/s41560-026-02173-9",
+          "type": "venue"
+        }
+      ],
+      "parents": [
+        "perovskite-si-sam-2025",
+        "topcon-perovskite-tandem-2026"
+      ]
+    },
+    {
       "id": "rfdiffusion3-2026",
       "title": "Atomic functional site scaffolding in biopolymers with RFdiffusion3",
       "titleZh": "RFdiffusion3：全原子扩散设计生物大分子活性位点",
@@ -17501,6 +18840,44 @@
       "parents": [
         "rfdiffusion-2023",
         "alphafold3-2024"
+      ]
+    },
+    {
+      "id": "ssb-void-contouring-2026",
+      "title": "Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries",
+      "titleZh": "全固态电池界面微轮廓构筑抑制大倍率放电锂空洞",
+      "shortLabel": "固态界面抑空洞",
+      "year": 2026,
+      "month": 11,
+      "pillar": "science",
+      "domain": "energy",
+      "track": "en-storage",
+      "tier": 1,
+      "authors": "Shengming Zhang, Bingkun Hu, Dominic L. R. Melvin, Charles W. Monroe, Peter G. Bruce",
+      "org": "University of Oxford",
+      "venue": "Nature Energy 2026",
+      "summary": "针对全固态锂金属电池在无极高外部堆叠压力下大电流放电时锂/陶瓷界面易形成剥离空洞并骤降容量的核心难题，提出可控表面微轮廓力学引导界面润湿蠕变填充空洞，显著拉升临界剥离电流密度。",
+      "impact": "牛津 Peter Bruce 团队 Nature Energy 重磅成果，推动低压力全固态锂金属电池走向工程实用",
+      "tags": [
+        "全固态电池",
+        "锂金属界面",
+        "Nature Energy"
+      ],
+      "url": "https://www.nature.com/articles/s41560-026-02172-w",
+      "links": [
+        {
+          "label": "Nature Energy 原文",
+          "url": "https://www.nature.com/articles/s41560-026-02172-w",
+          "type": "paper"
+        },
+        {
+          "label": "DOI 永久链接",
+          "url": "https://doi.org/10.1038/s41560-026-02172-w",
+          "type": "venue"
+        }
+      ],
+      "parents": [
+        "gradient-solvation-li-metal-2026"
       ]
     },
     {

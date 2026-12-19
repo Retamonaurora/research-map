@@ -9,8 +9,8 @@
     <a href="https://github.com/Retamonaurora/research-map/actions/workflows/deploy.yml">
       <img src="https://img.shields.io/github/actions/workflow/status/Retamonaurora/research-map/deploy.yml?branch=main&style=for-the-badge&label=CI%2FCD" alt="CI/CD Status" />
     </a>
-    <img src="https://img.shields.io/badge/Papers-492_Verified-0F766E?style=for-the-badge" alt="492 Papers" />
-    <img src="https://img.shields.io/badge/Lineage-859_Edges-6D28D9?style=for-the-badge" alt="859 Lineage Edges" />
+    <img src="https://img.shields.io/badge/Papers-531_Verified-0F766E?style=for-the-badge" alt="531 Papers" />
+    <img src="https://img.shields.io/badge/Lineage-927_Edges-6D28D9?style=for-the-badge" alt="927 Lineage Edges" />
     <a href="./LICENSE">
       <img src="https://img.shields.io/badge/License-MIT-334155?style=for-the-badge" alt="MIT License" />
     </a>
@@ -39,13 +39,13 @@
 
 ## Highlights
 
-- **492 Verified Landmark Papers (`2012–2026`)**: Including **117 full-year 2026 papers** and **859 validated DAG lineage edges** (151 cross-domain bridges), spanning Best Papers, Test-of-Time winners, 2026 VLM/JEPA/RUA breakthroughs, and Nobel-level milestones.
+- **531 Verified Landmark Papers (`2012–2026`)**: Including **136 full-year 2026 papers** and **927 validated DAG lineage edges** (161 cross-domain bridges), spanning Best Papers, Test-of-Time winners, 2026 SOTA paradigms across all 14 domains, and Nobel-level milestones.
 - **3 Pillars · 14 Domains · 28 Tracks**:
-  1. **Foundation Models & Systems (161)**: LLM Architecture & Scaling (incl. LLM-JEPA) · Alignment, Reasoning & RL · AI Agents & Autonomous Systems · AI Infra, Training & Serving
-  2. **Vision, 3D & Embodied AI (182)**: Vision, VLMs & VL-JEPA (I-JEPA / LeJEPA / SigLIP 2 / InternVL3 / Qwen3-VL / VL-JEPA) · Generative, Video & JEPA World Models (V-JEPA 1/2/2.1 / LeVJEPA / DINO-WM / Genie 4 / Cosmos 3) · 3D Vision, Neural Rendering & SLAM (COLMAP / ORB-SLAM / NeRF / 3DGS / VGGT) · Embodied AI, VLA & Robot-Use Agents (π0–π0.7 / GR00T 2 / OpenRUA / SpecRUA / Unified-RUA / RoboJEPA)
-  3. **AI4Sci & Frontier Science (149)**: AI for Science · Life Sciences & Biomedicine · Quantum Computing · Nuclear Fusion & Clean Energy · Advanced Materials · Brain-Computer Interfaces
+  1. **Foundation Models & Systems (179)**: LLMs, dLLMs, Linear Attn & RLMs (LLaDA 1/2/2.1, Block Diffusion, Mercury, Ouro LoopLM, Gated DeltaNet, RLM) · Alignment, Self-Verifiable Reasoning & RL (DeepSeekMath-V2, Aletheia, Manifold Similarity, Nemotron-Cascade) · Agents, Memory RL & A2A (MCP, A2A, Mem0, Memory-R1, CAMG-RL) · AI Infra, FP4 & Serving (FlashAttention-4, BitDecoding-FP4, DFlash, TensorDex)
+  2. **Vision, 3D & Embodied AI (188)**: Vision, VLMs & VL-JEPA (I-JEPA, LeJEPA, SigLIP 2, InternVL3, Qwen3-VL, VL-JEPA) · Generative, Video & JEPA World Models (V-JEPA 1/2/2.1, LeVJEPA, DINO-WM, Genie 4, Cosmos 3) · 3D Vision, Feed-Forward 3D & SLAM (COLMAP, ORB-SLAM, 3DGS, CUT3R, π³, VGGT, StreamVGGT, SAM 3D, VIGS-SLAM, VGGT-GS SLAM) · Embodied AI, VLA & Robot-Use Agents (π0–π0.7, GR00T 2, OpenRUA, SpecRUA, Unified-RUA, RoboJEPA)
+  3. **AI4Sci & Frontier Science (164)**: AI4Sci (4D Minimal Virtual Cell, BoltzGen, AlphaGenome, RFdiffusion3) · Life Sciences (SynTnpB, Prime Assembly, In-vivo CAR-T) · Quantum ($^{229}\text{Th}$ Nuclear Clocks, Dual-Rail Erasure Gates, Willow) · Nuclear Fusion & Energy (PPPL Generalized Lawson, LM26 Fusion, Molecular-Lock Perovskite, Solid-State Void Contouring) · Materials (MatterSim, MatterGen, Autonomous Perovskite Lab, Moiré $\text{MoTe}_2$ Phases) · BCI (Inner Speech Decoding, Ultrasonic Closed-Loop BCI)
 - **60fps Single-Viewport Frosted Glass**: Canvas-measured zero-overlap / zero-truncation packing, GPU `translate3d` tooltips (`~0.01ms` mousemove), Dark Aurora & Light Liquid Glass themes, progressive nonlinear time scale with clickable year zoom.
-- **Built for Researchers**: 10 Curated Reading Paths (featuring dedicated **JEPA World Models** & **VLM → VLA → RUA** paths with `1→N` badges + `← / →` stepping), global `Ctrl+K` cross-pillar search, one-click BibTeX & Markdown export, offline **2× Retina PNG** export, and CLI ingestion via `add_arxiv.py` (arXiv API + Zotero CSL-JSON).
+- **Built for Researchers**: 14 Curated Reading Paths (spanning JEPA World Models, VLM→VLA→RUA, dLLM/RLM, Agent Memory/A2A, Feed-Forward 3D & GS-SLAM, Quantum Clocks & Fusion Energy with `1→N` badges + `← / →` stepping), global `Ctrl+K` cross-pillar search, one-click BibTeX & Markdown export, offline **2× Retina PNG** export, and CLI ingestion via `add_arxiv.py` (arXiv API + Zotero CSL-JSON).
 - **Zero Dependencies & Offline PWA**: Compiles via Python stdlib into a ~706 KB standalone `index.html` + `dist/` PWA bundle, auto-validated and deployed on every push via GitHub Actions.
 
 ---

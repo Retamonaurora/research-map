@@ -1575,7 +1575,8 @@
     ],
     "parents": [
       "qwen3-2025",
-      "bagel-2025"
+      "bagel-2025",
+      "gated-deltanet-2024"
     ]
   },
   {
@@ -5455,7 +5456,8 @@
     ],
     "parents": [
       "a-lab-2023",
-      "ddpm-2020"
+      "ddpm-2020",
+      "mattersim-2024"
     ]
   },
   {

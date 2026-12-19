@@ -414,7 +414,7 @@
     "links": [
       { "label": "arXiv 原文", "url": "https://arxiv.org/abs/2602.15989", "type": "paper" }
     ],
-    "parents": ["sam2-2024", "sam3-2025"]
+    "parents": ["sam2-2024", "sam3-2025", "sam3d-2025"]
   },
   {
     "id": "d4rt-2026",
@@ -535,7 +535,7 @@
     "links": [
       { "label": "arXiv 原文", "url": "https://arxiv.org/abs/2609.19628", "type": "paper" }
     ],
-    "parents": ["vggt-2025", "monogs-2024"]
+    "parents": ["vggt-2025", "monogs-2024", "streamvggt-2025", "vigs-slam-2025"]
   },
   {
     "id": "zebra3d-2026",

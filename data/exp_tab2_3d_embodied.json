@@ -788,7 +788,7 @@
     "links": [
       { "label": "arXiv 原文", "url": "https://arxiv.org/abs/2509.13414", "type": "paper" }
     ],
-    "parents": ["vggt-2025", "mast3r-2024", "colmap-sfm-2016"]
+    "parents": ["vggt-2025", "mast3r-2024", "colmap-sfm-2016", "cut3r-2025", "pi3-2025"]
   },
   {
     "id": "visuomotor-policies-2016",
