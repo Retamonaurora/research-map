@@ -171,70 +171,116 @@
     dark: {
       id: 'dark',
       name: '深空极光',
-      sub: 'Deep Aurora Frosted Glass',
+      sub: '深蓝钴紫极光渐变毛玻璃',
       isDark: true,
       toast: '已切换至深空极光主题',
-      swatches: ['#070B16', '#38BDF8', '#A78BFA'],
-      exportBg: ['#0E1730', '#070B16', '#05070E'],
-      exportOrbs: ['rgba(56,189,248,0.16)', 'rgba(139,92,246,0.15)'],
-      exportBar: 'rgba(15,23,42,0.82)',
-      exportRuler: 'rgba(15,23,42,0.72)',
-      exportSidebar: 'rgba(13,20,38,0.86)',
-      exportChip: ['rgba(30,41,66,0.92)', 'rgba(22,31,52,0.85)'],
-      exportText: ['#F1F5F9', '#94A3B8', '#CBD5E1'],
+      swatches: ['#0B1638', '#38BDF8', '#8B5CF6'],
+      exportBg: ['#0B1638', '#091026', '#060916'],
+      exportOrbs: ['rgba(56,189,248,0.24)', 'rgba(139,92,246,0.22)'],
+      exportBar: 'rgba(16,30,62,0.78)',
+      exportRuler: 'rgba(15,28,58,0.68)',
+      exportSidebar: 'rgba(15,28,58,0.72)',
+      exportChip: ['rgba(40,64,116,0.82)', 'rgba(26,42,80,0.72)'],
+      exportText: ['#F8FAFC', '#9DB0C8', '#D7E2F0'],
       exportGold: '#FBBF24',
       exportGoldText: '#060913',
+      domainColors: null,
+      pillarAccents: null,
     },
     light: {
       id: 'light',
-      name: '晴昼琉璃',
-      sub: '高对比日间磨砂',
+      name: '晴昼霜雪',
+      sub: '冰蓝紫霞渐变 + 高对比白磨砂',
       isDark: false,
-      toast: '已切换至晴昼琉璃（高对比日间）主题',
-      swatches: ['#DCE4F0', '#FFFFFF', '#1D4ED8'],
-      exportBg: ['#DCE5F2', '#E6ECF5', '#DDE8EF'],
-      exportOrbs: ['rgba(37,99,235,0.14)', 'rgba(124,58,237,0.11)'],
-      exportBar: 'rgba(255,255,255,0.92)',
-      exportRuler: 'rgba(255,255,255,0.92)',
-      exportSidebar: 'rgba(255,255,255,0.94)',
-      exportChip: ['#FFFFFF', 'rgba(255,255,255,0.94)'],
-      exportText: ['#0F172A', '#475569', '#1E293B'],
+      toast: '已切换至晴昼霜雪（渐变磨砂日间）主题',
+      swatches: ['#C7DFFF', '#E3D6FF', '#1D4ED8'],
+      exportBg: ['#C7DFFF', '#E3D6FF', '#C4F0E5'],
+      exportOrbs: ['rgba(59,130,246,0.24)', 'rgba(168,85,247,0.18)'],
+      exportBar: 'rgba(255,255,255,0.82)',
+      exportRuler: 'rgba(255,255,255,0.76)',
+      exportSidebar: 'rgba(255,255,255,0.78)',
+      exportChip: ['rgba(255,255,255,0.94)', 'rgba(248,251,255,0.86)'],
+      exportText: ['#0B1324', '#3F506B', '#17233B'],
       exportGold: '#B45309',
       exportGoldText: '#FFFFFF',
+      domainColors: null,
+      pillarAccents: null,
     },
     neon: {
       id: 'neon',
       name: '赛博霓虹',
-      sub: 'Cyber Neon Cyan-Pink',
+      sub: '幻紫电青玫红双色流光玻璃',
       isDark: true,
       toast: '已切换至赛博霓虹主题',
-      swatches: ['#070412', '#00F0FF', '#FF2E93'],
-      exportBg: ['#1B0D3B', '#090617', '#04030B'],
-      exportOrbs: ['rgba(0,240,255,0.18)', 'rgba(255,46,147,0.16)'],
-      exportBar: 'rgba(14,10,32,0.84)',
-      exportRuler: 'rgba(14,10,32,0.80)',
-      exportSidebar: 'rgba(18,12,42,0.88)',
-      exportChip: ['rgba(28,20,60,0.92)', 'rgba(20,14,44,0.86)'],
-      exportText: ['#F8FAFC', '#A5B4D4', '#D8E3F6'],
-      exportGold: '#FDE047',
-      exportGoldText: '#060312',
+      swatches: ['#2D095E', '#00F5FF', '#FF2A85'],
+      exportBg: ['#2D095E', '#101E66', '#59095C'],
+      exportOrbs: ['rgba(0,245,255,0.28)', 'rgba(255,42,133,0.26)'],
+      exportBar: 'rgba(30,12,64,0.76)',
+      exportRuler: 'rgba(26,12,58,0.68)',
+      exportSidebar: 'rgba(30,12,66,0.70)',
+      exportChip: ['rgba(74,28,136,0.82)', 'rgba(46,18,92,0.72)'],
+      exportText: ['#FFFFFF', '#C0B0E8', '#E8DEFF'],
+      exportGold: '#FFE156',
+      exportGoldText: '#160836',
+      domainColors: {
+        llm: '#00F5FF',
+        reasoning: '#39FF9E',
+        agents: '#38BDF8',
+        infra: '#FF4DB8',
+        'vision-vlm': '#FFE156',
+        'gen-world': '#FF2A85',
+        '3d-spatial': '#00F5FF',
+        embodied: '#FF7A59',
+        ai4sci: '#39FF9E',
+        life: '#FF4DB8',
+        quantum: '#A855F7',
+        energy: '#FFE156',
+        materials: '#4ADE80',
+        bci: '#22D3EE',
+      },
+      pillarAccents: {
+        foundation: '#00F5FF',
+        'visual-embodied': '#FF4DB8',
+        science: '#39FF9E',
+      },
     },
     forest: {
       id: 'forest',
       name: '幽林森罗',
-      sub: '墨翠翡翠与琥珀萤火',
+      sub: '翡翠苍翠松青与琥珀萤火',
       isDark: true,
       toast: '已切换至幽林森罗主题',
-      swatches: ['#040D09', '#34D399', '#FBBF24'],
-      exportBg: ['#0B261C', '#06140E', '#030A07'],
-      exportOrbs: ['rgba(16,185,129,0.18)', 'rgba(251,191,36,0.12)'],
-      exportBar: 'rgba(7,22,16,0.84)',
-      exportRuler: 'rgba(8,24,17,0.78)',
-      exportSidebar: 'rgba(10,28,20,0.88)',
-      exportChip: ['rgba(20,50,36,0.92)', 'rgba(15,38,27,0.86)'],
-      exportText: ['#ECFDF5', '#86B8A2', '#CBE7D9'],
+      swatches: ['#074230', '#34D399', '#FBBF24'],
+      exportBg: ['#074230', '#0C6150', '#1D5828'],
+      exportOrbs: ['rgba(16,185,129,0.28)', 'rgba(251,191,36,0.18)'],
+      exportBar: 'rgba(8,44,32,0.76)',
+      exportRuler: 'rgba(8,42,30,0.68)',
+      exportSidebar: 'rgba(9,46,34,0.70)',
+      exportChip: ['rgba(20,86,62,0.82)', 'rgba(12,56,40,0.72)'],
+      exportText: ['#F2FDF8', '#9AD2BA', '#D4F3E5'],
       exportGold: '#FBBF24',
-      exportGoldText: '#040D09',
+      exportGoldText: '#062E22',
+      domainColors: {
+        llm: '#34D399',
+        reasoning: '#2DD4BF',
+        agents: '#38BDF8',
+        infra: '#A3E635',
+        'vision-vlm': '#FBBF24',
+        'gen-world': '#FB923C',
+        '3d-spatial': '#2DD4BF',
+        embodied: '#4ADE80',
+        ai4sci: '#34D399',
+        life: '#6EE7B7',
+        quantum: '#38BDF8',
+        energy: '#FACC15',
+        materials: '#A3E635',
+        bci: '#2DD4BF',
+      },
+      pillarAccents: {
+        foundation: '#34D399',
+        'visual-embodied': '#FBBF24',
+        science: '#2DD4BF',
+      },
     },
   };
 
@@ -452,6 +498,10 @@
   }
 
   function getDomainColor(domainId) {
+    const meta = THEME_META[state.theme];
+    if (meta && meta.domainColors && meta.domainColors[domainId]) {
+      return meta.domainColors[domainId];
+    }
     const d = domainById.get(domainId);
     const dark = isDarkTheme();
     if (!d) return dark ? '#38BDF8' : '#1D4ED8';
@@ -459,6 +509,10 @@
   }
 
   function getPillarAccent(pillarId) {
+    const meta = THEME_META[state.theme];
+    if (meta && meta.pillarAccents && meta.pillarAccents[pillarId]) {
+      return meta.pillarAccents[pillarId];
+    }
     const p = pillarById.get(pillarId);
     const dark = isDarkTheme();
     if (!p) return dark ? '#60A5FA' : '#1D4ED8';
@@ -972,29 +1026,29 @@
 
     // Base typography & chip heights adapt smoothly to rowHeight and density
     const tryPack = (scaleFactor, nudgeRight, nudgeLeft) => {
-      const fontSize = clamp((isSolo ? 12.0 : 10.6) * scaleFactor, 7.8, 12.6);
+      const fontSize = clamp((isSolo ? 12.2 : 10.8) * scaleFactor, 9.2, 12.8);
       const hMap = {
-        1: Math.max(13, Math.round((isSolo ? 27 : 22) * scaleFactor)),
-        2: Math.max(12, Math.round((isSolo ? 24 : 19.5) * scaleFactor)),
-        3: Math.max(11, Math.round((isSolo ? 22 : 17.5) * scaleFactor)),
+        1: Math.max(15, Math.round((isSolo ? 27 : 21.5) * scaleFactor)),
+        2: Math.max(14, Math.round((isSolo ? 24 : 19) * scaleFactor)),
+        3: Math.max(13, Math.round((isSolo ? 22 : 17.5) * scaleFactor)),
       };
-      const hGap = Math.max(2, Math.round(4.5 * scaleFactor));
-      const vGap = Math.max(1, Math.round((isSolo ? 6 : 3.2) * scaleFactor));
-      const padY = Math.max(2, Math.round((isSolo ? 10 : 4) * scaleFactor));
+      const hGap = Math.max(2, Math.round(4 * scaleFactor));
+      const vGap = Math.max(1, Math.round((isSolo ? 6 : 2.8) * scaleFactor));
+      const padY = Math.max(2, Math.round((isSolo ? 10 : 3.2) * scaleFactor));
       const minW = Math.max(40, Math.round(48 * scaleFactor));
       const maxAllowedW = Math.max(minW, canvasWidth - minX * 2);
       const showYear = (isZoomed || isSolo) && scaleFactor >= 0.78;
 
       const items = papers.map((paper) => {
         const label = paper.shortLabel || paper.titleZh || paper.title;
-        const fontWeight = paper.tier === 1 ? 700 : paper.tier === 2 ? 500 : 450;
+        const fontWeight = paper.tier === 1 ? 700 : 500;
         const textPx = measureLabelWidth(label, fontSize, fontWeight);
         // Exact chrome: L/R padding (11px) + L/R border (2-4px) + gaps + icons
         const extra =
-          17 +
+          15 +
           (paper.tier === 1 ? 2 : paper.tier === 2 ? 1 : 0) +
-          (paper.tier === 3 ? 10 : 0) +
-          (paper.award ? 14 : 0) +
+          (paper.tier === 3 ? 8 : 0) +
+          (paper.award ? 13 : 0) +
           (showYear ? 22 : 0) +
           (userState.bookmarks[paper.id] ? 13 : 0) +
           (userState.read[paper.id] ? 13 : 0);
@@ -1075,18 +1129,18 @@
       return { lanes, totalH, vGap, padY };
     };
 
-    // Progressive compression + bounded bidirectional nudge until ALL lanes fit strictly inside rowHeight!
+    // Progressive compression + wider bidirectional nudge so fontSize stays readable!
     const attempts = [
       [1.0, 0, 0],
-      [1.0, 18, 12],
-      [0.94, 24, 18],
-      [0.88, 32, 24],
-      [0.82, 42, 34],
-      [0.76, 54, 46],
-      [0.70, 68, 58],
-      [0.64, 84, 72],
-      [0.58, 105, 92],
-      [0.53, 132, 118],
+      [1.0, 22, 16],
+      [1.0, 44, 34],
+      [0.96, 60, 46],
+      [0.92, 80, 64],
+      [0.88, 105, 86],
+      [0.85, 132, 112],
+      [0.80, 155, 135],
+      [0.75, 180, 160],
+      [0.71, 205, 185],
     ];
     let best = tryPack(1.0, 0, 0);
     if (best.totalH > rowHeight) {

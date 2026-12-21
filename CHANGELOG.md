@@ -4,6 +4,16 @@ All notable changes to **Research Atlas (前沿科研演进图谱)** are documen
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [1.4.2] - 2026-12-21
+
+### Changed & Fixed
+- **True Translucent Frosted Glass + Vivid Gradients Across All 4 Themes**: Added `backdrop-filter: blur(20px) saturate(165%)` to `.workspace` over luminous multi-stop `.aurora-backdrop` gradients, lowered opaque stage/sidebar overlays (`0.22–0.56` alpha), and converted L1/L2/L3 chips into translucent frosted gradient cards so all 4 themes have unmistakable visual identity:
+  - *Deep Aurora (`dark`)*: Midnight cobalt-sapphire gradient glass.
+  - *Daylight (`light` — 晴昼霜雪)*: Sky-blue / lavender / mint gradient shining through milky translucent white frosted cards (`rgba(255,255,255,0.88–0.96)`) with crisp `#0B1324` typography.
+  - *Cyber Neon (`neon` — 赛博霓虹)*: Synthwave violet-magenta-cyan gradient (`#2D095E → #101E66 → #59095C`) with dedicated neon domain colors (`#00F5FF`, `#FF4DB8`, `#39FF9E`, `#FFE156`).
+  - *Emerald Forest (`forest` — 幽林森罗)*: Lush emerald-jade-moss gradient (`#074230 → #0C6150 → #1D5828`) with dedicated botanical domain colors (`#34D399`, `#2DD4BF`, `#FBBF24`, `#A3E635`).
+- **Card Text Legibility & Background Line Declutter**: Raised minimum adaptive font size to `9.2px` at `1440×900` (`minHeight >= 13px`) by expanding horizontal nudging before vertical shrinkage, removed negative `-0.01em` letter-spacing on CJK chip labels (`letter-spacing: 0; font-weight >= 500`), softened resting `.lineage-path-base` opacity (`0.14` dark / `0.17` light) so text never fights background curves, and raised `--glass-popover` opacity (`0.96`) so dropdown text never bleeds through over dense chips.
+
 ## [1.4.1] - 2026-12-21
 
 ### Added
