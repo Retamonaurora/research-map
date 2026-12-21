@@ -2338,6 +2338,12 @@
     [/Best Demo/i, () => 'Best Demo'],
     [/Best Research Paper/i, () => 'Best Research'],
     [/Best Long Paper|最佳长论文/i, () => 'Best Long Paper'],
+    [/Best Short Paper|最佳短论文/i, () => 'Best Short Paper'],
+    [/Best Resource Paper|最佳资源论文/i, () => 'Best Resource'],
+    [/Best Systems Paper|最佳系统论文/i, () => 'Best Systems'],
+    [/Outstanding Systems|杰出系统论文/i, () => '杰出系统论文'],
+    [/Outstanding Demo|杰出演示论文/i, () => '杰出演示论文'],
+    [/Outstanding New Directions|杰出新方向/i, () => '杰出新方向奖'],
     [/D&B Best Paper/i, () => 'D&B Best Paper'],
     [/Outstanding Position/i, () => '杰出立场论文'],
     [/Runner-Up|荣誉提名|Honorable Mention|Finalist/i, (raw) => (/Runner-Up/i.test(raw) ? 'Runner-Up' : /Finalist/i.test(raw) ? 'Best Finalist' : '荣誉提名')],
@@ -2464,7 +2470,7 @@
       const has2015 = catItems.some((x) => x.info.awardYear <= 2015);
       years = has2015 ? [2015] : [];
       for (let y = 2016; y <= 2026; y++) years.push(y);
-      dom.bpMatrixHint.textContent = '按获奖会议届次（2015–2026）分布；「·」表示暂未收录，🟢 表示该格已全部读完';
+      dom.bpMatrixHint.textContent = '按获奖会议届次（2015–2026）分布；「—」为双年展休会/官方未设奖，「·」为暂未收录，🟢 表示该格已全部读完';
     }
 
     const buckets = new Map();
@@ -2496,7 +2502,18 @@
             const cnt = list.length;
             const isSel = bpState.venueRow === r && bpState.yearCol === y;
             if (!cnt) {
-              return '<td><button type="button" class="bp-cell-btn is-zero" disabled>·</button></td>';
+              const isOffBiennial =
+                (r === 'ICCV' && y % 2 === 0) ||
+                (r === 'ECCV' && y % 2 === 1);
+              const isNoAwardIclr2020 =
+                r === 'ICLR' && y === 2020 && (bpState.cat === 'academic' || bpState.cat === 'best');
+              if (isOffBiennial || isNoAwardIclr2020) {
+                const reason = isNoAwardIclr2020
+                  ? 'ICLR 2020 官方未设最佳 / 杰出论文奖'
+                  : `${r} 为${r === 'ICCV' ? '奇' : '偶'}数年双年展，${y} 年休会`;
+                return `<td><button type="button" class="bp-cell-btn is-na" disabled title="${reason}">—</button></td>`;
+              }
+              return '<td><button type="button" class="bp-cell-btn is-zero" disabled title="该届暂无收录">·</button></td>';
             }
             const lvl = cnt >= 4 ? 'is-lvl3' : cnt >= 2 ? 'is-lvl2' : 'is-lvl1';
             const allDone = list.every((x) => Boolean(userState.read[x.paper.id]));

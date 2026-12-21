@@ -1,0 +1,3919 @@
+[
+  {
+    "id": "gauss-embed-2015",
+    "title": "Word Representations via Gaussian Embedding",
+    "titleZh": "高斯分布词向量表征：捕捉多义词与不对称蕴含关系",
+    "shortLabel": "高斯词嵌入",
+    "year": 2014,
+    "month": 12,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "award": "ICLR 2015 杰出论文奖 (Outstanding Paper)",
+    "authors": "L. Vilnis, A. McCallum",
+    "org": "UMass Amherst",
+    "venue": "ICLR 2015",
+    "summary": "将词从点向量映射为潜在空间中的高维高斯分布（均值+协方差），使用 KL 散度与期望似然天然建模词义不确定性与层级上下位蕴含关系。",
+    "impact": "ICLR 2015 代表性杰出论文，开启概率分布词嵌入与不确定性几何表征先河。",
+    "tags": [
+      "词嵌入",
+      "概率分布",
+      "ICLR Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/1412.6623",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1412.6623",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "word2vec-2013"
+    ]
+  },
+  {
+    "id": "online-boosting-2015",
+    "title": "Optimal and Adaptive Algorithms for Online Boosting",
+    "titleZh": "在线 Boosting 的最优与自适应理论算法",
+    "shortLabel": "OnlineBoost",
+    "year": 2015,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 2,
+    "award": "ICML 2015 最佳论文奖 (Best Paper)",
+    "authors": "A. Beygelzimer, S. Kale, H. Luo",
+    "org": "Yahoo Labs / Princeton",
+    "venue": "ICML 2015",
+    "summary": "首次证明在线 Boosting 算法可达到样本复杂度与轮数下界最优，并提出无需先验弱学习器优势比的自适应 OnlineBBM 算法。",
+    "impact": "奠定在线集成学习与自适应损失界理论基石，荣获 ICML 2015 最佳论文奖。",
+    "tags": [
+      "在线学习",
+      "Boosting",
+      "ICML Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1502.02651",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1502.02651",
+        "type": "paper"
+      },
+      {
+        "label": "PMLR",
+        "url": "https://proceedings.mlr.press/v37/beygelzimer15.html",
+        "type": "venue"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "fast-convergence-games-2015",
+    "title": "Fast Convergence of Regularized Learning in Games",
+    "titleZh": "博弈中正则化学习算法的快速收敛理论",
+    "shortLabel": "博弈快速收敛",
+    "year": 2015,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "award": "NeurIPS 2015 最佳论文奖 (Best Paper)",
+    "authors": "V. Syrgkanis, A. Agarwal, H. Luo, R. E. Schapire",
+    "org": "Microsoft Research / Princeton",
+    "venue": "NeurIPS 2015",
+    "summary": "证明具备乐观近因偏置的正则化无悔学习（RVU 性质）在多人一般和博弈中可将社会福利遗憾收敛率从 O(T^-1/2) 提升至 O(T^-3/4)。",
+    "impact": "直接推动多智能体博弈均衡收敛、GAN 乐观训练与现代多代理博弈对齐算法。",
+    "tags": [
+      "博弈论",
+      "无悔学习",
+      "NeurIPS Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1507.00407",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1507.00407",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "trpo-2015"
+    ]
+  },
+  {
+    "id": "seq-feature-acl-2015",
+    "title": "Learning Dynamic Feature Selection for Fast Sequential Prediction",
+    "titleZh": "面向高速序列预测的动态特征选择学习",
+    "shortLabel": "动态特征序列",
+    "year": 2015,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 2,
+    "award": "ACL 2015 杰出论文奖 (Outstanding Paper)",
+    "authors": "E. Strubell, L. Vilnis, K. Silverstein, A. McCallum",
+    "org": "UMass Amherst",
+    "venue": "ACL 2015",
+    "summary": "在序列标注中引入强化/近似动态策略按需选择特征计算，显著降低依存句法与 NER 推理延迟且保持高精度。",
+    "impact": "ACL 2015 杰出论文，预示早期条件计算（Conditional Computation）在高效序列推理中的思路。",
+    "tags": [
+      "序列预测",
+      "条件计算",
+      "ACL Outstanding"
+    ],
+    "url": "https://aclanthology.org/P15-1015/",
+    "links": [
+      {
+        "label": "ACL Anthology",
+        "url": "https://aclanthology.org/P15-1015/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "seq2seq-2014"
+    ]
+  },
+  {
+    "id": "ccg-amr-emnlp-2015",
+    "title": "Broad-coverage CCG Semantic Parsing with AMR",
+    "titleZh": "基于 CCG 与因子图的广覆盖 AMR 语义解析",
+    "shortLabel": "CCG-AMR解析",
+    "year": 2015,
+    "month": 9,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 2,
+    "award": "EMNLP 2015 最佳论文奖 (Best Paper)",
+    "authors": "Y. Artzi, K. Lee, L. Zettlemoyer",
+    "org": "University of Washington",
+    "venue": "EMNLP 2015",
+    "summary": "融合组合范畴语法（CCG）与非组合现象因子图实现广覆盖抽象语义表示（AMR）解析，大幅突破长句语义结构映射瓶颈。",
+    "impact": "EMNLP 2015 最佳论文，确立组合语义解析在复杂自然语言理解与工具调用上的基准。",
+    "tags": [
+      "语义解析",
+      "AMR",
+      "EMNLP Best Paper"
+    ],
+    "url": "https://aclanthology.org/D15-1198/",
+    "links": [
+      {
+        "label": "ACL Anthology",
+        "url": "https://aclanthology.org/D15-1198/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "word2vec-2013"
+    ]
+  },
+  {
+    "id": "coz-sosp-2015",
+    "title": "Coz: Finding Code that Counts with Causal Profiling",
+    "titleZh": "Coz：用因果剖析精确测定代码加速对端到端吞吐的收益",
+    "shortLabel": "Coz 因果剖析",
+    "year": 2015,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "award": "SOSP 2015 最佳论文奖 (Best Paper)",
+    "authors": "C. Curtsinger, E. D. Berger",
+    "org": "Grinnell College / UMass Amherst",
+    "venue": "SOSP 2015",
+    "summary": "突破传统耗时热点采样误区，通过在运行时对非目标线程注入虚拟加速（延时停顿）精确预测某函数优化后的真实系统吞吐提升。",
+    "impact": "SOSP 2015 最佳论文，成为现代多线程系统与 AI 推理框架性能剖析的重要因果工具典范。",
+    "tags": [
+      "因果剖析",
+      "并发性能",
+      "SOSP Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1608.03676",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1608.03676",
+        "type": "paper"
+      },
+      {
+        "label": "ACM DOI",
+        "url": "https://doi.org/10.1145/2815400.2815409",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "fscq-sosp-2015",
+    "title": "Using Crash Hoare Logic for Certifying the FSCQ File System",
+    "titleZh": "FSCQ：用崩溃霍尔逻辑完成形式化验证的抗宕机文件系统",
+    "shortLabel": "FSCQ 形式验证",
+    "year": 2015,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "award": "SOSP 2015 最佳论文奖 (Best Paper)",
+    "authors": "H. Chen, D. Ziegler, T. Chajed, A. Chlipala, F. Kaashoek, N. Zeldovich",
+    "org": "MIT CSAIL",
+    "venue": "SOSP 2015",
+    "summary": "扩展霍尔逻辑并结合 Coq 证明助手，首次端到端机器证明一个可真实挂载运行的 POSIX 文件系统在任意断电崩溃恢复路径上零数据错乱。",
+    "impact": "开启机器学习时代高可靠存储内核与形式化系统验证新浪潮，荣获 SOSP 2015 最佳论文。",
+    "tags": [
+      "形式验证",
+      "文件系统",
+      "SOSP Best Paper"
+    ],
+    "url": "https://pdos.csail.mit.edu/6.828/2018/readings/fscq-sosp15.pdf",
+    "links": [
+      {
+        "label": "MIT PDF",
+        "url": "https://pdos.csail.mit.edu/6.828/2018/readings/fscq-sosp15.pdf",
+        "type": "paper"
+      },
+      {
+        "label": "ACM DOI",
+        "url": "https://doi.org/10.1145/2815400.2815406",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "deep-compression-2016",
+    "title": "Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding",
+    "titleZh": "深度压缩：剪枝、权重共享量化与哈夫曼编码三阶段压缩",
+    "shortLabel": "DeepCompression",
+    "year": 2015,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 1,
+    "award": "ICLR 2016 最佳论文奖 (Best Paper)",
+    "authors": "S. Han, H. Mao, W. J. Dally",
+    "org": "Stanford / MIT",
+    "venue": "ICLR 2016",
+    "summary": "提出剪枝+聚类训练量化+哈夫曼编码三段式管道，在不掉点前提下将 AlexNet 与 VGG 模型体积压缩 35× 至 49×。",
+    "impact": "模型轻量化与边缘端硬件加速器（EIE/AWQ/FP4）的奠基之作，获 ICLR 2016 最佳论文奖。",
+    "tags": [
+      "模型压缩",
+      "剪枝量化",
+      "ICLR Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1510.00149",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1510.00149",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alexnet-2012"
+    ]
+  },
+  {
+    "id": "vin-2016",
+    "title": "Value Iteration Networks",
+    "titleZh": "值迭代网络 VIN：可微规划模块嵌入策略网络",
+    "shortLabel": "VIN 值迭代网",
+    "year": 2016,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "award": "NeurIPS 2016 最佳论文奖 (Best Paper)",
+    "authors": "A. Tamar, Y. Wu, G. Thomas, S. Levine, P. Abbeel",
+    "org": "UC Berkeley",
+    "venue": "NeurIPS 2016",
+    "summary": "用共享卷积与通道 Max-Pooling 近似值迭代算子，构建端到端可微的隐式规划模块，大幅提升长视野导航与未见地图泛化能力。",
+    "impact": "将显式规划算法微分化融入深度强化学习表征的代表作，荣获 NeurIPS 2016 最佳论文奖。",
+    "tags": [
+      "可微规划",
+      "深度RL",
+      "NeurIPS Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1602.02867",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1602.02867",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "trpo-2015",
+      "dqn-2015"
+    ]
+  },
+  {
+    "id": "deep-logic-acl-2016",
+    "title": "Harnessing Deep Neural Networks with Logic Rules",
+    "titleZh": "神经符号迭代蒸馏：将一阶逻辑规则融入深度神经网络",
+    "shortLabel": "逻辑规则蒸馏",
+    "year": 2016,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 2,
+    "award": "ACL 2016 杰出论文奖 (Outstanding Paper)",
+    "authors": "Z. Hu, X. Ma, Z. Liu, E. Hovy, E. P. Xing",
+    "org": "CMU",
+    "venue": "ACL 2016",
+    "summary": "提出基于后验正则化与教师-学生蒸馏的迭代框架，将一阶逻辑规则结构化约束迁移到 CNN/RNN 参数中，兼顾规则泛化与深度表达。",
+    "impact": "早期神经符号融合与结构化知识约束大模型推理的经典方案，获 ACL 2016 杰出论文。",
+    "tags": [
+      "神经符号",
+      "逻辑约束",
+      "ACL Outstanding"
+    ],
+    "url": "https://aclanthology.org/P16-1228/",
+    "links": [
+      {
+        "label": "ACL Anthology",
+        "url": "https://aclanthology.org/P16-1228/",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1603.06318",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "seq2seq-2014"
+    ]
+  },
+  {
+    "id": "cnn-dm-acl-2016",
+    "title": "A Thorough Examination of the CNN/Daily Mail Reading Comprehension Task",
+    "titleZh": "深入剖析 CNN/Daily Mail 阅读理解基准与注意力边界",
+    "shortLabel": "阅读理解剖析",
+    "year": 2016,
+    "month": 6,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "award": "ACL 2016 杰出论文奖 (Outstanding Paper)",
+    "authors": "D. Chen, J. Bolton, C. D. Manning",
+    "org": "Stanford University",
+    "venue": "ACL 2016",
+    "summary": "设计精简双线性注意力阅读器并系统审计基准样本，发现简洁架构已接近数据集人工标注上限且相当比例样本无需多跳推理。",
+    "impact": "揭示 NLP 早期阅读理解数据集捷径偏差并推动更严谨的多跳/对抗基准设计。",
+    "tags": [
+      "阅读理解",
+      "基准审计",
+      "ACL Outstanding"
+    ],
+    "url": "https://aclanthology.org/P16-1223/",
+    "links": [
+      {
+        "label": "ACL Anthology",
+        "url": "https://aclanthology.org/P16-1223/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "seq2seq-2014"
+    ]
+  },
+  {
+    "id": "ryoan-osdi-2016",
+    "title": "Ryoan: A Distributed Sandbox for Untrusted Computation on Secret Data",
+    "titleZh": "Ryoan：保护敏感数据的不可信代码分布式可信沙箱",
+    "shortLabel": "Ryoan 机密沙箱",
+    "year": 2016,
+    "month": 11,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "award": "OSDI 2016 最佳论文奖 (Jay Lepreau Best Paper)",
+    "authors": "T. Hunt, Z. Zhu, Y. Xu, S. Peter, E. Witchel",
+    "org": "UT Austin",
+    "venue": "OSDI 2016",
+    "summary": "结合硬件安全飞地（SGX）与约束型应用沙箱限制隐蔽信道泄露，允许不可信第三方模块在受保护的分布式流水线中处理隐私数据。",
+    "impact": "奠定分布式机密计算与隐私安全模型训练/推理流水线隔离架构基础。",
+    "tags": [
+      "机密计算",
+      "沙箱隔离",
+      "OSDI Best Paper"
+    ],
+    "url": "https://www.usenix.org/conference/osdi16/technical-sessions/presentation/hunt",
+    "links": [
+      {
+        "label": "USENIX",
+        "url": "https://www.usenix.org/conference/osdi16/technical-sessions/presentation/hunt",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "crash-refinement-osdi-2016",
+    "title": "Push-Button Verification of File Systems via Crash Refinement",
+    "titleZh": "Yggdrasil：基于崩溃精化的一键式 SMT 自动文件系统验证",
+    "shortLabel": "Yggdrasil 验证",
+    "year": 2016,
+    "month": 11,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "award": "OSDI 2016 最佳论文奖 (Jay Lepreau Best Paper)",
+    "authors": "H. Sigurbjarnarson, J. Bornholt, E. Torlak, X. Wang",
+    "org": "University of Washington",
+    "venue": "OSDI 2016",
+    "summary": "提出崩溃精化规范并用 SMT 求解器自动化验证文件系统实现，摆脱人工手写海量 Coq 证明的门槛实现一键反例定位。",
+    "impact": "极大降低了全自动形式化系统验证的工程成本，获 OSDI 2016 最佳论文。",
+    "tags": [
+      "SMT验证",
+      "存储可靠",
+      "OSDI Best Paper"
+    ],
+    "url": "https://www.usenix.org/conference/osdi16/technical-sessions/presentation/sigurbjarnarson",
+    "links": [
+      {
+        "label": "USENIX",
+        "url": "https://www.usenix.org/conference/osdi16/technical-sessions/presentation/sigurbjarnarson",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "fscq-sosp-2015"
+    ]
+  },
+  {
+    "id": "ie-rl-emnlp-2016",
+    "title": "Improving Information Extraction by Acquiring External Evidence with Reinforcement Learning",
+    "titleZh": "用强化学习主动检索外部证据改进信息抽取",
+    "shortLabel": "RL检索信息抽取",
+    "year": 2016,
+    "month": 11,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 2,
+    "award": "EMNLP 2016 最佳论文奖 (Best Paper)",
+    "authors": "K. Narasimhan, A. Yala, R. Barzilay",
+    "org": "MIT CSAIL",
+    "venue": "EMNLP 2016",
+    "summary": "训练强化学习智能体自主构造搜索引擎查询语句并动态整合外部文档证据以提升难例事件抽取精度。",
+    "impact": "将 RL 工具检索（Tool-Use + Search）首次成功用于文本信息抽取任务，成为 RAG/Search-RL 先驱。",
+    "tags": [
+      "强化检索",
+      "信息抽取",
+      "EMNLP Best Paper"
+    ],
+    "url": "https://aclanthology.org/D16-1261/",
+    "links": [
+      {
+        "label": "ACL Anthology",
+        "url": "https://aclanthology.org/D16-1261/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "word2vec-2013",
+      "trpo-2015"
+    ]
+  },
+  {
+    "id": "global-ccg-emnlp-2016",
+    "title": "Global Neural CCG Parsing with Optimality Guarantees",
+    "titleZh": "具备全局最优保证的神经 A* CCG 句法分析",
+    "shortLabel": "全局神经CCG",
+    "year": 2016,
+    "month": 11,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "award": "EMNLP 2016 最佳论文奖 (Best Paper)",
+    "authors": "K. Lee, M. Lewis, L. Zettlemoyer",
+    "org": "University of Washington",
+    "venue": "EMNLP 2016",
+    "summary": "将神经网络全局打分直接用于可导 A* 搜索解码，无需局部贪心近似即可求得全局最优组合语法分析树。",
+    "impact": "展示神经网络表示与经典精确启发式搜索结合的威力，获 EMNLP 2016 最佳论文。",
+    "tags": [
+      "全局解码",
+      "句法分析",
+      "EMNLP Best Paper"
+    ],
+    "url": "https://aclanthology.org/D16-1262/",
+    "links": [
+      {
+        "label": "ACL Anthology",
+        "url": "https://aclanthology.org/D16-1262/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ccg-amr-emnlp-2015"
+    ]
+  },
+  {
+    "id": "libratus-subgame-2017",
+    "title": "Safe and Nested Subgame Solving for Imperfect-Information Games",
+    "titleZh": "Libratus 核心算法：不完全信息博弈的安全嵌套子博弈求解",
+    "shortLabel": "安全子博弈求解",
+    "year": 2017,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 1,
+    "award": "NeurIPS 2017 最佳论文奖 (Best Paper)",
+    "authors": "N. Brown, T. Sandholm",
+    "org": "Carnegie Mellon University",
+    "venue": "NeurIPS 2017",
+    "summary": "提出保持对手可利用度下界的安全子博弈重构与嵌套实时重求解理论，首次在单挑无限注德扑中击败人类顶尖职业选手。",
+    "impact": "后续 Pluribus、ReBeL、CICERO 博弈对齐智能体的数学核心引擎，获 NeurIPS 2017 最佳论文。",
+    "tags": [
+      "不完全信息博弈",
+      "子博弈求解",
+      "NeurIPS Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1705.02955",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1705.02955",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "fast-convergence-games-2015"
+    ]
+  },
+  {
+    "id": "deepxplore-sosp-2017",
+    "title": "DeepXplore: Automated Whitebox Testing of Deep Learning Systems",
+    "titleZh": "DeepXplore：基于神经元覆盖率的深度学习系统白盒测试",
+    "shortLabel": "DeepXplore测试",
+    "year": 2017,
+    "month": 5,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "award": "SOSP 2017 最佳论文奖 (Best Paper)",
+    "authors": "K. Pei, Y. Cao, J. Yang, S. Jana",
+    "org": "Columbia University / Lehigh University",
+    "venue": "SOSP 2017",
+    "summary": "首次提出神经元覆盖率（Neuron Coverage）指标与差分联合优化框架，自动化生成高覆盖对抗/边界输入以揭露多个 DNN 间逻辑差异。",
+    "impact": "开创 AI 软件工程与深度学习系统白盒安全性自动化测试方向，获 SOSP 2017 最佳论文。",
+    "tags": [
+      "AI系统测试",
+      "神经元覆盖",
+      "SOSP Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1705.06640",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1705.06640",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "resnet-2015"
+    ]
+  },
+  {
+    "id": "prob-typology-acl-2017",
+    "title": "Probabilistic Typology: Deep Generative Models of Vowel Inventories",
+    "titleZh": "概率语言类型学：跨 200 余种语言元音系统的深度生成建模",
+    "shortLabel": "概率类型学",
+    "year": 2017,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "award": "ACL 2017 最佳长论文奖 (Best Long Paper)",
+    "authors": "R. Cotterell, J. Eisner",
+    "org": "Johns Hopkins University",
+    "venue": "ACL 2017",
+    "summary": "结合深度随机点过程构建跨语言音系元音系统的概率生成先验，定量检验百年语言学关于元音对称性与分散度的假说。",
+    "impact": "ACL 2017 最佳论文，验证深度生成模型在科学语言学假说定量检验中的独特价值。",
+    "tags": [
+      "语言类型学",
+      "深度生成",
+      "ACL Best Paper"
+    ],
+    "url": "https://aclanthology.org/P17-1109/",
+    "links": [
+      {
+        "label": "ACL Anthology",
+        "url": "https://aclanthology.org/P17-1109/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vae-2013"
+    ]
+  },
+  {
+    "id": "men-shopping-emnlp-2017",
+    "title": "Men Also Like Shopping: Reducing Gender Bias Amplification using Corpus-level Constraints",
+    "titleZh": "语料全局约束校准视觉与语言模型中的社会偏见放大",
+    "shortLabel": "偏见放大校准",
+    "year": 2017,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "award": "EMNLP 2017 最佳长论文奖 (Best Long Paper)",
+    "authors": "J. Zhao, T. Wang, M. Yatskar, V. Ordonez, K.-W. Chang",
+    "org": "UVA / AI2",
+    "venue": "EMNLP 2017",
+    "summary": "揭示多标签识别与视觉语义角色标注模型会显著放大训练语料性别刻板偏见，并提出拉格朗日松弛全局分布约束（RBA）实时校准预测。",
+    "impact": "开启 NLP 与多模态公平性审计与对齐研究热潮，荣获 EMNLP 2017 最佳长论文奖。",
+    "tags": [
+      "模型公平性",
+      "偏见放大",
+      "EMNLP Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1707.09457",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1707.09457",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alexnet-2012"
+    ]
+  },
+  {
+    "id": "tock-sosp-2017",
+    "title": "Multiprogramming a 64kB Computer Safely and Efficiently",
+    "titleZh": "Tock OS：在 64KB 极简微控制器上用 Rust 构建安全多任务内核",
+    "shortLabel": "Tock 嵌入式OS",
+    "year": 2017,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "award": "SOSP 2017 最佳论文奖 (Best Paper)",
+    "authors": "A. Levy, B. Campbell, B. Ghena, D. B. Giffin, P. Pannuto, P. Dutta, P. Levis",
+    "org": "Stanford / UC Berkeley / UMich",
+    "venue": "SOSP 2017",
+    "summary": "利用 Rust 编译期所有权类型隔离非信胶囊内核模块，并配合 MPU 硬件保护用户态进程，实现极低 RAM 下的强内存安全。",
+    "impact": "成为端侧传感器与物联网边缘 AI 安全微内核标杆，获 SOSP 2017 最佳论文并广泛商用。",
+    "tags": [
+      "Rust内核",
+      "安全隔离",
+      "SOSP Best Paper"
+    ],
+    "url": "https://www.tockos.org/assets/papers/tock-sosp2017.pdf",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://www.tockos.org/assets/papers/tock-sosp2017.pdf",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/tock/tock",
+        "type": "code"
+      },
+      {
+        "label": "ACM DOI",
+        "url": "https://doi.org/10.1145/3132747.3132786",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "spherical-cnns-2018",
+    "title": "Spherical CNNs",
+    "titleZh": "球面卷积网络：基于 SO(3) 等变互相关的全景与分子表征",
+    "shortLabel": "Spherical CNN",
+    "year": 2018,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "award": "ICLR 2018 最佳论文奖 (Best Paper)",
+    "authors": "T. S. Cohen, M. Geiger, J. Koehler, M. Welling",
+    "org": "University of Amsterdam / EPFL / Qualcomm",
+    "venue": "ICLR 2018",
+    "summary": "在球谐基（Spherical Harmonics）上定义广义傅里叶变换与 SO(3) 群旋转等变卷积层，天然消除 360° 全景、气象球面与分子几何中的投影畸变。",
+    "impact": "奠定几何深度学习（Geometric DL）与后续等变力场/天气大模型的关键数学基础，获 ICLR 2018 最佳论文。",
+    "tags": [
+      "等变网络",
+      "几何深度学习",
+      "ICLR Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1801.10130",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1801.10130",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "resnet-2015"
+    ]
+  },
+  {
+    "id": "amsgrad-2018",
+    "title": "On the Convergence of Adam and Beyond",
+    "titleZh": "AMSGrad：剖析 Adam 在非凸场景下的不收敛缺陷与修正方案",
+    "shortLabel": "AMSGrad 优化器",
+    "year": 2018,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "award": "ICLR 2018 最佳论文奖 (Best Paper)",
+    "authors": "S. J. Reddi, S. Kale, S. Kumar",
+    "org": "Google Research",
+    "venue": "ICLR 2018",
+    "summary": "构造严谨反例指出指数移动平均二阶矩导致 Adam 在在线凸优化中无法收敛，提出单调非增学习率下限的 AMSGrad 并给出收敛证明。",
+    "impact": "深入重塑大模型优化器收敛性分析范式，荣获 ICLR 2018 最佳论文奖。",
+    "tags": [
+      "优化器理论",
+      "Adam收敛性",
+      "ICLR Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1904.09237",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1904.09237",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "adam-2014"
+    ]
+  },
+  {
+    "id": "unsupervised-mt-2018",
+    "title": "Phrase-Based & Neural Unsupervised Machine Translation",
+    "titleZh": "零平行语料无监督神经机器翻译：跨语言对齐+去噪+回译",
+    "shortLabel": "无监督机器翻译",
+    "year": 2018,
+    "month": 4,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "award": "EMNLP 2018 最佳长论文奖 (Best Long Paper)",
+    "authors": "G. Lample, M. Ott, A. Conneau, L. Denoyer, M. Ranzato",
+    "org": "FAIR (Meta)",
+    "venue": "EMNLP 2018",
+    "summary": "仅凭单语语料库，将跨语言嵌入初始化、语言模型去噪自编码与迭代回译（Back-Translation）统一，达到超越早期有监督系统的翻译质量。",
+    "impact": "证明大模型可从非配对多语言分布中自举跨语言映射，荣获 EMNLP 2018 最佳长论文。",
+    "tags": [
+      "无监督翻译",
+      "回译自举",
+      "EMNLP Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1804.07755",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1804.07755",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "word2vec-2013",
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "squad2-2018",
+    "title": "Know What You Don't Know: Unanswerable Questions for SQuAD",
+    "titleZh": "SQuAD 2.0：加入不可回答问题的机器阅读理解与拒答基准",
+    "shortLabel": "SQuAD 2.0 拒答",
+    "year": 2018,
+    "month": 6,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "award": "ACL 2018 最佳短论文奖 (Best Short Paper)",
+    "authors": "P. Rajpurkar, R. Jia, P. Liang",
+    "org": "Stanford University",
+    "venue": "ACL 2018",
+    "summary": "引入逾 5 万条极具迷惑性的对抗构造无答案问题，强制阅读理解模型学会区分“找不到答案/信息不足”并主动拒答。",
+    "impact": "成为检测预训练模型幻觉边界与“知之为知之”校准能力的核心标准基准，获 ACL 2018 最佳短论文。",
+    "tags": [
+      "拒答评估",
+      "幻觉基准",
+      "ACL Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1806.03822",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1806.03822",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "cnn-dm-acl-2016",
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "multiwoz-2018",
+    "title": "MultiWOZ - A Large-Scale Multi-Domain Wizard-of-Oz Dataset for Task-Oriented Dialogue Modelling",
+    "titleZh": "MultiWOZ：大规模跨域多轮任务型对话与状态追踪基准",
+    "shortLabel": "MultiWOZ 对话",
+    "year": 2018,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 2,
+    "award": "EMNLP 2018 最佳资源论文奖 (Best Resource Paper)",
+    "authors": "P. Budzianowski, T.-H. Wen, B.-H. Tseng, et al.",
+    "org": "University of Cambridge / PolyAI",
+    "venue": "EMNLP 2018",
+    "summary": "构建跨越酒店、餐厅、交通等 7 个领域的一万余条多轮完整对话状态标注语料，驱动槽位填充与端到端工具型对话代理研究。",
+    "impact": "成为评估任务型 Agent 意图追踪与多轮协同调用的标准评测基石，获 EMNLP 2018 最佳资源论文。",
+    "tags": [
+      "多轮对话",
+      "任务Agent基准",
+      "EMNLP Best Resource"
+    ],
+    "url": "https://arxiv.org/abs/1810.00278",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1810.00278",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "seq2seq-2014"
+    ]
+  },
+  {
+    "id": "legoos-osdi-2018",
+    "title": "LegoOS: A Disseminated, Distributed OS for Hardware Resource Disaggregation",
+    "titleZh": "LegoOS：面向硬件资源池化解耦的分离内核分布式操作系统",
+    "shortLabel": "LegoOS 解耦内核",
+    "year": 2018,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "award": "OSDI 2018 最佳论文奖 (Jay Lepreau Best Paper)",
+    "authors": "Y. Shan, Y. Huang, Y. Chen, Y. Zhang",
+    "org": "Purdue University / UC San Diego",
+    "venue": "OSDI 2018",
+    "summary": "颠覆传统单机紧耦合内核模型，设计算力、远端内存与存储硬件彼此独立、通过高速互联协同的 Split-Kernel 池化操作系统。",
+    "impact": "引领后续远端显存池化、Disaggregated AI 推理与存算分离集群调度架构（如 Mooncake）。",
+    "tags": [
+      "资源池化",
+      "解耦架构",
+      "OSDI Best Paper"
+    ],
+    "url": "https://www.usenix.org/conference/osdi18/presentation/shan",
+    "links": [
+      {
+        "label": "USENIX",
+        "url": "https://www.usenix.org/conference/osdi18/presentation/shan",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "rept-osdi-2018",
+    "title": "REPT: Reverse Debugging of Failures in Deployed Software",
+    "titleZh": "REPT：利用硬件控制流追踪高效逆向重构线上崩溃现场",
+    "shortLabel": "REPT 逆向调试",
+    "year": 2018,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "award": "OSDI 2018 最佳论文奖 (Jay Lepreau Best Paper)",
+    "authors": "W. Cui, X. Ge, B. Kasikci, B. Niu, U. Sharma, R. Wang, I. Yun",
+    "org": "Microsoft Research / UMich / Georgia Tech",
+    "venue": "OSDI 2018",
+    "summary": "结合 Intel PT 轻量分支追踪与离线逆向数据流推导，以不足 2% 线上开销高保真恢复线上崩溃时的寄存器与内存状态历史。",
+    "impact": "大幅提升大规模云原生生产集群与分布式服务故障排错效率，获 OSDI 2018 最佳论文。",
+    "tags": [
+      "硬件追踪",
+      "生产级调试",
+      "OSDI Best Paper"
+    ],
+    "url": "https://www.usenix.org/conference/osdi18/presentation/weidong",
+    "links": [
+      {
+        "label": "USENIX",
+        "url": "https://www.usenix.org/conference/osdi18/presentation/weidong",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "fl-scale-mlsys-2019",
+    "title": "Towards Federated Learning at Scale: System Design",
+    "titleZh": "规模化联邦学习系统：端云协同训练、容错通信与隐私聚合架构",
+    "shortLabel": "规模联邦学习",
+    "year": 2019,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 1,
+    "award": "MLSys 2019 最佳论文奖 (Best Paper)",
+    "authors": "K. Bonawitz, H. Eichner, W. Grieskamp, H. B. McMahan, et al.",
+    "org": "Google",
+    "venue": "MLSys 2019",
+    "summary": "完整设计并部署面向数千万真实移动设备的异步联邦学习训练平台，涵盖参与者调度、安全聚合协议与设备端异构节能约束。",
+    "impact": "工业级规模化联邦学习系统开山之作，奠定 MLSys 首届大会标杆，获 MLSys 2019 最佳论文。",
+    "tags": [
+      "联邦学习",
+      "分布式系统",
+      "MLSys Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1902.01046",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1902.01046",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "tensorflow-2016",
+      "ray-2018"
+    ]
+  },
+  {
+    "id": "uniform-conv-2019",
+    "title": "Uniform convergence may be unable to explain generalization in deep learning",
+    "titleZh": "质疑一致收敛理论：过参数化神经网络泛化谜题的严格反例",
+    "shortLabel": "一致收敛悖论",
+    "year": 2019,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "award": "NeurIPS 2019 杰出新方向论文奖 (Outstanding New Directions)",
+    "authors": "V. Nagarajan, J. Z. Kolter",
+    "org": "Carnegie Mellon University",
+    "venue": "NeurIPS 2019",
+    "summary": "构造经 SGD 训练即可良好泛化的线性可分数据分布，并证明所有与数据无关乃至依赖训练算法的一类一致收敛上界在该例上必然失效且趋于空洞。",
+    "impact": "推动深度学习泛化理论转向分布依赖、算法稳定性与隐式偏置机制，获 NeurIPS 2019 杰出论文。",
+    "tags": [
+      "泛化理论",
+      "过参数化",
+      "NeurIPS Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/1902.04742",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1902.04742",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "rethinking-generalization-2017"
+    ]
+  },
+  {
+    "id": "nmt-bridge-acl-2019",
+    "title": "Bridging the Gap between Training and Inference for Neural Machine Translation",
+    "titleZh": "弥合自回归 NMT 训练教师强制与推理暴露偏差的 OR-NMT",
+    "shortLabel": "NMT暴露偏差",
+    "year": 2019,
+    "month": 6,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "award": "ACL 2019 最佳长论文奖 (Best Long Paper)",
+    "authors": "W. Zhang, Y. Feng, F. Meng, D. You, Q. Liu",
+    "org": "ICT CAS / Huawei Noah's Ark",
+    "venue": "ACL 2019",
+    "summary": "提出词级与句级 Oracle 采样动态混入生成词元代替纯真值教师强制，缓解自回归解码暴露偏差（Exposure Bias）并提升翻译 BLEU。",
+    "impact": "系统解决序列自回归模型训练推理不一致问题的经典方法，荣获 ACL 2019 最佳长论文。",
+    "tags": [
+      "暴露偏差",
+      "自回归解码",
+      "ACL Best Paper"
+    ],
+    "url": "https://aclanthology.org/P19-1426/",
+    "links": [
+      {
+        "label": "ACL Anthology",
+        "url": "https://aclanthology.org/P19-1426/",
+        "type": "paper"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1906.02448",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "vib-emb-emnlp-2019",
+    "title": "Specializing Word Embeddings (for Parsing) by Information Bottleneck",
+    "titleZh": "用变分信息瓶颈专为下游句法分析蒸馏词表征",
+    "shortLabel": "VIB 词表征蒸馏",
+    "year": 2019,
+    "month": 11,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "award": "EMNLP 2019 最佳论文奖 (Best Paper)",
+    "authors": "X. L. Li, J. Eisner",
+    "org": "Stanford / Johns Hopkins University",
+    "venue": "EMNLP 2019",
+    "summary": "利用变分信息瓶颈（VIB）将 BERT/ELMo 预训练表征非线性压缩并过滤与句法无关的语义噪声，在极低维空间大幅提升跨语言剖析精度。",
+    "impact": "展示了信息瓶颈对大模型通用表征做任务定向提纯的有效性，获 EMNLP 2019 最佳论文。",
+    "tags": [
+      "信息瓶颈",
+      "表征压缩",
+      "EMNLP Best Paper"
+    ],
+    "url": "https://aclanthology.org/D19-1276/",
+    "links": [
+      {
+        "label": "ACL Anthology",
+        "url": "https://aclanthology.org/D19-1276/",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "bert-2018"
+    ]
+  },
+  {
+    "id": "serval-sosp-2019",
+    "title": "Scaling symbolic evaluation for automated verification of systems code with Serval",
+    "titleZh": "Serval：扩展符号执行验证真实系统与安全监控内核代码",
+    "shortLabel": "Serval 符号验证",
+    "year": 2019,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "award": "SOSP 2019 最佳论文奖 (Best Paper)",
+    "authors": "L. Nelson, J. Bornholt, R. Gu, A. Baumann, E. Torlak, X. Wang",
+    "org": "UW / Columbia / Microsoft Research",
+    "venue": "SOSP 2019",
+    "summary": "将可验证指令集解释器与状态分割符号执行结合，自动化完成 RISC-V 安全监控器与 BPF 验证器底层代码无边界越界与信息泄露证明。",
+    "impact": "推进自动化符号执行进入工业级操作系统内核二进制验证，获 SOSP 2019 最佳论文奖。",
+    "tags": [
+      "符号执行",
+      "内核安全",
+      "SOSP Best Paper"
+    ],
+    "url": "https://dl.acm.org/doi/10.1145/3341301.3359641",
+    "links": [
+      {
+        "label": "ACM DOI",
+        "url": "https://dl.acm.org/doi/10.1145/3341301.3359641",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "crash-refinement-osdi-2016"
+    ]
+  },
+  {
+    "id": "fedprox-mlsys-2020",
+    "title": "Federated Optimization in Heterogeneous Networks",
+    "titleZh": "FedProx：面向系统与统计双异构网络的稳健联邦优化",
+    "shortLabel": "FedProx 优化",
+    "year": 2020,
+    "month": 3,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "award": "MLSys 2020 最佳论文奖 (Best Paper)",
+    "authors": "T. Li, A. K. Sahu, M. Zaheer, M. Sanjabi, A. Talwalkar, V. Smith",
+    "org": "CMU / Bosch / Google",
+    "venue": "MLSys 2020",
+    "summary": "在本地客户端目标函数中添加近端正则项 L2 惩罚局部偏移并容忍异构设备提前返回部分更新，首次证明非 IID 分布下联邦收敛保证。",
+    "impact": "成为非独立同分布与算力异构环境下联邦训练的标准基准方法，获 MLSys 2020 最佳论文。",
+    "tags": [
+      "联邦优化",
+      "异构训练",
+      "MLSys Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1812.06127",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1812.06127",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "fl-scale-mlsys-2019"
+    ]
+  },
+  {
+    "id": "symmetric-sets-2020",
+    "title": "On Learning Sets of Symmetric Elements",
+    "titleZh": "DSS 架构：同时兼具元素与集合双对称性的通用不变表征",
+    "shortLabel": "双对称集合网",
+    "year": 2020,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "award": "ICML 2020 最佳论文奖 (Best Paper)",
+    "authors": "H. Maron, O. Litany, G. Chechik, E. Fetaya",
+    "org": "NVIDIA Research / Stanford / Bar-Ilan",
+    "venue": "ICML 2020",
+    "summary": "严格刻画图集、点云序列或多视角图像集等“对称元素的无序集合”的线性等变算子完备基并证明通用逼近定理。",
+    "impact": "统一集合等变与元素对称性几何深度学习理论框架，荣获 ICML 2020 最佳论文奖。",
+    "tags": [
+      "群等变",
+      "集合表征",
+      "ICML Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2002.08599",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2002.08599",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "pointnet-2017",
+      "spherical-cnns-2018"
+    ]
+  },
+  {
+    "id": "silent-speech-emnlp-2020",
+    "title": "Digital Voicing of Silent Speech",
+    "titleZh": "基于面部表面肌电信号（sEMG）的默读无声语音神经合成",
+    "shortLabel": "sEMG 默读合成",
+    "year": 2020,
+    "month": 10,
+    "pillar": "science",
+    "domain": "bci",
+    "track": "bci-decode",
+    "tier": 2,
+    "award": "EMNLP 2020 最佳论文奖 (Best Paper)",
+    "authors": "D. Gaddy, D. Klein",
+    "org": "UC Berkeley",
+    "venue": "EMNLP 2020",
+    "summary": "采集构音肌群表面肌电信号，通过有声-无声动态时间规整对齐音频目标，让发声障碍者或静默口型直接合成高清晰连续英语语音。",
+    "impact": "无创构音肌电接口与语言合成交叉领域的里程碑成果，获 EMNLP 2020 最佳论文。",
+    "tags": [
+      "无声语音",
+      "肌电解码",
+      "EMNLP Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2010.02960",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2010.02960",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "protean-osdi-2020",
+    "title": "Protean: VM Allocation Service at Scale",
+    "titleZh": "Protean：Azure 大规模异构云虚拟机全局高吞吐调度引擎",
+    "shortLabel": "Protean 云调度",
+    "year": 2020,
+    "month": 11,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "award": "OSDI 2020 最佳论文奖 (Jay Lepreau Best Paper)",
+    "authors": "O. Hadary, L. Marshall, I. Menache, M. Russinovich, T. Moscibroda, et al.",
+    "org": "Microsoft Azure / Microsoft Research",
+    "venue": "OSDI 2020",
+    "summary": "提出基于规则拓扑树与分布式缓存的异步状态机调度器，在毫秒级延迟下协调全球百万级服务器碎片化防抖动资源装箱。",
+    "impact": "支撑公有云与大模型算力租户高并发扩缩容的工业界调度系统典范，获 OSDI 2020 最佳论文。",
+    "tags": [
+      "集群调度",
+      "云基础设施",
+      "OSDI Best Paper"
+    ],
+    "url": "https://www.usenix.org/conference/osdi20/presentation/hadary",
+    "links": [
+      {
+        "label": "USENIX",
+        "url": "https://www.usenix.org/conference/osdi20/presentation/hadary",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ray-2018"
+    ]
+  },
+  {
+    "id": "data-movement-mlsys-2021",
+    "title": "Data Movement Is All You Need: A Case Study on Optimizing Transformers",
+    "titleZh": "数据搬运才是核心瓶颈：面向访存感知优化的 Transformer 编译体系",
+    "shortLabel": "访存优化编译",
+    "year": 2020,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "award": "MLSys 2021 杰出论文奖 (Outstanding Paper)",
+    "authors": "A. Ivanov, N. Dryden, T. Ben-Nun, S. Li, T. Hoefler",
+    "org": "ETH Zurich",
+    "venue": "MLSys 2021",
+    "summary": "量化分析 Transformer 计算中访存带宽而非 FLOPs 主导耗时，基于数据中心状态多图（DaCe）实现算子融合使 BERT 训练吞吐提升 30% 以上。",
+    "impact": "直接点明 IO/SRAM 访存瓶颈命题，与 FlashAttention 等访存感知内核设计思想一脉相承。",
+    "tags": [
+      "IO感知",
+      "算子融合",
+      "MLSys Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2007.00072",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2007.00072",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "tvm-2018"
+    ]
+  },
+  {
+    "id": "pollux-osdi-2021",
+    "title": "Pollux: Co-adaptive Cluster Scheduling for Goodput-Optimized Deep Learning",
+    "titleZh": "Pollux：协同自适应批大小与学习率的 Goodput 深度学习调度",
+    "shortLabel": "Pollux 调度器",
+    "year": 2021,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "award": "OSDI 2021 最佳论文奖 (Jay Lepreau Best Paper)",
+    "authors": "A. Qiao, S. K. Choe, S. J. Subramanya, H. Zhang, G. R. Ganger, E. P. Xing",
+    "org": "CMU / Petuum / MBZUAI",
+    "venue": "OSDI 2021",
+    "summary": "联合优化系统吞吐与统计梯度噪声尺度（Goodput），在异构集群上动态重分配 GPU 与自适应调大/调小全局 Batch Size。",
+    "impact": "首次将深度学习统计效率直接编入系统层资源弹性调度器，荣获 OSDI 2021 最佳论文。",
+    "tags": [
+      "Goodput调度",
+      "弹性训练",
+      "OSDI Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2008.12260",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2008.12260",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ray-2018"
+    ]
+  },
+  {
+    "id": "volt-acl-2021",
+    "title": "Vocabulary Learning via Optimal Transport for Neural Machine Translation",
+    "titleZh": "VOLT：基于最优传输理论无试错搜索大语言词表规模",
+    "shortLabel": "VOLT 词表优化",
+    "year": 2021,
+    "month": 8,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "award": "ACL 2021 最佳论文奖 (Best Paper)",
+    "authors": "J. Xu, H. Zhou, C. Gan, Z. Zheng, L. Li",
+    "org": "ByteDance AI Lab",
+    "venue": "ACL 2021",
+    "summary": "将词表构造建模为边际互信息熵率与压缩效率之间的离散最优传输（OT）问题，无需昂贵重训即可搜得更紧凑且更高精度词表。",
+    "impact": "ACL 2021 最佳论文，揭示信息论最优传输在 Tokenization 设计中的理论指导意义。",
+    "tags": [
+      "词表优化",
+      "最优传输",
+      "ACL Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2012.15671",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2012.15671",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "mauve-2021",
+    "title": "MAUVE: Measuring the Gap Between Neural Text and Human Text using Divergence Frontiers",
+    "titleZh": "MAUVE：用散度前沿曲线定量度量生成文本与人类分布差距",
+    "shortLabel": "MAUVE 评测",
+    "year": 2021,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "award": "NeurIPS 2021 杰出论文奖 (Outstanding Paper)",
+    "authors": "K. Pillutla, S. Swayamdipta, R. Zellers, S. Welleck, Y. Choi, et al.",
+    "org": "UW / Allen AI",
+    "venue": "NeurIPS 2021",
+    "summary": "通过计算嵌入空间中机器分布与人类分布 KL 混合权衡曲线下面积（Type I / Type II 误差前沿），首次克服 BLEU/PPL 对多样性的盲区。",
+    "impact": "成为评测开放域长文本生成质量与多样性权衡的事实标准指标之一，获 NeurIPS 2021 杰出论文。",
+    "tags": [
+      "文本评估",
+      "分布散度",
+      "NeurIPS Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2102.01454",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2102.01454",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gpt2-2019"
+    ]
+  },
+  {
+    "id": "deep-rl-precipice-2021",
+    "title": "Deep Reinforcement Learning at the Edge of the Statistical Precipice",
+    "titleZh": "RL 统计学反思（rliable）：基于 IQM 与自举置信区间的可靠评测",
+    "shortLabel": "rliable 统计评估",
+    "year": 2021,
+    "month": 8,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "award": "NeurIPS 2021 杰出论文奖 (Outstanding Paper)",
+    "authors": "R. Agarwal, M. Schwarzer, P. S. Castro, A. Courville, M. G. Bellemare",
+    "org": "Google Brain / Mila",
+    "venue": "NeurIPS 2021",
+    "summary": "指出少种子数均值评测深度强化学习存在严重统计失真，提出基于分位数均值（IQM）、性能剖面曲线和分层自助法的 `rliable` 规范。",
+    "impact": "彻底改变了强化学习与具身智能顶会实验报告规范，荣获 NeurIPS 2021 杰出论文奖。",
+    "tags": [
+      "RL评测规范",
+      "统计可信度",
+      "NeurIPS Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2108.13264",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2108.13264",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ppo-2017",
+      "sac-2018"
+    ]
+  },
+  {
+    "id": "pes-2021",
+    "title": "Unbiased Gradient Estimation in Unrolled Computation Graphs with Persistent Evolution Strategies",
+    "titleZh": "持久演化策略 PES：解决长展开计算图梯度截断偏置的零偏估计",
+    "shortLabel": "PES 持久演化",
+    "year": 2021,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 2,
+    "award": "ICML 2021 杰出论文奖 (Outstanding Paper)",
+    "authors": "P. Vicol, L. Metz, J. Sohl-Dickstein",
+    "org": "University of Toronto / Google Brain",
+    "venue": "ICML 2021",
+    "summary": "消除基于展开优化器超参数或 RNN 训练中截断反向传播的时间截断偏差，通过累加连续扰动实现显存 O(1) 的无偏梯度估计。",
+    "impact": "为不可微长视野元学习、超参演化与长程控制策略提供严谨无偏零阶梯估计，获 ICML 2021 杰出论文。",
+    "tags": [
+      "零阶优化",
+      "无偏估计",
+      "ICML Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2112.13835",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2112.13835",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "adam-2014"
+    ]
+  },
+  {
+    "id": "marvl-emnlp-2021",
+    "title": "Visually Grounded Reasoning across Languages and Cultures",
+    "titleZh": "MaRVL：面向多语言与跨多元文化概念的视觉接地推理基准",
+    "shortLabel": "MaRVL 多语视觉",
+    "year": 2021,
+    "month": 9,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 2,
+    "award": "EMNLP 2021 最佳长论文奖 (Best Long Paper)",
+    "authors": "F. Liu, E. Bugliarello, E. M. Ponti, S. Reddy, N. Collier, D. Elliott",
+    "org": "Cambridge / Copenhagen / McGill",
+    "venue": "EMNLP 2021",
+    "summary": "从零由各文化母语者独立构思与采集图像而非机械翻译英语数据，揭示多语言 VLM 在非西方文化场景下显著落差。",
+    "impact": "推动多模态视觉语言模型跨越英语中心偏见，荣获 EMNLP 2021 最佳长论文。",
+    "tags": [
+      "跨文化多模态",
+      "基准设计",
+      "EMNLP Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2109.13238",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2109.13238",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "clip-2021"
+    ]
+  },
+  {
+    "id": "kangaroo-sosp-2021",
+    "title": "Kangaroo: Caching Billions of Tiny Objects on Flash",
+    "titleZh": "Kangaroo：在闪存上以极低写放大高密度缓存数十亿小对象",
+    "shortLabel": "Kangaroo 闪存",
+    "year": 2021,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "award": "SOSP 2021 最佳论文奖 (Best Paper)",
+    "authors": "S. McAllister, B. Berg, J. Tutuncu-Macias, J. Yang, N. Beckmann, G. R. Ganger, et al.",
+    "org": "CMU / Facebook / UW",
+    "venue": "SOSP 2021",
+    "summary": "首创轻量级分块日志 + 集合关联混合二级闪存缓存设计，在低 DRAM 占用下将千万亿级小特征对象 miss ratio 降低约 29%。",
+    "impact": "已在超大规模线上向量/特征缓存集群落地，获 SOSP 2021 最佳论文奖。",
+    "tags": [
+      "闪存缓存",
+      "特征存储",
+      "SOSP Best Paper"
+    ],
+    "url": "https://dl.acm.org/doi/10.1145/3477132.3483576",
+    "links": [
+      {
+        "label": "ACM DOI",
+        "url": "https://dl.acm.org/doi/10.1145/3477132.3483576",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "ml-exray-mlsys-2022",
+    "title": "ML-EXray: Visibility into ML Deployment on the Edge",
+    "titleZh": "ML-EXray：移动端真实推理部署瓶颈全链路可观测探针系统",
+    "shortLabel": "ML-EXray 边端",
+    "year": 2022,
+    "month": 8,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "award": "MLSys 2022 杰出论文奖 (Outstanding Paper)",
+    "authors": "H. Qiu, I. Vavelidou, J. Li, P. Warden, S. Katti, et al.",
+    "org": "UC Riverside / Stanford / Google",
+    "venue": "MLSys 2022",
+    "summary": "从系统帧采集、预处理算子到硬件委托层提供端到端毫秒级推理追踪，量化披露边端真实硬件算子回退与量化错位损失。",
+    "impact": "建立移动端端侧 AI 部署标准化可观测诊断框架，荣获 MLSys 2022 杰出论文。",
+    "tags": [
+      "端侧部署",
+      "推理诊断",
+      "MLSys Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2111.04779",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2111.04779",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "deep-compression-2016",
+      "tvm-2018"
+    ]
+  },
+  {
+    "id": "factuality-simp-acl-2022",
+    "title": "Evaluating Factuality in Text Simplification",
+    "titleZh": "文本简化中的事实保真度错误分类与自动评估审计",
+    "shortLabel": "简化事实审计",
+    "year": 2022,
+    "month": 4,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "award": "ACL 2022 最佳论文奖 (Best Paper)",
+    "authors": "A. Devaraj, W. Sheffield, B. C. Wallace, J. J. Li",
+    "org": "UT Austin / Northeastern University",
+    "venue": "ACL 2022",
+    "summary": "提出细粒度事实遗漏、歪曲与幻觉插入错误分类学，揭示常规自动指标完全盲视改写后的事实偏差并发布审计数据集。",
+    "impact": "推动大模型文本摘要与改写任务事实一致性评测规范化，获 ACL 2022 最佳论文。",
+    "tags": [
+      "事实一致性",
+      "幻觉审计",
+      "ACL Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2204.07562",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2204.07562",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "bert-2018"
+    ]
+  },
+  {
+    "id": "v-usable-info-2022",
+    "title": "Understanding Dataset Difficulty with V-Usable Information",
+    "titleZh": "基于 V-可用信息理论（PVI）定量剖析数据集难度与捷径",
+    "shortLabel": "PVI 数据难度",
+    "year": 2022,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-scaling",
+    "tier": 2,
+    "award": "ICML 2022 杰出论文奖 (Outstanding Paper)",
+    "authors": "K. Ethayarajh, Y. Choi, S. Swayamdipta",
+    "org": "Stanford / Allen AI",
+    "venue": "ICML 2022",
+    "summary": "将信息论推广到受计算模型族 V 约束的条件互信息（PVI），逐样本度量哪些数据实例对特定容量模型真正包含可学信号。",
+    "impact": "成为后训练高价值数据筛选与数据集污染/捷径诊断的核心理论度量，获 ICML 2022 杰出论文。",
+    "tags": [
+      "数据难度",
+      "V可用信息",
+      "ICML Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2110.08420",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2110.08420",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "bert-2018"
+    ]
+  },
+  {
+    "id": "xrp-osdi-2022",
+    "title": "XRP: In-Kernel Storage Functions with eBPF",
+    "titleZh": "XRP：借助 eBPF 在内核 NVMe 驱动层卸载 B-树索引检索",
+    "shortLabel": "XRP 内核卸载",
+    "year": 2022,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "award": "OSDI 2022 最佳论文奖 (Jay Lepreau Best Paper)",
+    "authors": "Y. Zhong, H. Li, Y. J. Wu, A. Cidon, R. Stutsman, et al.",
+    "org": "Columbia / Utah",
+    "venue": "OSDI 2022",
+    "summary": "允许用户将 B+ 树多跳指针遍历安全挂载至 Linux NVMe 驱动软中断层，绕过传统文件系统/上下文切换将长尾延迟减半并翻倍吞吐。",
+    "impact": "启发大规模向量索引磁盘查找与内核级 eBPF AI 特征卸载，获 OSDI 2022 最佳论文。",
+    "tags": [
+      "eBPF内核",
+      "NVMe直通",
+      "OSDI Best Paper"
+    ],
+    "url": "https://www.usenix.org/conference/osdi22/presentation/zhong",
+    "links": [
+      {
+        "label": "USENIX",
+        "url": "https://www.usenix.org/conference/osdi22/presentation/zhong",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "kangaroo-sosp-2021"
+    ]
+  },
+  {
+    "id": "kilogram-emnlp-2022",
+    "title": "Abstract Visual Reasoning with Tangram Shapes",
+    "titleZh": "KiloGram：用七巧板图形与语用参照博弈评测抽象视觉推理",
+    "shortLabel": "KiloGram 抽象",
+    "year": 2022,
+    "month": 11,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 2,
+    "award": "EMNLP 2022 最佳长论文奖 (Best Long Paper)",
+    "authors": "A. Ji, N. Kojima, N. Rush, A. Suhr, W. K. Vong, R. D. Hawkins, Y. Artzi",
+    "org": "Cornell University / NYU / Princeton",
+    "venue": "EMNLP 2022",
+    "summary": "采集千余张抽象几何七巧板图形的多粒度自然语言部件拆解描述，系统检验多模态大模型在无常见语义标签下的抽象视觉对齐能力。",
+    "impact": "EMNLP 2022 最佳长论文，揭示强依赖具体物体的视觉表征在纯抽象几何语用中的局限。",
+    "tags": [
+      "抽象推理",
+      "多模态对齐",
+      "EMNLP Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2211.16492",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2211.16492",
+        "type": "paper"
+      },
+      {
+        "label": "ACL Anthology",
+        "url": "https://aclanthology.org/2022.emnlp-main.38/",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "clip-2021"
+    ]
+  },
+  {
+    "id": "scaling-transformer-inf-2023",
+    "title": "Efficiently Scaling Transformer Inference",
+    "titleZh": "高效扩展 Transformer 推理：面向万亿权重在 TPU 集群上的张量并行拆解",
+    "shortLabel": "大模型推理扩展",
+    "year": 2022,
+    "month": 11,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 1,
+    "award": "MLSys 2023 杰出论文奖 (Outstanding Paper)",
+    "authors": "R. Pope, S. Douglas, A. Chowdhery, J. Devlin, J. Bradbury, J. Dean, et al.",
+    "org": "Google Research",
+    "venue": "MLSys 2023",
+    "summary": "定量剖析 540B PaLM 模型在多轴 TPUv4 拓扑上的 KV Cache 内存瓶颈，结合 2D 权重固定与跨层异步流水并行将 MFU 提升至新高。",
+    "impact": "与 FlashAttention、vLLM 并列成为 LLM 超大集群低延迟服务架构设计教科书级规范，获 MLSys 2023 杰出论文。",
+    "tags": [
+      "张量并行",
+      "KV Cache瓶颈",
+      "MLSys Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2211.05102",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2211.05102",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alpa-2022",
+      "orca-2022"
+    ]
+  },
+  {
+    "id": "relm-mlsys-2023",
+    "title": "Validating Large Language Models with ReLM",
+    "titleZh": "ReLM：基于正则自动机等价约束对大模型展开严格系统级形式验证",
+    "shortLabel": "ReLM 正则验证",
+    "year": 2022,
+    "month": 11,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-tool",
+    "tier": 2,
+    "award": "MLSys 2023 杰出论文奖 (Outstanding Paper)",
+    "authors": "M. Kuchnik, V. Smith, G. Amvrosiadis",
+    "org": "CMU",
+    "venue": "MLSys 2023",
+    "summary": "将非确定性自回归文本生成约束在正则语言编译成的确定性有限自动机上执行最短路与精确采样，定量审计记忆泄露与 JSON/SQL 合规率。",
+    "impact": "先于诸多结构化约束解码框架提出，建立大模型验证与约束输出的系统工程范式，获 MLSys 2023 杰出论文。",
+    "tags": [
+      "结构化解码",
+      "正则自动机",
+      "MLSys Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2211.15458",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2211.15458",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gpt2-2019"
+    ]
+  },
+  {
+    "id": "scalene-osdi-2023",
+    "title": "Triangulating Python Performance Issues with SCALENE",
+    "titleZh": "SCALENE：同时精准分离 Python CPU、GPU 与内存拷贝瓶颈的剖析器",
+    "shortLabel": "SCALENE 剖析",
+    "year": 2023,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "award": "OSDI 2023 最佳论文奖 (Jay Lepreau Best Paper)",
+    "authors": "E. D. Berger, S. Stern, J. A. Pizzorno",
+    "org": "UMass Amherst",
+    "venue": "OSDI 2023",
+    "summary": "创新使用逐行样本时间切分与定制分配追踪器，以极低开销在 AI Python 代码中同时精确定位解释器耗时、C/CUDA 扩展耗时与峰值内存泄漏。",
+    "impact": "成为 AI 研究者定位 PyTorch 数据加载与显存泄漏的高频工程利器，荣获 OSDI 2023 最佳论文。",
+    "tags": [
+      "性能剖析",
+      "Python/GPU",
+      "OSDI Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2212.07597",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2212.07597",
+        "type": "paper"
+      },
+      {
+        "label": "USENIX",
+        "url": "https://www.usenix.org/conference/osdi23/presentation/berger",
+        "type": "venue"
+      }
+    ],
+    "parents": [
+      "coz-sosp-2015"
+    ]
+  },
+  {
+    "id": "new-yorker-humor-acl-2023",
+    "title": "Do Androids Laugh at Electric Sheep? Humor \"Understanding\" Benchmarks from The New Yorker Caption Contest",
+    "titleZh": "机器懂幽默吗？《纽约客》漫画配字语义双关高阶推理基准",
+    "shortLabel": "幽默推理基准",
+    "year": 2023,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-reasoning",
+    "tier": 2,
+    "award": "ACL 2023 最佳论文奖 (Best Paper)",
+    "authors": "J. Hessel, A. Marasovic, J. D. Hwang, L. Lee, Y. Choi, et al.",
+    "org": "Allen AI / Cornell / UW / OpenAI",
+    "venue": "ACL 2023",
+    "summary": "构建从视觉隐喻匹配到解释笑点原因的三级《纽约客》漫画基准，证明哪怕强力大模型仍显著落后于具备常识心智理论的人类。",
+    "impact": "揭示多模态模型浅层识别与深层语用反讽/幽默推理间的核心鸿沟，获 ACL 2023 最佳论文。",
+    "tags": [
+      "心智理论",
+      "隐喻推理",
+      "ACL Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2209.06293",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2209.06293",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "cot-2022",
+      "clip-2021"
+    ]
+  },
+  {
+    "id": "treesls-sosp-2023",
+    "title": "TreeSLS: A Whole-system Persistent Microkernel with Tree-structured State Checkpoint on NVM",
+    "titleZh": "TreeSLS：在非易失内存上以树状能力检查点打造整机持久化微内核",
+    "shortLabel": "TreeSLS 微内核",
+    "year": 2023,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "award": "SOSP 2023 最佳论文奖 (Best Paper)",
+    "authors": "F. Wu, M. Dong, G. Mo, H. Chen",
+    "org": "Shanghai Jiao Tong University (IPADS)",
+    "venue": "SOSP 2023",
+    "summary": "基于树状能力页表在 NVM 上实现全系统微秒级原子增量检查点与外部同步机制，彻底打通无损断点续跑与瞬间容器恢复。",
+    "impact": "中国大陆团队首次斩获 SOSP 最佳论文奖的代表性里程碑系统工作。",
+    "tags": [
+      "持久化微内核",
+      "异步检查点",
+      "SOSP Best Paper"
+    ],
+    "url": "https://dl.acm.org/doi/10.1145/3600006.3613160",
+    "links": [
+      {
+        "label": "ACM DOI",
+        "url": "https://dl.acm.org/doi/10.1145/3600006.3613160",
+        "type": "paper"
+      },
+      {
+        "label": "Project",
+        "url": "https://ipads.sjtu.edu.cn/projects/treesls/",
+        "type": "project"
+      }
+    ],
+    "parents": [
+      "fscq-sosp-2015"
+    ]
+  },
+  {
+    "id": "mission-impossible-acl-2024",
+    "title": "Mission: Impossible Language Models",
+    "titleZh": "不可能语言实验：用合成逆序语法直接检验乔姆斯基对大模型普遍文法批判",
+    "shortLabel": "不可能语言模型",
+    "year": 2024,
+    "month": 1,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "award": "ACL 2024 最佳论文奖 (Best Paper)",
+    "authors": "J. Kallini, I. Papadimitriou, R. Futrell, K. Mahowald, C. Potts",
+    "org": "Stanford / UC Irvine / UT Austin",
+    "venue": "ACL 2024",
+    "summary": "在受控预训练连续谱上系统构造词序翻转、随机打乱等反自然语法“不可能语言”，实证证明 Transformer 拥有强归纳偏置远非盲目万能拟合器。",
+    "impact": "正面回应认知语言学核心争论，确立 Transformer 归纳偏好研究新范式，获 ACL 2024 最佳论文。",
+    "tags": [
+      "归纳偏置",
+      "形式语法",
+      "ACL Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2401.06416",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2401.06416",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017"
+    ]
+  },
+  {
+    "id": "backward-lens-emnlp-2024",
+    "title": "Backward Lens: Projecting Language Model Gradients into the Vocabulary Space",
+    "titleZh": "Backward Lens：将大模型反向梯度流直接映射回词表空间进行机制解释",
+    "shortLabel": "Backward Lens",
+    "year": 2024,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "reasoning",
+    "track": "rl-align",
+    "tier": 2,
+    "award": "EMNLP 2024 最佳论文奖 (Best Paper)",
+    "authors": "S. Katz, Y. Belinkov, M. Geva, L. Wolf",
+    "org": "Tel Aviv University / Technion",
+    "venue": "EMNLP 2024",
+    "summary": "将经典的 Logit Lens 从前向激活扩展至反向梯度更新向量投影词空间，揭示知识微调与单步编辑如何按“先归位目标、再清退旧值”机制存储进 MLP。",
+    "impact": "打通可解释性与大模型知识编辑机制链路，荣获 EMNLP 2024 最佳论文奖。",
+    "tags": [
+      "可解释性",
+      "梯度投影",
+      "EMNLP Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2402.12865",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2402.12865",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "bert-2018",
+      "lora-2021"
+    ]
+  },
+  {
+    "id": "anvil-osdi-2024",
+    "title": "Anvil: Verifying Liveness of Cluster Management Controllers",
+    "titleZh": "Anvil：面向云原生与 AI 集群控制器的自动活性（Liveness）形式验证",
+    "shortLabel": "Anvil 活性验证",
+    "year": 2024,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "award": "OSDI 2024 最佳论文奖 (Jay Lepreau Best Paper)",
+    "authors": "X. Sun, W. Ma, J. T. Gu, A. Lattuada, T. Xu, et al.",
+    "org": "UIUC / ETH / VMware / UW",
+    "venue": "OSDI 2024",
+    "summary": "用 Rust Verus 形式化验证 Kubernetes 等真实分布式控制平面控制器在节点反复宕机和异步乱序事件下仍能在有限步内最终收敛到期望态。",
+    "impact": "首次实现大型分布式集群管理器活性证明并定位多起长期潜伏死锁漏洞，获 OSDI 2024 最佳论文。",
+    "tags": [
+      "活性验证",
+      "控制平面",
+      "OSDI Best Paper"
+    ],
+    "url": "https://www.usenix.org/conference/osdi24/presentation/sun-xudong",
+    "links": [
+      {
+        "label": "USENIX",
+        "url": "https://www.usenix.org/conference/osdi24/presentation/sun-xudong",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "serval-sosp-2019"
+    ]
+  },
+  {
+    "id": "cogen-emnlp-2024",
+    "title": "CoGen: Learning from Feedback with Coupled Comprehension and Generation",
+    "titleZh": "CoGen：通过理解与生成双向耦合机制从真实人机反馈持续学习",
+    "shortLabel": "CoGen 双向反馈",
+    "year": 2024,
+    "month": 8,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 2,
+    "award": "EMNLP 2024 最佳论文奖 (Best Paper)",
+    "authors": "M. O. Gul, Y. Artzi",
+    "org": "Cornell University / Cornell Tech",
+    "venue": "EMNLP 2024",
+    "summary": "在一个统一模型内同步耦合指令理解与语言生成，让人机博弈交互后的成功/失败自然交互信号无需额外人工标注即可持续反哺策略更新。",
+    "impact": "展示多轮在线交互闭环中自持续对齐与双角色相互校准威力，获 EMNLP 2024 最佳论文。",
+    "tags": [
+      "人机交互反馈",
+      "持续学习",
+      "EMNLP Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2408.15992",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2408.15992",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "kilogram-emnlp-2022",
+      "dpo-2023"
+    ]
+  },
+  {
+    "id": "ozz-sosp-2024",
+    "title": "OZZ: Identifying Kernel Out-of-Order Concurrency Bugs with In-Vivo Memory Access Reordering",
+    "titleZh": "OZZ：基于原位内存访问重排发现弱序处理器并发内核缺陷",
+    "shortLabel": "OZZ 内核并发",
+    "year": 2024,
+    "month": 11,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "award": "SOSP 2024 最佳论文奖 (Best Paper)",
+    "authors": "D. R. Jeong, Y. Choi, B. Lee, I. Shin, Y. Kwon",
+    "org": "Georgia Tech / KAIST / SNU",
+    "venue": "SOSP 2024",
+    "summary": "通过内核运行时轻量指令插桩主动可控重排弱内存序乱序窗口，批量挖出 Linux 内核及现代多核并发驱动深层隐性竞态漏洞。",
+    "impact": "在多核异构 ARM/GPU 服务器时代大幅保障内核底层并发安全性，荣获 SOSP 2024 最佳论文。",
+    "tags": [
+      "弱内存序",
+      "内核并发",
+      "SOSP Best Paper"
+    ],
+    "url": "https://dl.acm.org/doi/10.1145/3694715.3695944",
+    "links": [
+      {
+        "label": "ACM DOI",
+        "url": "https://dl.acm.org/doi/10.1145/3694715.3695944",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "treesls-sosp-2023"
+    ]
+  },
+  {
+    "id": "collabllm-2025",
+    "title": "CollabLLM: From Passive Responders to Active Collaborators",
+    "titleZh": "CollabLLM：多轮主动协作 RL 让模型从被动回答转为追问协作者",
+    "shortLabel": "CollabLLM 协作",
+    "year": 2025,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "agents",
+    "track": "agent-multi",
+    "tier": 2,
+    "award": "ICML 2025 杰出论文奖 (Outstanding Paper)",
+    "authors": "S. Wu, M. Galley, B. Peng, J. Zou, J. Leskovec, J. Gao, et al.",
+    "org": "Stanford University / Microsoft Research",
+    "venue": "ICML 2025",
+    "summary": "引入前瞻性多轮协同回报（Multiturn-aware Reward）训练大模型，学会先反问澄清模糊意图、再分步达成高质量共创答案，显着降低多轮交互试错。",
+    "impact": "推动大语言模型由“一问一答被动响应器”迈向“主动式协作智能体”，获 ICML 2025 杰出论文。",
+    "tags": [
+      "多轮协作RL",
+      "主动追问",
+      "ICML Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2502.00640",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2502.00640",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "instructgpt-2022",
+      "dpo-2023"
+    ]
+  },
+  {
+    "id": "masked-diff-order-2025",
+    "title": "Train for the Worst, Plan for the Best: Understanding Token Ordering in Masked Diffusions",
+    "titleZh": "遮罩扩散语言模型（dLLM）的词元生成顺序理论与最坏情况规划",
+    "shortLabel": "dLLM 词元序理论",
+    "year": 2025,
+    "month": 2,
+    "pillar": "foundation",
+    "domain": "llm",
+    "track": "llm-arch",
+    "tier": 2,
+    "award": "ICML 2025 杰出论文奖 (Outstanding Paper)",
+    "authors": "J. Kim, K. Shah, V. Kontonis, S. Kakade, S. Chen",
+    "org": "Harvard University / UT Austin",
+    "venue": "ICML 2025",
+    "summary": "从理论上剖析掩码离散扩散语言模型（MDM）任意词序解码成功机理，提出自适应最小熵贪心计划使推理步数与错误累积同步锐减。",
+    "impact": "直接支撑 LLaDA 等扩散 LLM 的解码规划调度机制，荣获 ICML 2025 杰出论文奖。",
+    "tags": [
+      "离散扩散",
+      "解码顺序",
+      "ICML Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2502.06768",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2502.06768",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "sedd-2024",
+      "llada-2025"
+    ]
+  },
+  {
+    "id": "basilisk-osdi-2025",
+    "title": "Basilisk: Using Provenance Invariants to Automate Proofs of Undecidable Protocols",
+    "titleZh": "Basilisk：用溯源不变量自动化证明分布式不可判定协议正确性",
+    "shortLabel": "Basilisk 协议证明",
+    "year": 2025,
+    "month": 7,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-train",
+    "tier": 2,
+    "award": "OSDI 2025 最佳论文奖 (Jay Lepreau Best Paper)",
+    "authors": "T. N. Zhang, K. Singh, T. Chajed, M. Kapritsos, B. Parno",
+    "org": "UMich / UW-Madison / CMU",
+    "venue": "OSDI 2025",
+    "summary": "提出基于消息溯源规则模板的正则不变量综合器，全自动验证 Paxos、Raft 等复杂分布式状态机容错协议且免去海量手写归纳不变式。",
+    "impact": "大幅突破复杂分布式共识与算力协同协议自动化验证上限，获 OSDI 2025 最佳论文。",
+    "tags": [
+      "协议验证",
+      "分布式共识",
+      "OSDI Best Paper"
+    ],
+    "url": "https://www.usenix.org/conference/osdi25/presentation/zhang-tony",
+    "links": [
+      {
+        "label": "USENIX",
+        "url": "https://www.usenix.org/conference/osdi25/presentation/zhang-tony",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "anvil-osdi-2024"
+    ]
+  },
+  {
+    "id": "cortenmm-sosp-2025",
+    "title": "CortenMM: Efficient Memory Management with Strong Correctness Guarantees",
+    "titleZh": "CortenMM：在强并发形式验证下兼顾极高多核吞吐的 OS 内存管理",
+    "shortLabel": "CortenMM 内核内存",
+    "year": 2025,
+    "month": 10,
+    "pillar": "foundation",
+    "domain": "infra",
+    "track": "infra-serve",
+    "tier": 2,
+    "award": "SOSP 2025 最佳论文奖 (Best Paper)",
+    "authors": "J. Zhang, X. Xu, Y. Zou, H. Chen, L. Huang, X. Wang, et al.",
+    "org": "Peking University / Zhongguancun Lab / UCLA / Ant Group",
+    "venue": "SOSP 2025",
+    "summary": "通过交易式单步锁协议统一页表抽象并完成全机验证，在 Asterinas 星绽等 Rust OS 中实现兼具强内存无错证明与碾压传统内核的多核扩展性。",
+    "impact": "打破形式验证微内核与极高性能互斥魔咒，荣获 SOSP 2025 最佳论文奖。",
+    "tags": [
+      "OS内存管理",
+      "Rust验证",
+      "SOSP Best Paper"
+    ],
+    "url": "https://dl.acm.org/doi/10.1145/3731569.3764836",
+    "links": [
+      {
+        "label": "ACM DOI",
+        "url": "https://dl.acm.org/doi/10.1145/3731569.3764836",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/TELOS-syslab/CortenMM-Artifact",
+        "type": "code"
+      }
+    ],
+    "parents": [
+      "tock-sosp-2017",
+      "treesls-sosp-2023"
+    ]
+  },
+  {
+    "id": "dynamicfusion-2015",
+    "title": "DynamicFusion: Reconstruction and Tracking of Non-Rigid Scenes in Real-Time",
+    "titleZh": "DynamicFusion：无模板单目 RGB-D 实时非刚体动态三维场景重建",
+    "shortLabel": "DynamicFusion",
+    "year": 2015,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-recon",
+    "tier": 1,
+    "award": "CVPR 2015 最佳论文奖 (Best Paper)",
+    "authors": "R. A. Newcombe, D. Fox, S. M. Seitz",
+    "org": "University of Washington",
+    "venue": "CVPR 2015",
+    "summary": "无需预设先验人体模型或离线捕捉，实时估计时变稀疏扭曲形变场（Warp Field）并将动态深度流持续融合至规范空间 TSDF 几何中。",
+    "impact": "开启动态 4D 非刚体实时空间重建先河，影响此后动态 NeRF/4DGS 与空间计算管线，获 CVPR 2015 最佳论文。",
+    "tags": [
+      "4D重建",
+      "非刚体SLAM",
+      "CVPR Best Paper"
+    ],
+    "url": "https://openaccess.thecvf.com/content_cvpr_2015/html/Newcombe_DynamicFusion_Reconstruction_and_2015_CVPR_paper.html",
+    "links": [
+      {
+        "label": "CVF",
+        "url": "https://openaccess.thecvf.com/content_cvpr_2015/html/Newcombe_DynamicFusion_Reconstruction_and_2015_CVPR_paper.html",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "visual-sim-siggraph-2015",
+    "title": "Learning Visual Similarity for Product Design with Convolutional Neural Networks",
+    "titleZh": "面向跨风格工业产品设计与检索的深度视觉相似性度量学习",
+    "shortLabel": "产品视觉检索",
+    "year": 2015,
+    "month": 7,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "award": "SIGGRAPH 2015 最佳论文奖 (Best Paper)",
+    "authors": "S. Bell, K. Bala",
+    "org": "Cornell University",
+    "venue": "SIGGRAPH 2015",
+    "summary": "使用孪生（Siamese）对比卷积网络学习跨越实景摄影与白底目录渲染图的细粒度材质/款式嵌入，开启真实场景同款检索。",
+    "impact": "确立深度对比度量表征在视觉设计搜索与跨领域图片检索中的标杆地位，并入选 SIGGRAPH 时间检验荣誉。",
+    "tags": [
+      "对比学习",
+      "视觉相似性",
+      "SIGGRAPH Best Paper"
+    ],
+    "url": "https://dl.acm.org/doi/10.1145/2766959",
+    "links": [
+      {
+        "label": "ACM DOI",
+        "url": "https://dl.acm.org/doi/10.1145/2766959",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alexnet-2012"
+    ]
+  },
+  {
+    "id": "bci-teleop-rss-2015",
+    "title": "Autonomy Infused Teleoperation with Application to BCI Manipulation",
+    "titleZh": "自主共享控制融合遥操作：极大降低脑机接口机械臂精细抓取认知负荷",
+    "shortLabel": "BCI 共享控制",
+    "year": 2015,
+    "month": 7,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "award": "RSS 2015 最佳系统论文奖 (Best Systems Paper)",
+    "authors": "K. Muelling, A. Venkatraman, J.-S. Valois, J. A. Bagnell, et al.",
+    "org": "Carnegie Mellon University / University of Pittsburgh",
+    "venue": "RSS 2015",
+    "summary": "在视觉语义与抓握候选先验下实时推断用户微弱低维脑机（BCI）操作意图并动态分配控制权重，帮助瘫痪受试者完成精巧多物体抓放。",
+    "impact": "树立具身共享自主（Shared Autonomy）与辅助脑机机器人操作经典范式，获 RSS 2015 最佳系统论文。",
+    "tags": [
+      "共享自主",
+      "BCI机械臂",
+      "RSS Best Systems"
+    ],
+    "url": "https://www.roboticsproceedings.org/rss11/p39.html",
+    "links": [
+      {
+        "label": "RSS",
+        "url": "https://www.roboticsproceedings.org/rss11/p39.html",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "deep-neural-decision-forests-2015",
+    "title": "Deep Neural Decision Forests",
+    "titleZh": "深度神经决策森林：端到端可微路由随机森林与深度卷积融合",
+    "shortLabel": "神经决策森林",
+    "year": 2015,
+    "month": 12,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "award": "ICCV 2015 最佳论文奖 (Marr Prize)",
+    "authors": "P. Kontschieder, M. Fiterau, A. Criminisi, S. Rota Bulo",
+    "org": "Microsoft Research Cambridge / CMU",
+    "venue": "ICCV 2015",
+    "summary": "用可导随机路由概率门替代硬阈值分割节点并交替凸优化叶分布，首次把经典随机决策森林完整接入端到端卷积神经网络。",
+    "impact": "获得 ICCV 2015 马尔奖（Marr Prize），打通树模型可解释路由与深层视觉特征学习。",
+    "tags": [
+      "神经树",
+      "视觉分类",
+      "ICCV Marr Prize"
+    ],
+    "url": "https://openaccess.thecvf.com/content_iccv_2015/html/Kontschieder_Deep_Neural_Decision_ICCV_2015_paper.html",
+    "links": [
+      {
+        "label": "CVF",
+        "url": "https://openaccess.thecvf.com/content_iccv_2015/html/Kontschieder_Deep_Neural_Decision_ICCV_2015_paper.html",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "alexnet-2012"
+    ]
+  },
+  {
+    "id": "dueling-dqn-2016",
+    "title": "Dueling Network Architectures for Deep Reinforcement Learning",
+    "titleZh": "对决网络 Dueling DQN：解耦状态价值流与动作优势流",
+    "shortLabel": "Dueling DQN",
+    "year": 2015,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 1,
+    "award": "ICML 2016 最佳论文奖 (Best Paper)",
+    "authors": "Z. Wang, T. Schaul, M. Hessel, H. van Hasselt, M. Lanctot, N. de Freitas",
+    "org": "Google DeepMind",
+    "venue": "ICML 2016",
+    "summary": "将 Q 函数网络分拆为状态价值 V(s) 与优势函数 A(s,a) 双分支并在末尾去均值聚合，使策略迅速泛化到所有相似状态下的动作比较。",
+    "impact": "Rainbow 家族核心组件之一，极大提升视觉强化学习样本效率与稳定性，获 ICML 2016 最佳论文。",
+    "tags": [
+      "深度RL",
+      "价值解耦",
+      "ICML Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1511.06581",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1511.06581",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "dqn-2015"
+    ]
+  },
+  {
+    "id": "pixelrnn-2016",
+    "title": "Pixel Recurrent Neural Networks",
+    "titleZh": "PixelRNN：奠定自回归逐像素离散概率图像生成范式",
+    "shortLabel": "PixelRNN",
+    "year": 2016,
+    "month": 1,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 1,
+    "award": "ICML 2016 最佳论文奖 (Best Paper)",
+    "authors": "A. van den Oord, N. Kalchbrenner, K. Kavukcuoglu",
+    "org": "Google DeepMind",
+    "venue": "ICML 2016",
+    "summary": "使用对角与行列双向 Masked 卷积/LSTM 对图像像素通道联合似然进行精确自回归因式分解与离散交叉熵训练，大幅刷新自然图像密度估计纪录。",
+    "impact": "自回归视觉生成（VQGAN/VAR/视觉Token）与 WaveNet 的直接祖师，荣获 ICML 2016 最佳论文。",
+    "tags": [
+      "自回归生成",
+      "似然建模",
+      "ICML Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1601.06759",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1601.06759",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vae-2013",
+      "gan-2014"
+    ]
+  },
+  {
+    "id": "amazon-picking-rss-2016",
+    "title": "Lessons from the Amazon Picking Challenge: Four Aspects of Building Robotic Systems",
+    "titleZh": "亚马逊拣选挑战赛系统工程启示：模块化、感知融合与物理抓握",
+    "shortLabel": "APC 仓储机器人",
+    "year": 2016,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "award": "RSS 2016 最佳系统论文奖 (Best Systems Paper)",
+    "authors": "C. Eppner, S. Hoefer, R. Jonschkowski, O. Brock, et al.",
+    "org": "TU Berlin",
+    "venue": "RSS 2016",
+    "summary": "深度复盘首届亚马逊货架杂乱物体抓取冠军系统架构，从模块-耦合、通用-假设、算力-本体耦合与开环-反馈四维提炼真实仓储系统设计原则。",
+    "impact": "影响整整一代仓储分拣、吸盘+机械爪混合末端执行器及接触富集反馈系统设计，获 RSS 2016 最佳系统论文。",
+    "tags": [
+      "工业抓取",
+      "具身系统",
+      "RSS Best Systems"
+    ],
+    "url": "https://www.roboticsproceedings.org/rss12/p36.html",
+    "links": [
+      {
+        "label": "RSS",
+        "url": "https://www.roboticsproceedings.org/rss12/p36.html",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "bci-teleop-rss-2015"
+    ]
+  },
+  {
+    "id": "surface-liquids-siggraph-2016",
+    "title": "Surface-Only Liquids",
+    "titleZh": "纯表面流体模拟：摆脱三维网格以边界积分逼近飞溅液态物理",
+    "shortLabel": "纯表面流体",
+    "year": 2016,
+    "month": 7,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-recon",
+    "tier": 2,
+    "award": "SIGGRAPH 2016 最佳论文奖 (Best Paper)",
+    "authors": "F. Da, D. Hahn, C. Batty, C. Wojtan, E. Grinspun",
+    "org": "Columbia / IST Austria / Waterloo",
+    "venue": "SIGGRAPH 2016",
+    "summary": "利用无散度涡流边界元（BEM）将复杂自由表面不可压缩流体 Navier-Stokes 求解完全降维到二维表面三角网格，实现细丝水滴高精度物理渲染。",
+    "impact": "SIGGRAPH 2016 最佳论文，大幅推进计算机图形学高分辨实时物理仿真边界。",
+    "tags": [
+      "物理仿真",
+      "流体动力学",
+      "SIGGRAPH Best Paper"
+    ],
+    "url": "https://dl.acm.org/doi/10.1145/2897824.2925899",
+    "links": [
+      {
+        "label": "ACM DOI",
+        "url": "https://dl.acm.org/doi/10.1145/2897824.2925899",
+        "type": "paper"
+      }
+    ],
+    "parents": []
+  },
+  {
+    "id": "event-slam-eccv-2016",
+    "title": "Real-Time 3D Reconstruction and 6-DoF Tracking with an Event Camera",
+    "titleZh": "纯事件相机实时 6-DoF 位姿追踪与高动态半稠密 3D 重建",
+    "shortLabel": "事件相机 SLAM",
+    "year": 2016,
+    "month": 10,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-slam",
+    "tier": 1,
+    "award": "ECCV 2016 最佳论文奖 (Best Paper)",
+    "authors": "H. Kim, S. Leutenegger, A. J. Davison",
+    "org": "Imperial College London",
+    "venue": "ECCV 2016",
+    "summary": "仅凭异步微秒级事件相机数据流与三个解耦概率滤波器，在高速无模糊与极高动态范围（HDR）极端光照下同步恢复半稠密 3D、梯度场与 6-DoF 位姿。",
+    "impact": "事件视觉（Neuromorphic Event SLAM）领域公认开山之作，荣获 ECCV 2016 最佳论文奖。",
+    "tags": [
+      "事件相机",
+      "高动态SLAM",
+      "ECCV Best Paper"
+    ],
+    "url": "https://doi.org/10.1007/978-3-319-46466-4_21",
+    "links": [
+      {
+        "label": "Springer DOI",
+        "url": "https://doi.org/10.1007/978-3-319-46466-4_21",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "orb-slam-2015"
+    ]
+  },
+  {
+    "id": "interp-instr-rss-2017",
+    "title": "Accurately and Efficiently Interpreting Human-Robot Instructions of Varying Granularities",
+    "titleZh": "多粒度人机自然语言指令高效抽象映射与层级运动规划",
+    "shortLabel": "多粒度语言规划",
+    "year": 2017,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-vla",
+    "tier": 2,
+    "award": "RSS 2017 最佳论文奖 (Best Paper)",
+    "authors": "D. Arumugam, S. Karamcheti, N. Gopalan, L. L. S. Wong, S. Tellex",
+    "org": "Brown University",
+    "venue": "RSS 2017",
+    "summary": "根据自然语言描述抽象层次动态调整分层 MDP（AMDP）规划状态空间粒度，令机器人在粗粒度宏观目标和细粒度局部约束之间高效即时切换。",
+    "impact": "早期连接自然语言指令解析与层次机器人规划引擎的重要里程碑，获 RSS 2017 最佳论文。",
+    "tags": [
+      "语言规划",
+      "层次MDP",
+      "RSS Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1704.06616",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1704.06616",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "bci-teleop-rss-2015"
+    ]
+  },
+  {
+    "id": "aniso-elastoplast-siggraph-2017",
+    "title": "Anisotropic Elastoplasticity for Cloth, Knit and Hair Frictional Contact",
+    "titleZh": "面向织物、针织与毛发自碰撞摩擦的各向异性弹塑性 MPM 仿真",
+    "shortLabel": "各向异性MPM",
+    "year": 2017,
+    "month": 7,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-recon",
+    "tier": 2,
+    "award": "SIGGRAPH 2017 最佳论文奖 (Best Paper)",
+    "authors": "C. Jiang, T. Gast, J. Teran",
+    "org": "UPenn / UCLA",
+    "venue": "SIGGRAPH 2017",
+    "summary": "将物质点法（MPM）本构关系拓展至跨曲线-曲面各向异性连续体并内建库仑摩擦，高保真求解百万级毛发、针织纤维纠缠接触。",
+    "impact": "现代物理仿真模拟器与可微物理柔体引擎（如 PhysGaussian/Taichi）的重要数值基石，获 SIGGRAPH 2017 最佳论文。",
+    "tags": [
+      "MPM仿真",
+      "柔体物理",
+      "SIGGRAPH Best Paper"
+    ],
+    "url": "https://dl.acm.org/doi/10.1145/3072959.3073623",
+    "links": [
+      {
+        "label": "ACM DOI",
+        "url": "https://dl.acm.org/doi/10.1145/3072959.3073623",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "surface-liquids-siggraph-2016"
+    ]
+  },
+  {
+    "id": "on-manifold-vio-tro-2018",
+    "title": "On-Manifold Preintegration for Real-Time Visual-Inertial Odometry",
+    "titleZh": "SO(3) 流形 IMU 预积分理论：现代视觉-惯性 SLAM 的数学基石",
+    "shortLabel": "IMU流形预积分",
+    "year": 2017,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-slam",
+    "tier": 1,
+    "award": "IEEE T-RO 2018 最佳论文奖 (King-Sun Fu Best Paper)",
+    "authors": "C. Forster, L. Carlone, F. Dellaert, D. Scaramuzza",
+    "org": "UZH / Georgia Tech / MIT",
+    "venue": "IEEE T-RO 2017",
+    "summary": "严谨推导李群 SO(3) 上高频 IMU 惯性测量预积分雅可比解析解、协方差传播与零偏一阶修正公式，彻底避免状态线性化重复积分瓶颈。",
+    "impact": "VINS-Mono、ORB-SLAM3、Kimera 等几乎一切现代紧耦合 VIO/SLAM 因子图后端的必修基石，荣获 IEEE T-RO 傅京孙最佳论文奖。",
+    "tags": [
+      "流形预积分",
+      "视觉惯性VIO",
+      "IEEE T-RO Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1512.02363",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1512.02363",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "orb-slam-2015"
+    ]
+  },
+  {
+    "id": "dense-object-nets-2018",
+    "title": "Dense Object Nets: Learning Dense Visual Object Descriptors By and For Robotic Manipulation",
+    "titleZh": "Dense Object Nets：自监督稠密三维点对应描述符用于无纹理可变形物体抓取",
+    "shortLabel": "DenseObjNets",
+    "year": 2018,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "award": "CoRL 2018 最佳论文奖 (Best Paper)",
+    "authors": "P. R. Florence, L. Manuelli, R. Tedrake",
+    "org": "MIT CSAIL",
+    "venue": "CoRL 2018",
+    "summary": "利用多视角静态三维重建配准自动获取海量像素级对应，无人工标注训练出跨视角跨形变的 3D 稠密视觉关键点描述符。",
+    "impact": "彻底改变机器人对鞋、绳索等无规则物体精密部件定位的方式，获 CoRL 2018 最佳论文。",
+    "tags": [
+      "稠密描述符",
+      "视觉操作",
+      "CoRL Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1806.08756",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1806.08756",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "colmap-sfm-2016",
+      "amazon-picking-rss-2016"
+    ]
+  },
+  {
+    "id": "diff-physics-rss-2018",
+    "title": "Differentiable Physics and Stable Modes for Tool-Use and Manipulation Planning",
+    "titleZh": "融合稳定接触模态与可微物理轨迹优化的长视野工具使用 TAMP",
+    "shortLabel": "稳定模态可微物理",
+    "year": 2018,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "award": "RSS 2018 最佳论文奖 (Best Paper)",
+    "authors": "M. Toussaint, K. R. Allen, K. A. Smith, J. B. Tenenbaum",
+    "org": "University of Stuttgart / MIT",
+    "venue": "RSS 2018",
+    "summary": "提出逻辑几何规划（LGP）分层搜索离散稳定物理接触模式切换，并在连续层利用可微碰撞冲量动力学端到端求解复杂借力与用工具规划。",
+    "impact": "物理推理、TAMP 任务运动规划与机器工具使用的典范，获 RSS 2018 最佳论文。",
+    "tags": [
+      "TAMP规划",
+      "可微物理",
+      "RSS Best Paper"
+    ],
+    "url": "https://www.roboticsproceedings.org/rss14/p44.html",
+    "links": [
+      {
+        "label": "RSS",
+        "url": "https://www.roboticsproceedings.org/rss14/p44.html",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vin-2016"
+    ]
+  },
+  {
+    "id": "deep-face-siggraph-2018",
+    "title": "Deep Appearance Models for Face Rendering",
+    "titleZh": "深度外观模型：面向实时超高真实感 VR 数字人脸的视角相关神经解码",
+    "shortLabel": "深度数字人脸",
+    "year": 2018,
+    "month": 8,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-recon",
+    "tier": 2,
+    "award": "SIGGRAPH 2018 最佳论文奖 (Best Paper)",
+    "authors": "S. Lombardi, J. Saragih, T. Simon, Y. Sheikh",
+    "org": "Facebook Reality Labs (Meta)",
+    "venue": "SIGGRAPH 2018",
+    "summary": "将变分自编码与视角相关纹理 UV 图及三维网格联合训练，实时合成毫米级汗毛、微表情与皮肤次表面散射级真实动态数字人头像。",
+    "impact": "Meta Codec Avatars 与后续动态神经辐射场数字人重建（3DGS/Avatar）的开端，获 SIGGRAPH 2018 最佳论文。",
+    "tags": [
+      "数字人",
+      "神经渲染",
+      "SIGGRAPH Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1808.00362",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1808.00362",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vae-2013"
+    ]
+  },
+  {
+    "id": "implicit-6d-2018",
+    "title": "Implicit 3D Orientation Learning for 6D Object Detection from RGB Images",
+    "titleZh": "隐式旋转表征自编码器：无 3D 位姿真值标注的单目 6D 物体姿态估计",
+    "shortLabel": "隐式6D姿态",
+    "year": 2018,
+    "month": 9,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-slam",
+    "tier": 2,
+    "award": "ECCV 2018 最佳论文奖 (Best Paper)",
+    "authors": "M. Sundermeyer, Z.-C. Marton, M. Durner, M. Brucker, R. Triebel",
+    "org": "DLR / TU Munich",
+    "venue": "ECCV 2018",
+    "summary": "利用域随机化合成视图训练去噪自编码器（Augmented Autoencoder），无须显式旋转参数回归即可隐式编码对称物体完整 3D 朝向。",
+    "impact": "优雅解决物体对称性引起的 6-DoF 旋转标签歧义并大幅缩小 Sim2Real 鸿沟，获 ECCV 2018 最佳论文。",
+    "tags": [
+      "6D位姿估计",
+      "Sim2Real",
+      "ECCV Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1902.01275",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1902.01275",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vae-2013",
+      "faster-rcnn-2015"
+    ]
+  },
+  {
+    "id": "fermat-nlos-2019",
+    "title": "A Theory of Fermat Paths for Non-Line-of-Sight Shape Reconstruction",
+    "titleZh": "费马路径理论：用瞬态散射波前突变高精度重建视距外隐藏三维几何",
+    "shortLabel": "费马视距外重建",
+    "year": 2019,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-recon",
+    "tier": 2,
+    "award": "CVPR 2019 最佳论文奖 (Best Paper)",
+    "authors": "S. Xin, S. Nousias, K. N. Kutulakos, A. C. Sankaranarayanan, S. G. Narasimhan, I. Gkioulekas",
+    "org": "CMU / University of Toronto",
+    "venue": "CVPR 2019",
+    "summary": "建立遮挡墙面反射光程费马极值与瞬态波前奇异性的微分几何对应规律，将非视距外（NLOS）复杂曲面法向与形状重建推进至亚毫米级。",
+    "impact": "确立瞬态计算摄影与隔墙“透视”几何感知物理理论巅峰，荣获 CVPR 2019 最佳论文。",
+    "tags": [
+      "计算成像",
+      "视距外重建",
+      "CVPR Best Paper"
+    ],
+    "url": "https://openaccess.thecvf.com/content_CVPR_2019/html/Xin_A_Theory_of_Fermat_Paths_for_Non-Line-Of-Sight_Shape_Reconstruction_CVPR_2019_paper.html",
+    "links": [
+      {
+        "label": "CVF",
+        "url": "https://openaccess.thecvf.com/content_CVPR_2019/html/Xin_A_Theory_of_Fermat_Paths_for_Non-Line-Of-Sight_Shape_Reconstruction_CVPR_2019_paper.html",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "colmap-sfm-2016"
+    ]
+  },
+  {
+    "id": "rcm-vln-2019",
+    "title": "Reinforced Cross-Modal Matching and Self-Supervised Imitation Learning for Vision-Language Navigation",
+    "titleZh": "RCM：融合跨模态强化匹配与自监督模仿学习的视觉语言导航（VLN）",
+    "shortLabel": "RCM 跨模态导航",
+    "year": 2019,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "mm-vlm",
+    "tier": 2,
+    "award": "CVPR 2019 最佳学生论文奖 (Best Student Paper)",
+    "authors": "X. Wang, Q. Huang, A. Celikyilmaz, J. Gao, D. Shen, Y.-F. Wang, W. Y. Wang, L. Zhang",
+    "org": "UCSB / Microsoft Research",
+    "venue": "CVPR 2019",
+    "summary": "设计兼具局部指令对齐评价与全局目标达成奖赏的跨模态匹配评论家，并结合自监督环境探索轨迹模仿显著提高未见环境导航成功率。",
+    "impact": "极大推进具身视觉语言导航（VLN）向通用多模态长视野策略泛化，获 CVPR 2019 最佳学生论文。",
+    "tags": [
+      "VLN导航",
+      "跨模态匹配",
+      "CVPR Best Student"
+    ],
+    "url": "https://arxiv.org/abs/1811.10092",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1811.10092",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "seq2seq-2014",
+      "resnet-2015"
+    ]
+  },
+  {
+    "id": "tossingbot-2019",
+    "title": "TossingBot: Learning to Throw Arbitrary Objects with Residual Physics",
+    "titleZh": "TossingBot：残差物理动力学+深度视觉学习实现任意物体高速精准抛投",
+    "shortLabel": "TossingBot 抛投",
+    "year": 2019,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 1,
+    "award": "RSS 2019 最佳系统论文 & IEEE T-RO 2021 最佳论文奖",
+    "authors": "A. Zeng, S. Song, J. Lee, A. Rodriguez, T. Funkhouser",
+    "org": "Princeton / Google / Columbia / MIT",
+    "venue": "RSS 2019",
+    "summary": "结合抛物线解析弹道先验与端到端深度网络预测气动阻力和抓取偏移残差，让机械臂精准投掷至工作空间外 2 倍距离的指定目标框。",
+    "impact": "物理先验与端到端视觉学习耦合（Residual Physics）的代表性典范，先后斩获 RSS 2019 与 IEEE T-RO 2021 最高荣誉。",
+    "tags": [
+      "残差物理",
+      "高速动态操作",
+      "RSS & IEEE T-RO Best"
+    ],
+    "url": "https://arxiv.org/abs/1903.11239",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1903.11239",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "qt-opt-2018",
+      "dense-object-nets-2018"
+    ]
+  },
+  {
+    "id": "singan-2019",
+    "title": "SinGAN: Learning a Generative Model from a Single Natural Image",
+    "titleZh": "SinGAN：仅从单张自然图像训练出多尺度金字塔内部块生成模型",
+    "shortLabel": "SinGAN 单图生成",
+    "year": 2019,
+    "month": 5,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "award": "ICCV 2019 最佳论文奖 (Marr Prize)",
+    "authors": "T. Rott Shaham, T. Dekel, T. Michaeli",
+    "org": "Technion / Google Research",
+    "venue": "ICCV 2019",
+    "summary": "使用全卷积多尺度对抗金字塔网络捕捉单张自然图像内各尺度斑块分布，无需大数据集即支持超分、单图重绘、协调与动画生成。",
+    "impact": "打破生成模型必须依赖大规模多样本集训练认知，荣获 ICCV 2019 马尔奖（Marr Prize）。",
+    "tags": [
+      "单样本生成",
+      "多尺度GAN",
+      "ICCV Marr Prize"
+    ],
+    "url": "https://arxiv.org/abs/1905.01164",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1905.01164",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "gan-2014",
+      "pix2pix-2016"
+    ]
+  },
+  {
+    "id": "div-il-corl-2019",
+    "title": "A Divergence Minimization Perspective on Imitation Learning Methods",
+    "titleZh": "f-散度最小化统一模仿学习理论视角与状态边缘匹配分析",
+    "shortLabel": "模仿学习散度统一",
+    "year": 2019,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "award": "CoRL 2019 最佳论文奖 (Best Paper)",
+    "authors": "S. K. S. Ghasemipour, R. Zemel, S. Gu",
+    "org": "University of Toronto / Vector Institute / Google",
+    "venue": "CoRL 2019",
+    "summary": "证明行为克隆、GAIL 与 AIRL 等所有模仿学习方法本质都在最小化不同 f-散度，并导出了无需奖励塑形的纯状态边缘匹配目标。",
+    "impact": "澄清对抗与行为克隆模仿学习理论差异并指导后续扩散策略与具身模仿设计，获 CoRL 2019 最佳论文。",
+    "tags": [
+      "模仿学习理论",
+      "f-散度",
+      "CoRL Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1911.02256",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1911.02256",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ppo-2017"
+    ]
+  },
+  {
+    "id": "bsp-net-2020",
+    "title": "BSP-Net: Generating Compact Meshes via Binary Space Partitioning",
+    "titleZh": "BSP-Net：通过可微二元空间划分自底向上生成超紧凑锐利 3D 网格",
+    "shortLabel": "BSP-Net 网格",
+    "year": 2019,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-recon",
+    "tier": 2,
+    "award": "CVPR 2020 最佳学生论文奖 (Best Student Paper)",
+    "authors": "Z. Chen, A. Tagliasacchi, H. Zhang",
+    "org": "Simon Fraser University / Google Research",
+    "venue": "CVPR 2020",
+    "summary": "用可微多面体凸包合并与二元空间划分树生成几百个平面的低面数水密三维网格，兼具高紧凑度、锐利折痕边与自然部件结构分解。",
+    "impact": "突破传统 March Cubes 隐式等值面多边形冗余弊端，获 CVPR 2020 最佳学生论文。",
+    "tags": [
+      "低面数网格",
+      "几何隐式",
+      "CVPR Best Student"
+    ],
+    "url": "https://arxiv.org/abs/1911.06971",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1911.06971",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "pointnet-2017"
+    ]
+  },
+  {
+    "id": "unsup3d-2020",
+    "title": "Unsupervised Learning of Probably Symmetric Deformable 3D Objects from Images in the Wild",
+    "titleZh": "Unsup3D：利用近似对称性先验从单张无标定二维图像无监督逆向解耦 3D",
+    "shortLabel": "Unsup3D 无监督",
+    "year": 2019,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-recon",
+    "tier": 2,
+    "award": "CVPR 2020 最佳论文奖 (Best Paper)",
+    "authors": "S. Wu, C. Rupprecht, A. Vedaldi",
+    "org": "Oxford University (VGG)",
+    "venue": "CVPR 2020",
+    "summary": "利用物体物理近似左右对称与重照明一致性构建可微渲染自监督循环，无需多视角或 3D 真值即可从单视图集合学出深度、反照率、光向与自信对称图。",
+    "impact": "无监督单目可微物理渲染逆图形学的经典高峰之作，荣获 CVPR 2020 最佳论文奖。",
+    "tags": [
+      "无监督3D",
+      "逆向渲染",
+      "CVPR Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/1911.11130",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/1911.11130",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "resnet-2015"
+    ]
+  },
+  {
+    "id": "video-stylize-siggraph-2020",
+    "title": "Interactive Video Stylization Using Few-Shot Patch-Based Training",
+    "titleZh": "极少关键帧引导的交互式全时序一致神经视频风格迁移",
+    "shortLabel": "交互视频风格化",
+    "year": 2020,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "award": "SIGGRAPH 2020 最佳论文奖 (Best Paper)",
+    "authors": "O. Texler, D. Futschik, M. Kucera, D. Sykora, M. Chai, et al.",
+    "org": "CTU Prague / Snap Research",
+    "venue": "SIGGRAPH 2020",
+    "summary": "仅凭艺术家手绘寥寥数张关键帧，结合补丁级对抗与时序连贯损失即在 GPU 上实现毫秒级实时手绘笔触无闪烁视频风格迁转。",
+    "impact": "奠定工业界实时关键帧可控视频转绘工具管线基础，荣获 SIGGRAPH 2020 最佳论文奖。",
+    "tags": [
+      "视频风格化",
+      "关键帧引导",
+      "SIGGRAPH Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2004.14489",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2004.14489",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "pix2pix-2016",
+      "singan-2019"
+    ]
+  },
+  {
+    "id": "alphapilot-rss-2020",
+    "title": "AlphaPilot: Autonomous Drone Racing",
+    "titleZh": "AlphaPilot：深度门框视觉+VIO 融合的自主高速无人机竞速冠军系统",
+    "shortLabel": "AlphaPilot 竞速",
+    "year": 2020,
+    "month": 5,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "award": "RSS 2020 最佳系统论文奖 (Best Systems Paper)",
+    "authors": "P. Foehn, D. Brescianini, E. Kaufmann, D. Scaramuzza, et al.",
+    "org": "University of Zurich / Delft / ETH",
+    "venue": "RSS 2020",
+    "summary": "将神经网络门框关键点检测、紧耦合 VIO 状态估计与时间最优非线性 MPC 控制部署于轻量星载机算平台，创下当时自主高速竞速记录。",
+    "impact": "为后来登上 Nature 封面的冠军级竞速无人机 Swift 奠定高速系统工程与控制架构底座，获 RSS 2020 最佳系统论文。",
+    "tags": [
+      "无人机竞速",
+      "紧耦合VIO",
+      "RSS Best Systems"
+    ],
+    "url": "https://arxiv.org/abs/2005.12813",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2005.12813",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vins-mono-2018",
+      "on-manifold-vio-tro-2018"
+    ]
+  },
+  {
+    "id": "smarts-corl-2020",
+    "title": "SMARTS: Scalable Multi-Agent Reinforcement Learning Training School for Autonomous Driving",
+    "titleZh": "SMARTS：面向多车强交互自动驾驶的可扩展多智能体 RL 仿真训练场",
+    "shortLabel": "SMARTS 智驾仿真",
+    "year": 2020,
+    "month": 10,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "award": "CoRL 2020 最佳系统论文奖 (Best Systems Paper)",
+    "authors": "M. Zhou, J. Luo, J. Villella, Y. Yang, J. Wang, et al.",
+    "org": "Huawei Noah's Ark Lab / UCL / SJTU",
+    "venue": "CoRL 2020",
+    "summary": "提供高度社会交互异质背景交通流与多视角气泡空间封装接口，让多智能体 RL 策略可在密集汇流、抢行博弈场景下高效并发迭代。",
+    "impact": "成为开放开源交互式自动驾驶多智能体强化学习基准环境之一，获 CoRL 2020 最佳系统论文。",
+    "tags": [
+      "自动驾驶",
+      "多智能体仿真",
+      "CoRL Best Systems"
+    ],
+    "url": "https://arxiv.org/abs/2010.09776",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2010.09776",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ppo-2017"
+    ]
+  },
+  {
+    "id": "giraffe-2021",
+    "title": "GIRAFFE: Representing Scenes as Compositional Generative Neural Feature Fields",
+    "titleZh": "GIRAFFE：可组合对象级生成式神经辐射特征场与 3D 可控合成",
+    "shortLabel": "GIRAFFE 组合场",
+    "year": 2020,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "award": "CVPR 2021 最佳论文奖 (Best Paper)",
+    "authors": "M. Niemeyer, A. Geiger",
+    "org": "MPI-IS / University of Tubingen",
+    "venue": "CVPR 2021",
+    "summary": "把背景与多个前景物体编码为局部可仿射变换的 3D 神经特征场并在体渲染前于隐特征空间合成，首次实现无 3D 监督的摄影机位姿与物体平移/增删解耦控制。",
+    "impact": "成为早期 3D 感知生成模型与物体可组合辐射场的代表作，荣获 CVPR 2021 最佳论文奖。",
+    "tags": [
+      "3D生成场",
+      "可控渲染",
+      "CVPR Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2011.12100",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2011.12100",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "nerf-2020",
+      "gan-2014"
+    ]
+  },
+  {
+    "id": "tare-rss-2021",
+    "title": "TARE: A Hierarchical Framework for Efficiently Exploring Complex 3D Environments",
+    "titleZh": "TARE：局部细粒度规划耦合全局稀疏 TSP 巡游的极高速 3D 自主探索",
+    "shortLabel": "TARE 自主探索",
+    "year": 2021,
+    "month": 7,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-slam",
+    "tier": 2,
+    "award": "RSS 2021 最佳系统论文奖 (Best Systems Paper)",
+    "authors": "C. Cao, H. Zhu, H. Choset, J. Zhang",
+    "org": "Carnegie Mellon University",
+    "venue": "RSS 2021",
+    "summary": "将局部密栅格动力学可行视野规划与全局稀疏子空间旅行商（TSP）路径协同解算，以极低算力在复杂隧道与高层建筑实现两倍以上探索效率突破。",
+    "impact": "DARPA SubT 地下挑战赛夺冠与大规模复杂空间自主建图机器人的核心开源引擎，获 RSS 2021 最佳系统论文。",
+    "tags": [
+      "自主探索",
+      "TSP路径规划",
+      "RSS Best Systems"
+    ],
+    "url": "https://www.roboticsproceedings.org/rss17/p018.html",
+    "links": [
+      {
+        "label": "RSS",
+        "url": "https://www.roboticsproceedings.org/rss17/p018.html",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vins-mono-2018"
+    ]
+  },
+  {
+    "id": "amp-siggraph-2021",
+    "title": "AMP: Adversarial Motion Priors for Stylized Physics-Based Character Control",
+    "titleZh": "AMP 对抗运动先验：摆脱追踪权重调参的通用物理拟人/仿生风格控制",
+    "shortLabel": "AMP 物理控制",
+    "year": 2021,
+    "month": 4,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 1,
+    "award": "SIGGRAPH 2021 最佳论文奖 (Best Paper)",
+    "authors": "X. B. Peng, Z. Ma, P. Abbeel, S. Levine, A. Kanazawa",
+    "org": "UC Berkeley",
+    "venue": "SIGGRAPH 2021",
+    "summary": "使用对抗判别器直接从非结构化、非对齐运动捕捉（MoCap）片段中提炼可迁移的物理风格奖励，令仿人角色流畅完成各种目标与杂技动作组合。",
+    "impact": "四足狗翻越地形与现代通用人形机器人全身控制 RL 奖励塑形的行业标准方法，获 SIGGRAPH 2021 最佳论文。",
+    "tags": [
+      "对抗运动先验",
+      "人形控制",
+      "SIGGRAPH Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2104.02180",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2104.02180",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ppo-2017"
+    ]
+  },
+  {
+    "id": "flingbot-corl-2021",
+    "title": "FlingBot: The Unreasonable Effectiveness of Dynamic Manipulation for Cloth Unfolding",
+    "titleZh": "FlingBot：双臂高速动态甩布实现极端褶皱柔体织物快速展开",
+    "shortLabel": "FlingBot 甩布",
+    "year": 2021,
+    "month": 5,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "award": "CoRL 2021 最佳系统论文奖 (Best Systems Paper)",
+    "authors": "H. Ha, S. Song",
+    "org": "Columbia University",
+    "venue": "CoRL 2021",
+    "summary": "用双机械臂自监督学习抓取角落与高加速动态甩动轨迹以借助空气动力学一键展平揉成一团的衣物，远超多步准静态摊平效率。",
+    "impact": "证明动态空气交互可彻底简化高维柔性变形体操作难题，获 CoRL 2021 最佳系统论文。",
+    "tags": [
+      "柔体操作",
+      "动态抓取",
+      "CoRL Best Systems"
+    ],
+    "url": "https://arxiv.org/abs/2105.03655",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2105.03655",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "tossingbot-2019"
+    ]
+  },
+  {
+    "id": "minimal-problems-2022",
+    "title": "Learning to Solve Hard Minimal Problems",
+    "titleZh": "学习求解传统同伦延拓极慢的困难多视图极小几何方程组",
+    "shortLabel": "极小几何求解",
+    "year": 2021,
+    "month": 12,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-recon",
+    "tier": 2,
+    "award": "CVPR 2022 最佳论文奖 (Best Paper)",
+    "authors": "P. Hruby, T. Duff, A. Leykin, T. Pajdla",
+    "org": "CTU Prague / Georgia Tech / UW",
+    "venue": "CVPR 2022",
+    "summary": "利用 MLP 从大量离线合成代数流形锚点中预测多项式极小几何问题初始解再经一两步实时同伦追踪至目标，加速 100× 并用于 RANSAC 内点估计。",
+    "impact": "赋予古老代数几何与相机标定极小问题计算加速突破，荣获 CVPR 2022 最佳论文奖。",
+    "tags": [
+      "多视图几何",
+      "同伦延拓",
+      "CVPR Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2112.03424",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2112.03424",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "colmap-sfm-2016"
+    ]
+  },
+  {
+    "id": "irp-rss-2022",
+    "title": "Iterative Residual Policy: for Goal-Conditioned Dynamic Manipulation of Deformable Objects",
+    "titleZh": "IRP 迭代残差策略：未知物理参数柔体目标条件动态甩绳精准落点",
+    "shortLabel": "IRP 柔体残差",
+    "year": 2022,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "award": "RSS 2022 最佳论文奖 (Best Paper)",
+    "authors": "C. Chi, B. Burchfiel, E. Cousineau, S. Feng, S. Song",
+    "org": "Columbia University / TRI",
+    "venue": "RSS 2022",
+    "summary": "直接从上一次甩动后轨迹残差预测下一轮动态动作增量（Delta Action），使机器人在仅凭 1–2 次试探下即对未知长短与弹性绳索快速收敛命中。",
+    "impact": "为复杂非刚体物理动态交互提供无需精确系统辨识的高样本效率方法，获 RSS 2022 最佳论文。",
+    "tags": [
+      "迭代残差",
+      "柔体动力学",
+      "RSS Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2203.00663",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2203.00663",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "flingbot-corl-2021"
+    ]
+  },
+  {
+    "id": "epro-pnp-2022",
+    "title": "EPro-PnP: Generalized End-to-End Probabilistic Perspective-n-Points for Monocular Object Pose Estimation",
+    "titleZh": "EPro-PnP：基于可微概率分布与 Monte Carlo 采样的端到端 2D-3D 位姿估计层",
+    "shortLabel": "EPro-PnP 位姿",
+    "year": 2022,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-slam",
+    "tier": 2,
+    "award": "CVPR 2022 最佳学生论文奖 (Best Student Paper)",
+    "authors": "H. Chen, P. Wang, F. Wang, W. Tian, L. Xiong, H. Li",
+    "org": "Tongji University / Alibaba DAMO",
+    "venue": "CVPR 2022",
+    "summary": "把经典 PnP 几何度量残差转化为 SE(3) 上的概率密度并用重要采样无偏估计对数似然梯度，使 2D-3D 对应与几何求解彻底可微并精准输出姿态不确定性。",
+    "impact": "优雅打通神经网络特征预测与不可微几何求解器间的端到端反向传播链路，获 CVPR 2022 最佳学生论文。",
+    "tags": [
+      "可微PnP",
+      "6D单目位姿",
+      "CVPR Best Student"
+    ],
+    "url": "https://arxiv.org/abs/2203.13254",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2203.13254",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "implicit-6d-2018"
+    ]
+  },
+  {
+    "id": "partial-dcor-2022",
+    "title": "On the Versatile Uses of Partial Distance Correlation in Deep Learning",
+    "titleZh": "偏距离相关性（Partial dCor）度量和解耦深度表征与非参数独立性",
+    "shortLabel": "偏距离相关性",
+    "year": 2022,
+    "month": 7,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "award": "ECCV 2022 最佳论文奖 (Best Paper)",
+    "authors": "X. Zhen, Z. Meng, R. Chakraborty, V. Singh",
+    "org": "UW-Madison / Butlr",
+    "venue": "ECCV 2022",
+    "summary": "将非参数偏距离相关性（Partial dCor）引入深度学习层间特征比较、隐私去偏与跨模态表征消融分析，严密刻画给定条件下的条件独立程度。",
+    "impact": "为深度视觉网络表征去混杂因子审计与网络剪枝提供了坚实统计工具，荣获 ECCV 2022 最佳论文。",
+    "tags": [
+      "表征解耦",
+      "统计独立性",
+      "ECCV Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2207.09684",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2207.09684",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "resnet-2015"
+    ]
+  },
+  {
+    "id": "legged-ego-corl-2022",
+    "title": "Legged Locomotion in Challenging Terrains using Egocentric Vision",
+    "titleZh": "第一人称深度视觉与本体感知耦合的复杂崎岖地形四足机器人狂奔",
+    "shortLabel": "视觉四足越野",
+    "year": 2022,
+    "month": 11,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 1,
+    "award": "CoRL 2022 最佳系统论文奖 (Best Systems Paper)",
+    "authors": "A. Agarwal, A. Kumar, J. Malik, D. Pathak",
+    "org": "Carnegie Mellon University / UC Berkeley",
+    "venue": "CoRL 2022",
+    "summary": "用两阶段 RMA+特权地形高度图教师蒸馏至单目机载深度相机+本征视觉编码器，令低成本四足机器人零样本攀爬阶梯、乱石与窄梁。",
+    "impact": "成为近几年低成本视觉四足及人形越野运动控制最经典的可复用端到端基准范式，获 CoRL 2022 最佳系统论文。",
+    "tags": [
+      "四足运动",
+      "特权蒸馏",
+      "CoRL Best Systems"
+    ],
+    "url": "https://arxiv.org/abs/2211.07638",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2211.07638",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "amp-siggraph-2021"
+    ]
+  },
+  {
+    "id": "daam-acl-2023",
+    "title": "What the DAAM: Interpreting Stable Diffusion Using Cross Attention",
+    "titleZh": "DAAM：通过上采样文本-图像交叉注意力图精确剖解扩散模型词素生成因果",
+    "shortLabel": "DAAM 扩散归因",
+    "year": 2022,
+    "month": 10,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-img",
+    "tier": 2,
+    "award": "ACL 2023 最佳论文奖 (Best Paper)",
+    "authors": "R. Tang, L. Liu, A. Pandey, Z. Jiang, J. Lin, et al.",
+    "org": "University of Waterloo / Comcast",
+    "venue": "ACL 2023",
+    "summary": "聚合并插值 UNet 各解码层和去噪步中的交叉注意力图（Diffusion Attentive Attribution Maps），无需微调即可实现句法单词对合成图像区域的像素级语义分割。",
+    "impact": "成为扩散模型可解释性与免训练语义编辑最常被引用的核心机制之一，荣获 ACL 2023 最佳论文。",
+    "tags": [
+      "扩散可解释",
+      "交叉注意力",
+      "ACL Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2210.04885",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2210.04885",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ddpm-2020"
+    ]
+  },
+  {
+    "id": "fish-rss-2023",
+    "title": "Teach a Robot to FISH: Versatile Imitation from One Minute of Demonstrations",
+    "titleZh": "FISH：仅用一分钟遥操作演示实现高泛化通用操作策略快速微调",
+    "shortLabel": "FISH 单分模仿",
+    "year": 2023,
+    "month": 3,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-vla",
+    "tier": 2,
+    "award": "RSS 2023 最佳学生论文奖 (Best Student Paper)",
+    "authors": "S. Haldar, J. Pari, A. Rai, L. Pinto",
+    "org": "NYU",
+    "venue": "RSS 2023",
+    "summary": "以预训练视觉表征为特征空间利用非参数最优传输轨迹匹配生成密集塑形奖励，结合残差策略在 20 分钟内仅靠不到 1 分钟演示学会鲁棒新技能。",
+    "impact": "极大幅度压缩具身模仿策略冷启动采样需求，荣获 RSS 2023 最佳学生论文奖。",
+    "tags": [
+      "少样本模仿",
+      "最优传输",
+      "RSS Best Student"
+    ],
+    "url": "https://arxiv.org/abs/2303.01497",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2303.01497",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "resnet-2015",
+      "diffusion-policy-2023"
+    ]
+  },
+  {
+    "id": "robocook-corl-2023",
+    "title": "RoboCook: Long-Horizon Elasto-Plastic Object Manipulation with Diverse Tools",
+    "titleZh": "RoboCook：基于点云 GNN 动力学模型的多工具长视野弹塑性面团塑造",
+    "shortLabel": "RoboCook 柔体厨艺",
+    "year": 2023,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "award": "CoRL 2023 最佳系统论文奖 (Best Systems Paper)",
+    "authors": "H. Shi, H. Xu, S. Clarke, Y. Li, J. Wu",
+    "org": "Stanford / UIUC / Tsinghua",
+    "venue": "CoRL 2023",
+    "summary": "利用多相机点云重建结合图神经网络学出不同厨具与弹塑性面团交互的物理动力学模型，配合策略分类树自主切换工具链完成包饺子等长视野任务。",
+    "impact": "展示点云物理图世界模型在长视野、多工具物理形变规划上的卓越能力，获 CoRL 2023 最佳系统论文。",
+    "tags": [
+      "物理世界模型",
+      "工具使用",
+      "CoRL Best Systems"
+    ],
+    "url": "https://arxiv.org/abs/2306.14447",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2306.14447",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "pointnet-2017",
+      "irp-rss-2022"
+    ]
+  },
+  {
+    "id": "dff-corl-2023",
+    "title": "Distilled Feature Fields Enable Few-Shot Language-Guided Manipulation",
+    "titleZh": "F3RM：将 CLIP/DINO 二维基础模型语义蒸馏进 3D NeRF 场以引导少样本抓取",
+    "shortLabel": "F3RM 语义场",
+    "year": 2023,
+    "month": 7,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-vla",
+    "tier": 2,
+    "award": "CoRL 2023 最佳论文奖 (Best Paper)",
+    "authors": "W. Shen, G. Yang, A. Yu, J. Wong, L. P. Kaelbling, P. Isola",
+    "org": "MIT CSAIL",
+    "venue": "CoRL 2023",
+    "summary": "将 CLIP 与 DINO 语义特征连续蒸馏进稀疏三维神经辐射场，仅凭几次示教即可零样本泛化至全新几何外观与开放词汇语言指代物体位姿抓握。",
+    "impact": "成为开放世界 3D 语义特征场驱动机器人具身操作（F3RM/LERF-TOGO 系列）代表作，获 CoRL 2023 最佳论文。",
+    "tags": [
+      "3D语义场",
+      "少样本操作",
+      "CoRL Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2308.07931",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2308.07931",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "nerf-2020",
+      "clip-2021",
+      "dinov2-2023"
+    ]
+  },
+  {
+    "id": "vit-registers-2024",
+    "title": "Vision Transformers Need Registers",
+    "titleZh": "寄存器词元（Registers）：一举消除 ViT/DINOv2 背景高范数异常伪影",
+    "shortLabel": "ViT Registers",
+    "year": 2023,
+    "month": 9,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 1,
+    "award": "ICLR 2024 杰出论文奖 (Outstanding Paper)",
+    "authors": "T. Darcet, M. Oquab, J. Mairal, P. Bojanowski",
+    "org": "FAIR (Meta) / Inria",
+    "venue": "ICLR 2024",
+    "summary": "发现大型 ViT 模型自发挪用冗余低纹理背景图像块充当全局信息中转站导致特征图出现巨大异常尖峰，仅添加几枚无意义可学习 Register Token 即彻底根治并刷新密集任务性能。",
+    "impact": "已成为 DINOv3、SigLIP 2、现代 VLM 与 3D VGGT 等几乎所有视觉基础编码器标配设计，获 ICLR 2024 杰出论文。",
+    "tags": [
+      "ViT机制",
+      "视觉寄存器",
+      "ICLR Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2309.16588",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2309.16588",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vit-2020",
+      "dinov2-2023"
+    ]
+  },
+  {
+    "id": "unisim-2024",
+    "title": "Learning Interactive Real-World Simulators",
+    "titleZh": "UniSim：融合全网具身、导航与视频的多粒度动作条件通用真实世界交互模拟器",
+    "shortLabel": "UniSim 交互模拟器",
+    "year": 2023,
+    "month": 10,
+    "pillar": "visual-embodied",
+    "domain": "gen-world",
+    "track": "gen-world",
+    "tier": 1,
+    "award": "ICLR 2024 杰出论文奖 (Outstanding Paper)",
+    "authors": "S. Yang, Y. Du, K. Ghasemipour, J. Tompson, L. Kaelbling, D. Schuurmans, P. Abbeel",
+    "org": "Google DeepMind / UC Berkeley / MIT",
+    "venue": "ICLR 2024",
+    "summary": "协同组织机器人遥操作、视频描述、3D 渲染与第一人称日常视频，通过动作条件视频扩散生成真实世界交互推演结果并直接用于具身策略闭环 RL。",
+    "impact": "开创以可控视频生成底座作为真实物理强化学习与评估沙箱的 World Simulator 范式，获 ICLR 2024 杰出论文。",
+    "tags": [
+      "世界模拟器",
+      "视频扩散",
+      "ICLR Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2310.06114",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2310.06114",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "ddpm-2020",
+      "rt2-2023"
+    ]
+  },
+  {
+    "id": "dresscode-siggraph-2024",
+    "title": "DressCode: Autoregressively Sewing and Generating Garments from Text Guidance",
+    "titleZh": "DressCode (SewingGPT)：文本自回归缝纫纸样生成与高保真 3D 服装合成",
+    "shortLabel": "DressCode 3D服装",
+    "year": 2024,
+    "month": 1,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-recon",
+    "tier": 2,
+    "award": "SIGGRAPH 2024 最佳论文奖 (Best Paper)",
+    "authors": "K. He, K. Yao, Q. Zhang, J. Yu, L. Liu, L. Xu",
+    "org": "ShanghaiTech / UPenn / Deemos",
+    "venue": "SIGGRAPH 2024",
+    "summary": "将非规则 2D 裁片几何与缝线关系量化成 SewingGPT 离散词元序列实现文本控制结构自回归生成，再联合 PBR 纹理扩散驱动物理可穿戴 3D 数字服装。",
+    "impact": "首次将大语言自回归语法范式深度融入可加工真实物理裁片级三维造型生成，获 SIGGRAPH 2024 最佳论文。",
+    "tags": [
+      "3D资产生成",
+      "自回归几何",
+      "SIGGRAPH Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2401.16465",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2401.16465",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "transformer-2017",
+      "controlnet-2023"
+    ]
+  },
+  {
+    "id": "racer-tro-2024",
+    "title": "RACER: Rapid Collaborative Exploration with a Decentralized Multi-UAV System",
+    "titleZh": "RACER：完全去中心化通信下的多无人机集群未知复杂空间极速协同探索",
+    "shortLabel": "RACER 机群探索",
+    "year": 2023,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-slam",
+    "tier": 2,
+    "award": "IEEE T-RO 2024 最佳论文奖 (King-Sun Fu Best Paper)",
+    "authors": "B. Zhou, H. Xu, S. Shen",
+    "org": "HKUST / Sun Yat-sen University",
+    "venue": "IEEE T-RO 2023",
+    "summary": "提出基于异步配对交涉（Pairwise Interaction）与容量约束路径分配的分布式多机未知环境探索架构，无需中心调度即消除冗余重合飞行实现实飞倍增覆盖。",
+    "impact": "成为自主无人机群协同建图与去中心化感知规划领域的国际标志性工作，获 IEEE T-RO 2024 傅京孙最佳论文奖。",
+    "tags": [
+      "多无人机协同",
+      "去中心化探索",
+      "IEEE T-RO Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2209.08533",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2209.08533",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "tare-rss-2021"
+    ]
+  },
+  {
+    "id": "khronos-rss-2024",
+    "title": "Khronos: A Unified Approach for Spatio-Temporal Metric-Semantic SLAM in Dynamic Environments",
+    "titleZh": "Khronos：在动态演变三维环境中统一时空 4D 度量-语义场景图 SLAM",
+    "shortLabel": "Khronos 4D SLAM",
+    "year": 2024,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-slam",
+    "tier": 2,
+    "award": "RSS 2024 杰出系统论文奖 (Outstanding Systems Paper)",
+    "authors": "L. Schmid, M. Abate, Y. Chang, L. Carlone",
+    "org": "MIT SPARK Lab",
+    "venue": "RSS 2024",
+    "summary": "重新构建含时间维度的时空因子图优化，实机实时解耦并长时追踪静态结构、短时动态行人以及跨天挪移家具状态的完整 4D 语义场景图。",
+    "impact": "推动空间认知 SLAM 由静态 3D 世界跨入长时程动态时空 4D 语义图构建，获 RSS 2024 杰出系统论文。",
+    "tags": [
+      "4D语义SLAM",
+      "时空场景图",
+      "RSS Outstanding Systems"
+    ],
+    "url": "https://arxiv.org/abs/2402.13817",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2402.13817",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "orb-slam-2015",
+      "sam-2023"
+    ]
+  },
+  {
+    "id": "poliformer-corl-2024",
+    "title": "PoliFormer: Scaling On-Policy RL with Transformers Results in Masterful Navigators",
+    "titleZh": "PoliFormer：以大规模在线策略强化学习+Transformer 规模化锻造零样本实体导航专家",
+    "shortLabel": "PoliFormer 导航",
+    "year": 2024,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-vla",
+    "tier": 2,
+    "award": "CoRL 2024 杰出论文奖 (Outstanding Paper)",
+    "authors": "K.-H. Zeng, Z. Zhang, K. Ehsani, R. Girshick, L. Weihs, et al.",
+    "org": "Allen AI (AI2)",
+    "venue": "CoRL 2024",
+    "summary": "完全依托端到端架构与纯仿真程序化生成海量室内场景做全在线 PPO 扩展训练，无须复杂显式建图即跨越到真实多型具身机器人达成 SOTA 导航。",
+    "impact": "证明规模化在线 RL+Transformer 在具身长视野导航上的惊人 Sim2Real 泛化力，获 CoRL 2024 杰出论文。",
+    "tags": [
+      "具身导航",
+      "规模化RL",
+      "CoRL Outstanding"
+    ],
+    "url": "https://arxiv.org/abs/2406.20083",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2406.20083",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "rcm-vln-2019",
+      "dinov2-2023"
+    ]
+  },
+  {
+    "id": "minimalist-vision-2024",
+    "title": "Minimalist Vision with Freeform Pixels",
+    "titleZh": "极简自由曲面像素光学计算相机：硬软端到端协同打造极低功耗隐私视觉",
+    "shortLabel": "极简自由像素",
+    "year": 2024,
+    "month": 9,
+    "pillar": "visual-embodied",
+    "domain": "vision-vlm",
+    "track": "cv-core",
+    "tier": 2,
+    "award": "ECCV 2024 最佳论文奖 (Best Paper)",
+    "authors": "J. Klotz, S. K. Nayar",
+    "org": "Columbia University",
+    "venue": "ECCV 2024",
+    "summary": "抛弃百万方形像素阵列，把任意异形光学掩膜物理光积分建模为神经网络首层与后端联合训练，用个位数极简物理像素直接高精度完成场景感知。",
+    "impact": "天然保护视觉隐私并实现无需电池的自供能视觉传感器，荣获 ECCV 2024 最佳论文奖。",
+    "tags": [
+      "计算光学",
+      "隐私视觉",
+      "ECCV Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2501.00142",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2501.00142",
+        "type": "paper"
+      },
+      {
+        "label": "Springer DOI",
+        "url": "https://doi.org/10.1007/978-3-031-73039-9_19",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "vit-2020"
+    ]
+  },
+  {
+    "id": "shape-spectra-siggraph-2025",
+    "title": "Shape Space Spectra",
+    "titleZh": "形状空间谱理论：在连续参数化形变与高维设计空间中快速提取本征模态",
+    "shortLabel": "形状空间谱",
+    "year": 2024,
+    "month": 8,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-recon",
+    "tier": 2,
+    "award": "SIGGRAPH 2025 最佳论文奖 (Best Paper)",
+    "authors": "Y. Chang, O. Benchekroun, M. M. Chiaramonte, P. Y. Chen, E. Grinspun",
+    "org": "University of Toronto / MIT / Meta",
+    "venue": "SIGGRAPH 2025",
+    "summary": "无需为每个形变样本单独网格划分与特征值重算，利用跨空间微分算子投影一次性揭示任意参数化设计族（CAD/肌肉/生物形态）的连续本征频率谱。",
+    "impact": "为可微力学工程设计与 AIGC 参数化形变生成带来百倍算力节省，获 SIGGRAPH 2025 最佳论文。",
+    "tags": [
+      "谱几何",
+      "力学设计",
+      "SIGGRAPH Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2408.10099",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2408.10099",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "aniso-elastoplast-siggraph-2017"
+    ]
+  },
+  {
+    "id": "building-rome-rss-2025",
+    "title": "Building Rome with Convex Optimization",
+    "titleZh": "XM-BA：凸松弛与半定规划赋予城市级十万节点视觉 BA/SfM 全局最优保证",
+    "shortLabel": "凸优化城市重建",
+    "year": 2025,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "3d-spatial",
+    "track": "3d-recon",
+    "tier": 2,
+    "award": "RSS 2025 杰出系统论文奖 (Outstanding Systems Paper)",
+    "authors": "H. Han, H. Yang",
+    "org": "Harvard University",
+    "venue": "RSS 2025",
+    "summary": "利用低秩半定松弛结合可扩 GPU 求解器（XM-SfM）解决数万相机外参与百万三维点平差极易陷入局部极小值痛点，在超大尺度重建获得认证全局最优性。",
+    "impact": "打破大规模视觉 SfM / SLAM 长久依赖非凸局部初始值近似局限，获 RSS 2025 杰出系统论文。",
+    "tags": [
+      "凸优化SfM",
+      "全局BA",
+      "RSS Outstanding Systems"
+    ],
+    "url": "https://arxiv.org/abs/2502.04640",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2502.04640",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "colmap-sfm-2016",
+      "droid-slam-2021"
+    ]
+  },
+  {
+    "id": "mujoco-playground-2025",
+    "title": "MuJoCo Playground",
+    "titleZh": "MuJoCo Playground：完全基于 GPU 加速 MJX 的多形态极速具身仿真训练基准",
+    "shortLabel": "MuJoCo Playground",
+    "year": 2025,
+    "month": 2,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "award": "RSS 2025 杰出演示论文奖 (Outstanding Demo Paper)",
+    "authors": "K. Zakka, B. Tabanpour, Q. Liao, K. Sreenath, P. Abbeel, et al.",
+    "org": "UC Berkeley / Google DeepMind",
+    "venue": "RSS 2025",
+    "summary": "将高精度 MuJoCo MJX 与 JAX 并行 GPU 渲染封装为跨双足、四足、人形及灵巧手数十项任务的单卡分钟级训练与 Sim2Real 零样本迁移开源平台。",
+    "impact": "迅速普及成为具身强化学习算法与灵巧手策略验证的轻量标配基础设施，获 RSS 2025 杰出演示论文。",
+    "tags": [
+      "GPU物理仿真",
+      "Sim2Real",
+      "RSS Outstanding Demo"
+    ],
+    "url": "https://arxiv.org/abs/2502.08844",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2502.08844",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "amp-siggraph-2021",
+      "legged-ego-corl-2022"
+    ]
+  },
+  {
+    "id": "fabrica-corl-2025",
+    "title": "Fabrica: Dual-Arm Assembly of General Multi-Part Objects via Integrated Planning and Learning",
+    "titleZh": "Fabrica：融合碰撞无障碍轨迹规划与物理策略学习的双臂通用工业装配",
+    "shortLabel": "Fabrica 双臂装配",
+    "year": 2025,
+    "month": 6,
+    "pillar": "visual-embodied",
+    "domain": "embodied",
+    "track": "emb-ctrl",
+    "tier": 2,
+    "award": "CoRL 2025 最佳论文奖 (Best Paper)",
+    "authors": "Y. Tian, J. Jacob, Y. Huang, J. Zhao, W. Matusik, et al.",
+    "org": "MIT CSAIL / ETH Zurich / Autodesk",
+    "venue": "CoRL 2025",
+    "summary": "把紧公差插拔序列级分层规划与接触密集强化学习策略统一在 CAD/真实力控流水线中，令双臂通用机械手零人工脚本装配复杂多部件产品。",
+    "impact": "连接工业级精密装配几何规划与鲁棒视觉-力触觉强化策略学习的里程碑，获 CoRL 2025 最佳论文。",
+    "tags": [
+      "精密装配",
+      "双臂协作",
+      "CoRL Best Paper"
+    ],
+    "url": "https://arxiv.org/abs/2506.05168",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2506.05168",
+        "type": "paper"
+      }
+    ],
+    "parents": [
+      "diff-physics-rss-2018",
+      "pi0-2024"
+    ]
+  }
+]

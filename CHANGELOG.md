@@ -4,6 +4,18 @@ All notable changes to **Research Atlas (前沿科研演进图谱)** are documen
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [1.4.0] - 2026-12-21
+
+### Added
+- **Complete 2015–2026 Best Paper Coverage Matrix (`data/exp_awards_complete.json`)**: Added **113 verified Best, Outstanding, Marr Prize, Systems, Resource, Short Paper, and Best Student awards** across ML, NLP, Vision, Systems, Graphics, and Robotics, expanding the atlas to **700 verified papers** (`foundation=268`, `visual-embodied=261`, `science=171`), **1149 DAG lineage edges** (**243 cross-domain**), and **209 awarded entries** (**200** academic awards / **178** strict Best & Outstanding Papers):
+  - **Zero Active Gaps (`2015–2026`)**: Filled every missing year across *NeurIPS, ICLR, ICML, CVPR, ICCV, ECCV* in both *All Academic Awards* and *Best / Outstanding Papers*.
+  - **Multi-Venue Depth (`>= 2` Papers / Year)**: Every year from `2015–2026` in *ACL / EMNLP*, *MLSys / OSDI / SOSP*, and *SIGGRAPH / RSS / CoRL / IEEE T-RO* now includes at least 2 verified award-winning papers (including classics such as *CoZ*, *FSCQ*, *Tock*, *LegOS*, *Pollux*, *Kangaroo*, *SQuAD 2.0*, *MultiWOZ*, *VOLT*, *Deep Compression*, *Dueling DQN*, *PixelRNN*, *DynamicFusion*, *TossingBot*, *SinGAN*, *Giraffe*, *TARE*, *ViT-Registers*, *On-Manifold VIO*, *MuJoCo Playground*, and *Fabrica*).
+- **Biennial & Non-Awarded Matrix Markers (`is-na`)**: Clearly distinguishes off-cycle biennial years (`ICCV` even years, `ECCV` odd years) and `ICLR 2020` (which did not issue Best/Outstanding Paper awards) as `—` with explanatory hover tooltips instead of empty `·` gaps.
+- **Granular Award Badges**: Added explicit badge classifiers in `BP_BADGE_RULES` for *Best Systems*, *Best Short Paper*, *Best Resource*, *杰出系统论文*, *杰出演示论文*, and *杰出新方向奖*.
+
+### Fixed
+- **1280×800 Topbar & Search Responsiveness**: Refined `@media (max-width: 1360px)` topbar spacing, pill padding, and `#search-input` width/placeholder (`"检索论文 / 作者…"`), eliminating topbar overlap at `1280×800` while maintaining `100vh` zero vertical scroll and `0` pill overlaps/truncations across all 3 pillars at both `1440×900` and `1280×800`.
+
 ## [1.3.1] - 2026-12-21
 
 ### Added
