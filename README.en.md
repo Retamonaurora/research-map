@@ -27,7 +27,9 @@
 ![Research Atlas — Dark Aurora Glass](./docs/screenshots/atlas-dark.png)
 
 <details>
-<summary><strong>More views: Curated Reading Paths &amp; Light Liquid Glass Theme</strong></summary>
+<summary><strong>More views: Best Paper Tracker, Curated Reading Paths &amp; Light Liquid Glass Theme</strong></summary>
+
+![Research Atlas — Best Paper Tracker](./docs/screenshots/atlas-bestpaper.png)
 
 ![Research Atlas — Reading Path](./docs/screenshots/atlas-reading-path.png)
 
@@ -45,8 +47,8 @@
   2. **Vision, 3D & Embodied AI (211)**: Vision, T-PAMI & VLMs (FCN, DeepLab, SENet, HRNet, ArcFace, Taskonomy, RETFound, Prov-GigaPath, I-JEPA, LeJEPA, SigLIP 2, InternVL3, Qwen3-VL, VL-JEPA) · Generative, Video & World Models (Neural ODE, EDM, Genie ICML Best Paper, VAR, Generative Image Dynamics, V-JEPA 1/2/2.1, LeVJEPA, DINO-WM, Genie 4, Cosmos 3) · 3D Vision, Feed-Forward Geometry & SLAM (COLMAP, ORB-SLAM, VINS-Mono, RAFT, DreamFusion, 3DGS, BrickGPT ICCV Marr Prize, CUT3R, π³, VGGT, StreamVGGT, SAM 3D, VIGS-SLAM) · Embodied AI, VLA & RUA (UniAD, Swift Nature, 1000-Layer RL, π0–π0.7, GR00T 2, OpenRUA, SpecRUA, Unified-RUA, RoboJEPA)
   3. **AI4Sci & Frontier Science (170)**: AI4Sci (AlphaFold 2/3, Halicin & De Novo Antibiotics Cell, AlphaTensor, AlphaDev, Geneformer, CHIEF, 4D Minimal Virtual Cell, BoltzGen, AlphaGenome, RFdiffusion3) · Life Sciences (SynTnpB, Prime Assembly, In-vivo CAR-T) · Quantum ($^{229}\text{Th}$ Nuclear Clocks, Dual-Rail Erasure Gates, Willow) · Nuclear Fusion & Energy (PPPL Generalized Lawson, LM26 Fusion, Molecular-Lock Perovskite, Solid-State Void Contouring) · Materials (MatterSim, MatterGen, Autonomous Perovskite Lab, Moiré $\text{MoTe}_2$ Phases) · BCI (Inner Speech Decoding, Ultrasonic Closed-Loop BCI)
 - **60fps Single-Viewport Frosted Glass**: Canvas-measured zero-overlap / zero-truncation packing, GPU `translate3d` tooltips (`~0.01ms` mousemove), Dark Aurora & Light Liquid Glass themes, progressive nonlinear time scale with clickable year zoom.
-- **Built for Researchers**: 16 Curated Reading Paths (featuring *AI & LLM Nature·Science·Cell Hall of Fame*, *2016–2026 CCF-A Best Papers & T-PAMI Classics*, JEPA World Models, VLM→VLA→RUA, dLLM/RLM, Agent Memory/A2A, Feed-Forward 3D & GS-SLAM, Quantum Clocks & Fusion Energy with `1→N` badges + `← / →` stepping), global `Ctrl+K` cross-pillar search, one-click BibTeX & Markdown export, offline **2× Retina PNG** export, and CLI ingestion via `add_arxiv.py` (arXiv API + Zotero CSL-JSON).
-- **Zero Dependencies & Offline PWA**: Compiles via Python stdlib into an ~837 KB standalone `index.html` + `dist/` PWA bundle, auto-validated and deployed on every push via GitHub Actions.
+- **Built for Researchers**: Interactive **Best Paper Tracker (`B` shortcut / `🏅 榜单`)** featuring a `2015–2026` Venue × Award-Year coverage matrix, category tabs (*Best / Outstanding*, *Honorable / Oral*, *Test of Time*, *Science Breakthroughs*), live reading progress tracking, and one-click timeline jump; plus 16 Curated Reading Paths (with `1→N` badges + `← / →` stepping), global `Ctrl+K` cross-pillar search, one-click BibTeX & Markdown export, offline **2× Retina PNG** export, and CLI ingestion via `add_arxiv.py` (arXiv API + Zotero CSL-JSON).
+- **Zero Dependencies & Offline PWA**: Compiles via Python stdlib into an ~870 KB standalone `index.html` + `dist/` PWA bundle, auto-validated and deployed on every push via GitHub Actions.
 
 ---
 

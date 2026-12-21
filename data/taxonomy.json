@@ -15,8 +15,8 @@
           "color": "#2563EB",
           "colorDark": "#60A5FA",
           "tracks": [
-            { "id": "llm-arch", "name": "dLLM、LoopLM 与 Gated DeltaNet", "nameEn": "dLLM, LoopLM, Gated DeltaNet & LLM-JEPA" },
-            { "id": "llm-scaling", "name": "预训练、千亿扩展与 RLM 递归", "nameEn": "Pretraining, Scaling & Recursive LMs" }
+            { "id": "llm-arch", "name": "dLLM · LoopLM · DeltaNet", "nameEn": "dLLM, LoopLM, Gated DeltaNet & LLM-JEPA" },
+            { "id": "llm-scaling", "name": "预训练 · Scaling 与 RLM", "nameEn": "Pretraining, Scaling & Recursive LMs" }
           ]
         },
         {
@@ -26,8 +26,8 @@
           "color": "#0D9488",
           "colorDark": "#2DD4BF",
           "tracks": [
-            { "id": "rl-align", "name": "安全对齐与流形几何表征", "nameEn": "Safety Alignment & Manifold Geometry" },
-            { "id": "rl-reasoning", "name": "CoT、RLVR 与自验证数学证明", "nameEn": "CoT, RLVR & Self-Verifiable Math" }
+            { "id": "rl-align", "name": "安全对齐与流形几何", "nameEn": "Safety Alignment & Manifold Geometry" },
+            { "id": "rl-reasoning", "name": "CoT · RLVR 与形式数学", "nameEn": "CoT, RLVR & Self-Verifiable Math" }
           ]
         },
         {
@@ -37,8 +37,8 @@
           "color": "#0284C7",
           "colorDark": "#38BDF8",
           "tracks": [
-            { "id": "agent-tool", "name": "编码代理与 RL 长期记忆管理", "nameEn": "Coding Agents & RL Agent Memory" },
-            { "id": "agent-multi", "name": "MCP/A2A 互操作、GUI 与科研代理", "nameEn": "MCP/A2A, Computer Use & Research" }
+            { "id": "agent-tool", "name": "编码代理与 RL 记忆", "nameEn": "Coding Agents & RL Agent Memory" },
+            { "id": "agent-multi", "name": "MCP/A2A 与 GUI 代理", "nameEn": "MCP/A2A, Computer Use & Research" }
           ]
         },
         {
@@ -48,8 +48,8 @@
           "color": "#7C3AED",
           "colorDark": "#A78BFA",
           "tracks": [
-            { "id": "infra-train", "name": "分布式训练、Kernel 与低比特", "nameEn": "Distributed Training, Kernels & FP8" },
-            { "id": "infra-serve", "name": "FP4 KV 解码、块投机与张量存储", "nameEn": "FP4 KV Cache, DFlash & Tensor Storage" }
+            { "id": "infra-train", "name": "分布式训练与内核优化", "nameEn": "Distributed Training, Kernels & FP8" },
+            { "id": "infra-serve", "name": "FP4 解码 · 块投机 · 存储", "nameEn": "FP4 KV Cache, DFlash & Tensor Storage" }
           ]
         }
       ]
@@ -69,8 +69,8 @@
           "color": "#D97706",
           "colorDark": "#FBBF24",
           "tracks": [
-            { "id": "cv-core", "name": "视觉骨干、自监督与 I/LeJEPA", "nameEn": "Backbones, SSL & I-JEPA / LeJEPA" },
-            { "id": "mm-vlm", "name": "VLM、VL-JEPA 与统一多模态", "nameEn": "VLM, VL-JEPA & Unified Multimodal" }
+            { "id": "cv-core", "name": "视觉骨干 · SSL · I/LeJEPA", "nameEn": "Backbones, SSL & I-JEPA / LeJEPA" },
+            { "id": "mm-vlm", "name": "VLM · VL-JEPA · 多模态", "nameEn": "VLM, VL-JEPA & Unified Multimodal" }
           ]
         },
         {
@@ -80,8 +80,8 @@
           "color": "#DB2777",
           "colorDark": "#F472B6",
           "tracks": [
-            { "id": "gen-img", "name": "变分、对抗、扩散与流匹配", "nameEn": "VAE, GAN, Diffusion & Flow Matching" },
-            { "id": "gen-world", "name": "视频世界模型与 JEPA 潜空间", "nameEn": "Video World Models & JEPA Latent Prediction" }
+            { "id": "gen-img", "name": "VAE/GAN · 扩散 · 流匹配", "nameEn": "VAE, GAN, Diffusion & Flow Matching" },
+            { "id": "gen-world", "name": "视频世界模型与 JEPA", "nameEn": "Video World Models & JEPA Latent Prediction" }
           ]
         },
         {
@@ -91,8 +91,8 @@
           "color": "#0891B2",
           "colorDark": "#22D3EE",
           "tracks": [
-            { "id": "3d-recon", "name": "SfM、3DGS 与 SAM 3D 万物重建", "nameEn": "SfM, 3DGS & SAM 3D Reconstruction" },
-            { "id": "3d-slam", "name": "流式前馈 π³/CUT3R 与惯导高斯 SLAM", "nameEn": "StreamVGGT, π³, CUT3R & VIGS-SLAM" }
+            { "id": "3d-recon", "name": "SfM · 3DGS 与 SAM 3D", "nameEn": "SfM, 3DGS & SAM 3D Reconstruction" },
+            { "id": "3d-slam", "name": "流式 π³/CUT3R 与 SLAM", "nameEn": "StreamVGGT, π³, CUT3R & VIGS-SLAM" }
           ]
         },
         {
@@ -102,8 +102,8 @@
           "color": "#EA580C",
           "colorDark": "#FB923C",
           "tracks": [
-            { "id": "emb-vla", "name": "VLA、RUA 机器人代理与 WAM", "nameEn": "VLA, Robot-Use Agents (RUA) & WAM" },
-            { "id": "emb-ctrl", "name": "灵巧操作、JEPA 规划与通用人形", "nameEn": "Manipulation, JEPA Planning & Humanoids" }
+            { "id": "emb-vla", "name": "VLA · RUA 代理 · WAM", "nameEn": "VLA, Robot-Use Agents (RUA) & WAM" },
+            { "id": "emb-ctrl", "name": "灵巧操作 · JEPA · 人形", "nameEn": "Manipulation, JEPA Planning & Humanoids" }
           ]
         }
       ]
@@ -123,8 +123,8 @@
           "color": "#16A34A",
           "colorDark": "#4ADE80",
           "tracks": [
-            { "id": "sci-bio", "name": "全原子设计、基因组与 4D 虚拟细胞", "nameEn": "All-Atom Design, Genomics & 4D Virtual Cell" },
-            { "id": "sci-phys", "name": "气象、形式化数学与发现 AI", "nameEn": "Weather, Math & Discovery AI" }
+            { "id": "sci-bio", "name": "全原子设计 · 4D 虚拟细胞", "nameEn": "All-Atom Design, Genomics & 4D Virtual Cell" },
+            { "id": "sci-phys", "name": "气象 · 形式数学 · 科学AI", "nameEn": "Weather, Math & Discovery AI" }
           ]
         },
         {
@@ -135,7 +135,7 @@
           "colorDark": "#FB7185",
           "tracks": [
             { "id": "life-gene", "name": "基因编辑与合成生物学", "nameEn": "Gene Editing & Synthetic Biology" },
-            { "id": "life-cell", "name": "mRNA、细胞治疗与单细胞组学", "nameEn": "mRNA, Cell Therapy & Single-Cell" }
+            { "id": "life-cell", "name": "mRNA · 细胞治疗 · 组学", "nameEn": "mRNA, Cell Therapy & Single-Cell" }
           ]
         },
         {
@@ -146,7 +146,7 @@
           "colorDark": "#818CF8",
           "tracks": [
             { "id": "q-ec", "name": "容错纠错与擦除量子比特", "nameEn": "Fault-Tolerant QEC & Erasure Qubits" },
-            { "id": "q-hw", "name": "中性原子、超导与 229Th 核光钟", "nameEn": "Neutral Atoms, Superconducting & Nuclear Clocks" }
+            { "id": "q-hw", "name": "中性原子 · 超导 · 核光钟", "nameEn": "Neutral Atoms, Superconducting & Nuclear Clocks" }
           ]
         },
         {
@@ -178,8 +178,8 @@
           "color": "#0E7490",
           "colorDark": "#2DD4BF",
           "tracks": [
-            { "id": "bci-decode", "name": "高通量、内心独白与语音解码", "nameEn": "High-Channel, Inner Speech & Speech BCI" },
-            { "id": "bci-hw", "name": "柔性微电极与经颅超声闭环接口", "nameEn": "Flexible Microelectrodes & Ultrasonic BCI" }
+            { "id": "bci-decode", "name": "高通量 · 内心独白 · 语音", "nameEn": "High-Channel, Inner Speech & Speech BCI" },
+            { "id": "bci-hw", "name": "柔性微电极与超声闭环", "nameEn": "Flexible Microelectrodes & Ultrasonic BCI" }
           ]
         }
       ]

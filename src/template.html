@@ -51,7 +51,7 @@
             <svg class="search-ico" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
               <circle cx="7" cy="7" r="4.5"/><line x1="10.5" y1="10.5" x2="14" y2="14"/>
             </svg>
-            <input id="search-input" type="text" placeholder="全局检索论文 / 作者 / 机构 / 奖项…" autocomplete="off" spellcheck="false" aria-label="全局检索论文">
+            <input id="search-input" type="text" placeholder="检索论文·作者·奖项…" autocomplete="off" spellcheck="false" aria-label="全局检索论文">
             <kbd id="search-kbd" class="kbd-tag" aria-hidden="true">Ctrl K</kbd>
             <button id="search-clear" class="search-clear is-hidden" type="button" aria-label="清空搜索">×</button>
           </div>
@@ -64,6 +64,7 @@
           <button id="tier-btn-2" class="g-pill tier-2 is-active" data-tier="2" type="button" title="L2 核心突破">L2</button>
           <button id="tier-btn-3" class="g-pill tier-3 is-active" data-tier="3" type="button" title="L3 前沿进展">L3</button>
           <button id="btn-award-only" class="g-pill award-pill" type="button" title="仅显示 Best Paper / 时间检验奖 / 诺奖等获奖论文">🏆 获奖</button>
+          <button id="btn-bestpaper-board" class="g-pill bp-board-pill" type="button" title="打开顶会 Best Paper 追踪矩阵看板 (快捷键 B)">🏅 榜单</button>
         </div>
       </div>
 
@@ -401,6 +402,59 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Best Paper Tracker Dashboard Modal -->
+    <div id="bp-backdrop" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="bp-modal-title">
+      <div class="bp-dialog">
+        <div class="bp-header">
+          <div class="bp-title-group">
+            <h2 id="bp-modal-title" class="bp-title">🏅 顶会 Best Paper 追踪看板</h2>
+            <div id="bp-cat-tabs" class="bp-cat-tabs" role="tablist" aria-label="奖项类别切换">
+              <button class="bp-cat-tab is-active" data-bp-cat="academic" type="button" role="tab">全部学术奖项</button>
+              <button class="bp-cat-tab" data-bp-cat="best" type="button" role="tab">最佳 / 杰出论文</button>
+              <button class="bp-cat-tab" data-bp-cat="honorable" type="button" role="tab">荣誉提名 / Oral</button>
+              <button class="bp-cat-tab" data-bp-cat="tot" type="button" role="tab">时间检验奖</button>
+              <button class="bp-cat-tab" data-bp-cat="science" type="button" role="tab">科学突破与重磅</button>
+            </div>
+          </div>
+          <button id="bp-close" class="icon-close-btn" type="button" aria-label="关闭 Best Paper 看板">×</button>
+        </div>
+
+        <div class="bp-toolbar">
+          <div class="bp-kpi-wrap">
+            <span id="bp-kpi-summary" class="bp-kpi-text">已读 0 / 0 篇</span>
+            <div class="bp-progress-track"><div id="bp-progress-fill" class="bp-progress-fill" style="width:0%"></div></div>
+          </div>
+
+          <div class="bp-filters">
+            <input id="bp-search" class="bp-search-input" type="search" placeholder="筛选会议 / 年份 / 论文…" aria-label="在看板内检索">
+            <select id="bp-domain-filter" class="glass-select bp-select" aria-label="按科研领域筛选">
+              <option value="all">全部领域</option>
+            </select>
+            <button id="bp-unread-only" class="g-pill bp-unread-pill" type="button" title="仅显示未读论文">○ 仅看未读</button>
+            <button id="bp-clear-cell" class="pop-mini-clear is-hidden" type="button">清除格点筛选</button>
+          </div>
+        </div>
+
+        <div class="bp-body">
+          <section class="bp-section" aria-label="顶会与年份覆盖矩阵">
+            <div class="bp-sec-head">
+              <span class="bp-sec-title">顶会 × 获奖年份覆盖矩阵</span>
+              <span id="bp-matrix-hint" class="bp-sec-hint">点击单元格或行/列即可筛选；「·」表示该届暂未收录，🟢 表示该格已全部读完</span>
+            </div>
+            <div id="bp-matrix-wrap" class="bp-matrix-wrap"></div>
+          </section>
+
+          <section class="bp-section" aria-label="Best Paper 明细清单">
+            <div class="bp-sec-head">
+              <span class="bp-sec-title">获奖论文追踪表</span>
+              <span id="bp-list-meta" class="bp-sec-hint">0 篇匹配</span>
+            </div>
+            <div id="bp-table-wrap" class="bp-table-wrap"></div>
+          </section>
         </div>
       </div>
     </div>

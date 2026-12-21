@@ -234,6 +234,20 @@
     searchKbd: $('search-kbd'),
     searchResults: $('search-results'),
     btnAwardOnly: $('btn-award-only'),
+    btnBestPaperBoard: $('btn-bestpaper-board'),
+    bpBackdrop: $('bp-backdrop'),
+    bpCatTabs: $('bp-cat-tabs'),
+    bpClose: $('bp-close'),
+    bpKpiSummary: $('bp-kpi-summary'),
+    bpProgressFill: $('bp-progress-fill'),
+    bpSearch: $('bp-search'),
+    bpDomainFilter: $('bp-domain-filter'),
+    bpUnreadOnly: $('bp-unread-only'),
+    bpClearCell: $('bp-clear-cell'),
+    bpMatrixHint: $('bp-matrix-hint'),
+    bpMatrixWrap: $('bp-matrix-wrap'),
+    bpListMeta: $('bp-list-meta'),
+    bpTableWrap: $('bp-table-wrap'),
     timelineZoomCluster: $('timeline-zoom-cluster'),
     btnZoomOut: $('btn-zoom-out'),
     btnZoomFit: $('btn-zoom-fit'),
@@ -572,8 +586,8 @@
       return [{ start: MIN_YEAR, end: MAX_YEAR, weight: 1.0 }];
     }
     return [
-      { start: 2012, end: 2016, weight: 0.40 },
-      { start: 2016, end: 2019, weight: 0.62 },
+      { start: 2012, end: 2016, weight: 0.54 },
+      { start: 2016, end: 2019, weight: 0.65 },
       { start: 2019, end: 2022, weight: 1.00 },
       { start: 2022, end: 2024, weight: 1.85 },
       { start: 2024, end: 2025, weight: 2.55 },
@@ -748,6 +762,7 @@
       if (btn) btn.classList.toggle('is-active', state.tiers[t]);
     }
     dom.btnAwardOnly.classList.toggle('is-active', state.awardOnly);
+    if (dom.btnBestPaperBoard) dom.btnBestPaperBoard.classList.toggle('is-active', bpState.open);
     dom.searchClear.classList.toggle('is-hidden', !state.search);
     dom.searchKbd.classList.toggle('is-hidden', Boolean(state.search));
     dom.filterBadge.classList.toggle('is-hidden', !hasAdvancedFilters());
@@ -1043,7 +1058,8 @@
       const slotW = nextLeft - left;
       const isMajor =
         focused || y === 2012 || y === 2017 || y === 2020 || y === 2023 || y === 2025 || y === 2026;
-      const isCompact = slotW < 36 && y !== start && y !== lastYear;
+      const isCompact = slotW < 28 && y !== start && y !== lastYear;
+      const isTight = !isCompact && slotW < 44;
       const label = isCompact ? `'${String(y).slice(2)}` : String(y);
       const [fStart, fEnd] = getFocusRangeForYear(y);
       const title = focused
@@ -1053,6 +1069,7 @@
       const classes = ['ruler-tick'];
       if (isMajor) classes.push('is-major');
       if (isCompact) classes.push('is-compact');
+      if (isTight) classes.push('is-tight');
       if (focused) classes.push('is-year-focused');
 
       parts.push(
@@ -2289,6 +2306,318 @@
   }
 
   // =========================================================================
+  // Best Paper Tracker Dashboard (Matrix & Structured Progress Table)
+  // =========================================================================
+  const bpState = {
+    open: false,
+    cat: 'academic', // 'academic' | 'best' | 'honorable' | 'tot' | 'science'
+    domain: 'all',
+    unreadOnly: false,
+    search: '',
+    venueRow: null,
+    yearCol: null,
+  };
+
+  const BP_VENUE_PATTERNS = [
+    ['NeurIPS', /NeurIPS/i],
+    ['ICLR', /ICLR/i],
+    ['ICML', /ICML/i],
+    ['CVPR', /CVPR/i],
+    ['ICCV', /ICCV/i],
+    ['ECCV', /ECCV/i],
+    ['ACL / EMNLP', /\b(ACL|EMNLP)\b/i],
+    ['MLSys / OSDI / SOSP', /\b(MLSys|OSDI|SOSP|EuroSys|FAST)\b/i],
+    ['SIGGRAPH / RSS / CoRL / IEEE', /SIGGRAPH|\bRSS\b|\bCoRL\b|IEEE T-PAMI|IEEE T-RO/i],
+  ];
+
+  const BP_BADGE_RULES = [
+    [/时间检验|Test of Time/i, (raw) => (/Koenderink/i.test(raw) ? 'Koenderink ToT' : /Runner-Up|提名/i.test(raw) ? 'ToT 提名' : 'Test of Time')],
+    [/Marr Prize/i, () => 'Marr Prize'],
+    [/Distinguished Artifact/i, () => '杰出产物奖'],
+    [/Best Student Paper|最佳学生/i, () => '最佳学生论文'],
+    [/Best Demo/i, () => 'Best Demo'],
+    [/Best Research Paper/i, () => 'Best Research'],
+    [/Best Long Paper|最佳长论文/i, () => 'Best Long Paper'],
+    [/D&B Best Paper/i, () => 'D&B Best Paper'],
+    [/Outstanding Position/i, () => '杰出立场论文'],
+    [/Runner-Up|荣誉提名|Honorable Mention|Finalist/i, (raw) => (/Runner-Up/i.test(raw) ? 'Runner-Up' : /Finalist/i.test(raw) ? 'Best Finalist' : '荣誉提名')],
+    [/\bOral\b/i, () => 'Oral 精选'],
+    [/Outstanding Paper|杰出论文/i, () => '杰出论文奖'],
+    [/Best Paper|Best Conference Paper|最佳论文|最佳会议论文/i, () => '最佳论文奖'],
+    [/诺贝尔/i, () => '诺贝尔奖核心'],
+    [/Physics World/i, () => 'Physics World 突破'],
+    [/Science.*突破/i, () => 'Science 年度突破'],
+    [/Nature.*封面/i, () => 'Nature 封面'],
+    [/ILSVRC/i, () => 'ILSVRC 冠军'],
+  ];
+
+  /** Parse award category, conference group, official award year, and concise badge label. */
+  function parseAwardInfo(paper) {
+    const raw = paper.award || '';
+    const venueStr = paper.venue || '';
+    let cat = 'science';
+    if (/时间检验|Test of Time/i.test(raw)) cat = 'tot';
+    else if (/荣誉提名|Runner-Up|Honorable Mention|Finalist|\bOral\b/i.test(raw)) cat = 'honorable';
+    else if (/最佳|杰出|Best Paper|Best Long|Best Research|Best Student|Best Demo|Outstanding|Marr Prize|Distinguished Artifact/i.test(raw)) cat = 'best';
+
+    const awardYrMatch = raw.match(/\b(20\d{2})\b/);
+    const venueYrMatch = venueStr.match(/\b(20\d{2})\b/);
+    const awardYear = awardYrMatch ? Number(awardYrMatch[1]) : venueYrMatch ? Number(venueYrMatch[1]) : paper.year;
+
+    const matchSrc = `${raw} ${venueStr}`;
+    let venueGroup = 'NCS / 科学期刊';
+    for (const [label, re] of BP_VENUE_PATTERNS) {
+      if (re.test(matchSrc)) {
+        venueGroup = label;
+        break;
+      }
+    }
+
+    let badgeLabel = '里程碑荣誉';
+    for (const [re, fn] of BP_BADGE_RULES) {
+      if (re.test(raw)) {
+        badgeLabel = fn(raw);
+        break;
+      }
+    }
+
+    const venueDisplay = venueYrMatch ? venueStr : `${venueStr}${awardYear ? ' ' + awardYear : ''}`;
+    return { cat, awardYear, origYear: paper.year, venueGroup, badgeLabel, venueDisplay };
+  }
+
+  /** Populate domain filter dropdown in the Best Paper tracker modal. */
+  function populateBestPaperSelects() {
+    if (!dom.bpDomainFilter) return;
+    const opts = ['<option value="all">全部领域 (All)</option>'];
+    for (const p of taxonomy.pillars || []) {
+      opts.push(`<optgroup label="${escapeHtml(p.name)}">`);
+      for (const d of p.domains || []) {
+        opts.push(`<option value="${escapeHtml(d.id)}">${escapeHtml(d.name)}</option>`);
+      }
+      opts.push('</optgroup>');
+    }
+    dom.bpDomainFilter.innerHTML = opts.join('');
+  }
+
+  function matchesBpCategory(cat, infoCat) {
+    if (cat === 'academic') return infoCat === 'best' || infoCat === 'honorable' || infoCat === 'tot';
+    return infoCat === cat;
+  }
+
+  /** Render KPI progress, Venue x Year matrix heatmap, and filterable tracking table. */
+  function renderBestPaperBoard() {
+    if (!bpState.open) return;
+
+    const awarded = allPapers.filter((p) => Boolean(p.award)).map((p) => ({ paper: p, info: parseAwardInfo(p) }));
+    const catCounts = { academic: 0, best: 0, honorable: 0, tot: 0, science: 0 };
+    for (const item of awarded) {
+      catCounts[item.info.cat]++;
+      if (item.info.cat !== 'science') catCounts.academic++;
+    }
+
+    const tabLabels = {
+      academic: '全部学术奖项',
+      best: '最佳 / 杰出论文',
+      honorable: '荣誉提名 / Oral',
+      tot: '时间检验奖',
+      science: '科学突破与重磅',
+    };
+    dom.bpCatTabs.querySelectorAll('[data-bp-cat]').forEach((btn) => {
+      const c = btn.dataset.bpCat;
+      btn.classList.toggle('is-active', c === bpState.cat);
+      btn.innerHTML = `${tabLabels[c]}<span class="bp-cat-count">${catCounts[c] || 0}</span>`;
+    });
+
+    const catItems = awarded.filter((x) => matchesBpCategory(bpState.cat, x.info.cat));
+    const totalCat = catItems.length;
+    const readCat = catItems.filter((x) => Boolean(userState.read[x.paper.id])).length;
+    const pct = totalCat ? Math.round((readCat / totalCat) * 100) : 0;
+    dom.bpKpiSummary.textContent = `当前分类已读 ${readCat} / ${totalCat} 篇 (${pct}%)`;
+    dom.bpProgressFill.style.width = `${pct}%`;
+
+    dom.bpUnreadOnly.classList.toggle('is-active', bpState.unreadOnly);
+    dom.bpClearCell.classList.toggle('is-hidden', !bpState.venueRow && !bpState.yearCol);
+
+    const q = bpState.search.trim().toLowerCase();
+    const baseFiltered = catItems.filter(({ paper, info }) => {
+      if (bpState.domain !== 'all' && paper.domain !== bpState.domain) return false;
+      if (bpState.unreadOnly && userState.read[paper.id]) return false;
+      if (q) {
+        const hay = `${paper.shortLabel} ${paper.title} ${paper.titleZh} ${paper.venue} ${paper.award} ${paper.authors || ''} ${paper.org || ''} ${info.awardYear}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    let rows = [];
+    let years = [];
+    if (bpState.cat === 'tot') {
+      rows = ['NeurIPS', 'ICLR', 'ICML', 'ECCV'].filter((r) => catItems.some((x) => x.info.venueGroup === r));
+      years = [...new Set(catItems.map((x) => x.info.awardYear))].sort((a, b) => a - b);
+      dom.bpMatrixHint.textContent = '列标题为「获时间检验奖届次」；点击格点或行/列筛选，🟢 表示该格已全部读完';
+    } else if (bpState.cat === 'science') {
+      rows = [...new Set(catItems.map((x) => x.info.venueGroup))];
+      years = [...new Set(catItems.map((x) => x.info.awardYear))].sort((a, b) => a - b);
+      dom.bpMatrixHint.textContent = '按奖项年份统计科学突破与诺贝尔/封面里程碑；点击单元格筛选对应论文';
+    } else {
+      rows = BP_VENUE_PATTERNS.map(([label]) => label);
+      const has2015 = catItems.some((x) => x.info.awardYear <= 2015);
+      years = has2015 ? [2015] : [];
+      for (let y = 2016; y <= 2026; y++) years.push(y);
+      dom.bpMatrixHint.textContent = '按获奖会议届次（2015–2026）分布；「·」表示暂未收录，🟢 表示该格已全部读完';
+    }
+
+    const buckets = new Map();
+    const rowTotals = new Map();
+    const colTotals = new Map();
+    for (const r of rows) rowTotals.set(r, 0);
+    for (const y of years) colTotals.set(y, 0);
+    for (const item of baseFiltered) {
+      const r = rows.includes(item.info.venueGroup) ? item.info.venueGroup : rows[rows.length - 1];
+      const y = item.info.awardYear <= 2015 && years[0] === 2015 ? 2015 : item.info.awardYear;
+      const key = `${r}__${y}`;
+      if (!buckets.has(key)) buckets.set(key, []);
+      buckets.get(key).push(item);
+      rowTotals.set(r, (rowTotals.get(r) || 0) + 1);
+      if (colTotals.has(y)) colTotals.set(y, colTotals.get(y) + 1);
+    }
+
+    const headCols = years
+      .map(
+        (y) =>
+          `<th><button type="button" class="bp-matrix-th-btn${bpState.yearCol === y ? ' is-active' : ''}" data-bp-col="${y}">${y}</button></th>`
+      )
+      .join('');
+    const bodyRows = rows
+      .map((r) => {
+        const rowCells = years
+          .map((y) => {
+            const list = buckets.get(`${r}__${y}`) || [];
+            const cnt = list.length;
+            const isSel = bpState.venueRow === r && bpState.yearCol === y;
+            if (!cnt) {
+              return '<td><button type="button" class="bp-cell-btn is-zero" disabled>·</button></td>';
+            }
+            const lvl = cnt >= 4 ? 'is-lvl3' : cnt >= 2 ? 'is-lvl2' : 'is-lvl1';
+            const allDone = list.every((x) => Boolean(userState.read[x.paper.id]));
+            const doneCount = list.filter((x) => Boolean(userState.read[x.paper.id])).length;
+            return `<td><button type="button" class="bp-cell-btn ${lvl}${isSel ? ' is-active' : ''}" data-bp-row="${escapeHtml(r)}" data-bp-col="${y}" title="${escapeHtml(r)} ${y}：${cnt} 篇（已读 ${doneCount}/${cnt}）">${cnt}${allDone ? '<span class="bp-cell-done-dot" aria-label="已读完"></span>' : ''}</button></td>`;
+          })
+          .join('');
+        const rowActive = bpState.venueRow === r && !bpState.yearCol ? ' is-active' : '';
+        return `<tr>
+          <td class="bp-matrix-venue"><button type="button" class="bp-matrix-row-btn${rowActive}" data-bp-row-only="${escapeHtml(r)}">${escapeHtml(r)}</button></td>
+          ${rowCells}
+          <td class="bp-matrix-total">${rowTotals.get(r) || 0}</td>
+        </tr>`;
+      })
+      .join('');
+
+    dom.bpMatrixWrap.innerHTML = `
+      <table class="bp-matrix-table">
+        <thead><tr><th class="bp-matrix-venue">顶会 / 期刊</th>${headCols}<th>合计</th></tr></thead>
+        <tbody>${bodyRows}</tbody>
+      </table>
+    `;
+
+    const tableItems = baseFiltered
+      .filter(({ info }) => {
+        if (bpState.venueRow && info.venueGroup !== bpState.venueRow) return false;
+        if (bpState.yearCol) {
+          const mappedY = info.awardYear <= 2015 && years[0] === 2015 ? 2015 : info.awardYear;
+          if (mappedY !== bpState.yearCol) return false;
+        }
+        return true;
+      })
+      .sort((a, b) => b.info.awardYear - a.info.awardYear || b.paper.year - a.paper.year || b.paper.month - a.paper.month);
+
+    const activeCellHint = bpState.venueRow || bpState.yearCol
+      ? `（已锁定：${bpState.venueRow || '全部会议'} ${bpState.yearCol || '全部年份'}）`
+      : '';
+    dom.bpListMeta.textContent = `显示 ${tableItems.length} 篇${activeCellHint}`;
+
+    if (!tableItems.length) {
+      dom.bpTableWrap.innerHTML = `
+        <table class="bp-list-table">
+          <tbody><tr><td class="bp-empty-row">当前筛选条件下暂无匹配获奖论文，可尝试清除筛选或切换顶部标签。</td></tr></tbody>
+        </table>
+      `;
+      return;
+    }
+
+    const listRows = tableItems
+      .map(({ paper, info }) => {
+        const isRead = Boolean(userState.read[paper.id]);
+        const isStar = Boolean(userState.bookmarks[paper.id]);
+        const domObj = domainById.get(paper.domain);
+        const origSub =
+          info.origYear !== info.awardYear
+            ? `<span class="bp-orig-year">发表 ${info.origYear}</span>`
+            : '';
+        return `
+          <tr class="${isRead ? 'is-read' : ''}">
+            <td class="bp-td-year">${info.awardYear}${origSub}</td>
+            <td class="bp-td-venue" title="${escapeHtml(paper.venue || '')}">${escapeHtml(info.venueDisplay)}</td>
+            <td><span class="bp-award-tag cat-${info.cat}" title="${escapeHtml(paper.award)}">${escapeHtml(info.badgeLabel)}</span></td>
+            <td>
+              <div class="bp-paper-main">
+                <div class="bp-paper-top">
+                  <span class="bp-paper-short">${escapeHtml(paper.shortLabel)}</span>
+                  <span class="bp-paper-zh">${escapeHtml(paper.titleZh)}</span>
+                </div>
+                <div class="bp-paper-en">${escapeHtml(paper.title)}${paper.org ? ` · ${escapeHtml(paper.org)}` : ''}</div>
+              </div>
+            </td>
+            <td class="bp-td-domain">${escapeHtml(domObj ? domObj.name : paper.domain)}</td>
+            <td>
+              <div class="bp-td-actions">
+                <button type="button" class="bp-mini-btn${isRead ? ' is-read' : ''}" data-bp-read="${escapeHtml(paper.id)}" title="切换已读状态">${isRead ? '✓ 已读' : '○ 未读'}</button>
+                <button type="button" class="bp-mini-btn${isStar ? ' is-starred' : ''}" data-bp-star="${escapeHtml(paper.id)}" title="收藏">${isStar ? '★' : '☆'}</button>
+              </div>
+            </td>
+            <td>
+              <div class="bp-td-actions">
+                <button type="button" class="bp-mini-btn" data-bp-locate="${escapeHtml(paper.id)}" title="在主时间轴图谱中定位并打开详情">定位</button>
+                <a class="bp-mini-btn" href="${escapeHtml(safeUrl(paper.url))}" target="_blank" rel="noopener noreferrer" title="新标签打开论文原文">原文 ↗</a>
+              </div>
+            </td>
+          </tr>
+        `;
+      })
+      .join('');
+
+    dom.bpTableWrap.innerHTML = `
+      <table class="bp-list-table">
+        <thead>
+          <tr>
+            <th>获奖年</th>
+            <th>顶会 / 期刊</th>
+            <th>奖项类别</th>
+            <th>论文详情</th>
+            <th>所属领域</th>
+            <th>研读状态</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody>${listRows}</tbody>
+      </table>
+    `;
+  }
+
+  function openBestPaperBoard() {
+    bpState.open = true;
+    dom.bpBackdrop.classList.remove('is-hidden');
+    if (dom.btnBestPaperBoard) dom.btnBestPaperBoard.classList.add('is-active');
+    renderBestPaperBoard();
+  }
+
+  function closeBestPaperBoard() {
+    bpState.open = false;
+    dom.bpBackdrop.classList.add('is-hidden');
+    if (dom.btnBestPaperBoard) dom.btnBestPaperBoard.classList.remove('is-active');
+  }
+
+  // =========================================================================
   // Modal: Add Paper & Import/Export
   // =========================================================================
   function populateModalSelects() {
@@ -2312,6 +2641,7 @@
     dom.yearEnd.innerHTML = yearOpts.join('');
     dom.yearStart.value = String(state.yearStart);
     dom.yearEnd.value = String(state.yearEnd);
+    populateBestPaperSelects();
   }
 
   function openModal(tab = 'add') {
@@ -2778,6 +3108,123 @@
     dom.tabAddPaper.addEventListener('click', () => openModal('add'));
     dom.tabIoData.addEventListener('click', () => openModal('io'));
 
+    // Best Paper Tracker Dashboard interactions
+    if (dom.btnBestPaperBoard) {
+      dom.btnBestPaperBoard.addEventListener('click', () => {
+        if (bpState.open) closeBestPaperBoard();
+        else openBestPaperBoard();
+      });
+    }
+    if (dom.bpClose) dom.bpClose.addEventListener('click', closeBestPaperBoard);
+    if (dom.bpBackdrop) {
+      dom.bpBackdrop.addEventListener('click', (e) => {
+        if (e.target === dom.bpBackdrop) closeBestPaperBoard();
+      });
+    }
+    if (dom.bpCatTabs) {
+      dom.bpCatTabs.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-bp-cat]');
+        if (!btn) return;
+        bpState.cat = btn.dataset.bpCat;
+        bpState.venueRow = null;
+        bpState.yearCol = null;
+        renderBestPaperBoard();
+      });
+    }
+    if (dom.bpSearch) {
+      dom.bpSearch.addEventListener('input', (e) => {
+        bpState.search = e.target.value;
+        renderBestPaperBoard();
+      });
+    }
+    if (dom.bpDomainFilter) {
+      dom.bpDomainFilter.addEventListener('change', (e) => {
+        bpState.domain = e.target.value;
+        renderBestPaperBoard();
+      });
+    }
+    if (dom.bpUnreadOnly) {
+      dom.bpUnreadOnly.addEventListener('click', () => {
+        bpState.unreadOnly = !bpState.unreadOnly;
+        renderBestPaperBoard();
+      });
+    }
+    if (dom.bpClearCell) {
+      dom.bpClearCell.addEventListener('click', () => {
+        bpState.venueRow = null;
+        bpState.yearCol = null;
+        renderBestPaperBoard();
+      });
+    }
+    if (dom.bpMatrixWrap) {
+      dom.bpMatrixWrap.addEventListener('click', (e) => {
+        const cell = e.target.closest('[data-bp-row][data-bp-col]');
+        if (cell) {
+          const r = cell.dataset.bpRow;
+          const y = Number(cell.dataset.bpCol);
+          if (bpState.venueRow === r && bpState.yearCol === y) {
+            bpState.venueRow = null;
+            bpState.yearCol = null;
+          } else {
+            bpState.venueRow = r;
+            bpState.yearCol = y;
+          }
+          renderBestPaperBoard();
+          return;
+        }
+        const rowOnly = e.target.closest('[data-bp-row-only]');
+        if (rowOnly) {
+          const r = rowOnly.dataset.bpRowOnly;
+          bpState.venueRow = bpState.venueRow === r && !bpState.yearCol ? null : r;
+          bpState.yearCol = null;
+          renderBestPaperBoard();
+          return;
+        }
+        const colOnly = e.target.closest('[data-bp-col]');
+        if (colOnly) {
+          const y = Number(colOnly.dataset.bpCol);
+          bpState.venueRow = null;
+          bpState.yearCol = bpState.yearCol === y && !bpState.venueRow ? null : y;
+          renderBestPaperBoard();
+        }
+      });
+    }
+    if (dom.bpTableWrap) {
+      dom.bpTableWrap.addEventListener('click', (e) => {
+        const readBtn = e.target.closest('[data-bp-read]');
+        if (readBtn) {
+          const id = readBtn.dataset.bpRead;
+          if (userState.read[id]) delete userState.read[id];
+          else userState.read[id] = true;
+          saveUserState();
+          renderBestPaperBoard();
+          render();
+          return;
+        }
+        const starBtn = e.target.closest('[data-bp-star]');
+        if (starBtn) {
+          const id = starBtn.dataset.bpStar;
+          if (userState.bookmarks[id]) delete userState.bookmarks[id];
+          else userState.bookmarks[id] = true;
+          saveUserState();
+          renderBestPaperBoard();
+          render();
+          return;
+        }
+        const locBtn = e.target.closest('[data-bp-locate]');
+        if (locBtn) {
+          const id = locBtn.dataset.bpLocate;
+          closeBestPaperBoard();
+          if (state.status !== 'all') {
+            state.status = 'all';
+            dom.statusFilter.value = 'all';
+          }
+          state.activeTrackFilter = null;
+          jumpToPaper(id);
+        }
+      });
+    }
+
     // Parent search inside modal
     dom.fParentsSearch.addEventListener('input', (e) => {
       const q = e.target.value.trim().toLowerCase();
@@ -2968,7 +3415,8 @@
         if (!dom.searchResults.classList.contains('is-hidden')) {
           hideSearchDropdown();
           dom.searchInput.blur();
-        } else if (!dom.modalBackdrop.classList.contains('is-hidden')) closeModal();
+        } else if (bpState.open) closeBestPaperBoard();
+        else if (!dom.modalBackdrop.classList.contains('is-hidden')) closeModal();
         else if (dom.detailDrawer.classList.contains('is-open')) closeDetailDrawer();
         else if (!dom.pathsPopover.classList.contains('is-hidden')) dom.pathsPopover.classList.add('is-hidden');
         else if (!dom.filterPopover.classList.contains('is-hidden')) dom.filterPopover.classList.add('is-hidden');
@@ -3001,6 +3449,10 @@
       if (e.key === '/') {
         e.preventDefault();
         dom.searchInput.focus();
+      } else if ((e.key === 'b' || e.key === 'B') && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        e.preventDefault();
+        if (bpState.open) closeBestPaperBoard();
+        else openBestPaperBoard();
       } else if (e.key === '0') {
         state.zoom = 1.0;
         dom.timelineViewport.scrollLeft = 0;

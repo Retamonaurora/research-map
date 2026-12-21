@@ -4,6 +4,19 @@ All notable changes to **Research Atlas (前沿科研演进图谱)** are documen
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [1.3.1] - 2026-12-21
+
+### Added
+- **Best Paper Tracker Dashboard (`#btn-bestpaper-board`, shortcut `B`)**: Added a wide frosted-glass tracker modal accessible right beside `🏆 获奖` in the top bar:
+  - **5 Dedicated Award Category Tabs**: *All Academic Awards (87)*, *Best / Outstanding / Marr Prize (65)*, *Honorable Mention / Runner-Up / Oral (12)*, *Test of Time (10)*, and *Science Breakthroughs & Honours (9)* — cleanly separating strict Best Papers from NCS/Nobel milestones.
+  - **Conference × Award-Year Matrix Heatmap (`2015–2026`)**: Interactive grid across *NeurIPS, ICLR, ICML, CVPR, ICCV, ECCV, ACL/EMNLP, MLSys/OSDI/SOSP, SIGGRAPH/RSS/CoRL/IEEE*, parsing official conference award years (so e.g. `ResNet` maps to `CVPR 2016` and `CacheBlend` maps to `EuroSys 2025`), highlighting gaps (`·`) and per-cell read completion (`🟢`), and filtering the detail table on click.
+  - **Synced Progress & Cross-Pillar Locate**: Tracks per-category completion %, filters by domain / unread status / search query, syncs `✓ 已读` / `★` toggles directly with local state, and closes to locate any entry on the main timeline + open its detail drawer.
+
+### Fixed
+- **Topbar Search & Shortcut Wrapping**: Added `white-space: nowrap; flex-shrink: 0` on `.kbd-tag`, balanced flex widths and responsive `@media (max-width: 1360px)` rules so `"Ctrl K"` stays single-line, the search placeholder never clips, and topbar clusters stay collision-free at both `1440×900` and `1280×800`.
+- **Ruler Year Label Consistency (`'13`)**: Adjusted early-year weight (`2012–2016: 0.54`) and tight-slot pill typography so all years `2012–2026` render uniformly in crisp 4-digit form without `'13` collision.
+- **Corner Header & Sidebar Sub-Track Truncation**: Increased `--ruler-h` to `38px` for vertical breathing room in `.corner-cell`, widened `--sidebar-w` to `176px`, and refined concise sub-track labels in `data/taxonomy.json` so all 28 `.track-mini-tag` pills across all 3 pillars render with zero ellipsis truncation.
+
 ## [1.3.0] - 2026-12-21
 
 ### Added
