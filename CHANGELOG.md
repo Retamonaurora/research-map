@@ -4,6 +4,16 @@ All notable changes to **Research Atlas (前沿科研演进图谱)** are documen
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [1.4.1] - 2026-12-21
+
+### Added
+- **Cyber Neon (`neon`) & Emerald Forest (`forest`) Themes**: Added two signature frosted-glass themes (*赛博霓虹* with midnight obsidian + cyan/magenta rim glow, and *幽林森罗* with deep moss emerald + firefly amber highlights) alongside *Deep Aurora (`dark`)* and *Daylight (`light`)*.
+- **4-Theme Palette Popover & Matching PNG Export**: Upgraded `#btn-theme-toggle` into a 4-swatch topbar popover (`#theme-popover`) for one-click theme switching, and refactored `THEME_META` / `isDarkTheme()` / `exportTimelinePng()` so domain accents, `<select>` options, and exported `2× Retina PNG` posters match every active theme.
+
+### Changed & Fixed
+- **Corner Cell & Left Sidebar Alignment (`--ruler-h: 44px`, `--sidebar-w: 214px`)**: Expanded ruler height and sidebar width cleanly, compacted `#live-count` copy (`268 篇 · 总库 700`), and positioned `.domain-focus-hint` out of flex flow (`position: absolute`) so all 4 Foundation domain titles render on a single crisp line with balanced vertical centering and `0` orphan breaks.
+- **High-Contrast Daylight Theme (`[data-theme="light"]`)**: Replaced near-white low-contrast chips/borders over white stage glass with cool-slate tinted swimlanes, solid crisp white L1/L2/L3 cards, explicit slate borders (`--chip-border: rgba(15, 23, 42, 0.17)`), deepened typography & gridlines, sharpened light-mode hues in `data/taxonomy.json` (`vision-vlm`, `energy`, `materials`), and raised base lineage curve visibility (`opacity: 0.38`).
+
 ## [1.4.0] - 2026-12-21
 
 ### Added

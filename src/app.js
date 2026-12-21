@@ -167,6 +167,77 @@
 
   let userState = { bookmarks: {}, read: {}, notes: {} };
 
+  const THEME_META = {
+    dark: {
+      id: 'dark',
+      name: '深空极光',
+      sub: 'Deep Aurora Frosted Glass',
+      isDark: true,
+      toast: '已切换至深空极光主题',
+      swatches: ['#070B16', '#38BDF8', '#A78BFA'],
+      exportBg: ['#0E1730', '#070B16', '#05070E'],
+      exportOrbs: ['rgba(56,189,248,0.16)', 'rgba(139,92,246,0.15)'],
+      exportBar: 'rgba(15,23,42,0.82)',
+      exportRuler: 'rgba(15,23,42,0.72)',
+      exportSidebar: 'rgba(13,20,38,0.86)',
+      exportChip: ['rgba(30,41,66,0.92)', 'rgba(22,31,52,0.85)'],
+      exportText: ['#F1F5F9', '#94A3B8', '#CBD5E1'],
+      exportGold: '#FBBF24',
+      exportGoldText: '#060913',
+    },
+    light: {
+      id: 'light',
+      name: '晴昼琉璃',
+      sub: '高对比日间磨砂',
+      isDark: false,
+      toast: '已切换至晴昼琉璃（高对比日间）主题',
+      swatches: ['#DCE4F0', '#FFFFFF', '#1D4ED8'],
+      exportBg: ['#DCE5F2', '#E6ECF5', '#DDE8EF'],
+      exportOrbs: ['rgba(37,99,235,0.14)', 'rgba(124,58,237,0.11)'],
+      exportBar: 'rgba(255,255,255,0.92)',
+      exportRuler: 'rgba(255,255,255,0.92)',
+      exportSidebar: 'rgba(255,255,255,0.94)',
+      exportChip: ['#FFFFFF', 'rgba(255,255,255,0.94)'],
+      exportText: ['#0F172A', '#475569', '#1E293B'],
+      exportGold: '#B45309',
+      exportGoldText: '#FFFFFF',
+    },
+    neon: {
+      id: 'neon',
+      name: '赛博霓虹',
+      sub: 'Cyber Neon Cyan-Pink',
+      isDark: true,
+      toast: '已切换至赛博霓虹主题',
+      swatches: ['#070412', '#00F0FF', '#FF2E93'],
+      exportBg: ['#1B0D3B', '#090617', '#04030B'],
+      exportOrbs: ['rgba(0,240,255,0.18)', 'rgba(255,46,147,0.16)'],
+      exportBar: 'rgba(14,10,32,0.84)',
+      exportRuler: 'rgba(14,10,32,0.80)',
+      exportSidebar: 'rgba(18,12,42,0.88)',
+      exportChip: ['rgba(28,20,60,0.92)', 'rgba(20,14,44,0.86)'],
+      exportText: ['#F8FAFC', '#A5B4D4', '#D8E3F6'],
+      exportGold: '#FDE047',
+      exportGoldText: '#060312',
+    },
+    forest: {
+      id: 'forest',
+      name: '幽林森罗',
+      sub: '墨翠翡翠与琥珀萤火',
+      isDark: true,
+      toast: '已切换至幽林森罗主题',
+      swatches: ['#040D09', '#34D399', '#FBBF24'],
+      exportBg: ['#0B261C', '#06140E', '#030A07'],
+      exportOrbs: ['rgba(16,185,129,0.18)', 'rgba(251,191,36,0.12)'],
+      exportBar: 'rgba(7,22,16,0.84)',
+      exportRuler: 'rgba(8,24,17,0.78)',
+      exportSidebar: 'rgba(10,28,20,0.88)',
+      exportChip: ['rgba(20,50,36,0.92)', 'rgba(15,38,27,0.86)'],
+      exportText: ['#ECFDF5', '#86B8A2', '#CBE7D9'],
+      exportGold: '#FBBF24',
+      exportGoldText: '#040D09',
+    },
+  };
+
   // =========================================================================
   // Application State
   // =========================================================================
@@ -278,8 +349,8 @@
     btnViewList: $('btn-view-list'),
     btnOpenAdd: $('btn-open-add'),
     btnThemeToggle: $('btn-theme-toggle'),
-    iconThemeSun: $('icon-theme-sun'),
-    iconThemeMoon: $('icon-theme-moon'),
+    themePopover: $('theme-popover'),
+    themeOptions: $('theme-options'),
 
     timelineViewport: $('timeline-viewport'),
     timelineStage: $('timeline-stage'),
@@ -375,16 +446,23 @@
     return `${year}.${String(month || 1).padStart(2, '0')}`;
   }
 
+  function isDarkTheme() {
+    const meta = THEME_META[state.theme];
+    return meta ? meta.isDark : true;
+  }
+
   function getDomainColor(domainId) {
     const d = domainById.get(domainId);
-    if (!d) return state.theme === 'dark' ? '#38BDF8' : '#2563EB';
-    return state.theme === 'dark' ? d.colorDark || d.color : d.color;
+    const dark = isDarkTheme();
+    if (!d) return dark ? '#38BDF8' : '#1D4ED8';
+    return dark ? d.colorDark || d.color : d.color;
   }
 
   function getPillarAccent(pillarId) {
     const p = pillarById.get(pillarId);
-    if (!p) return state.theme === 'dark' ? '#60A5FA' : '#2563EB';
-    return state.theme === 'dark' ? p.accentDark || p.accent : p.accent;
+    const dark = isDarkTheme();
+    if (!p) return dark ? '#60A5FA' : '#1D4ED8';
+    return dark ? p.accentDark || p.accent : p.accent;
   }
 
   function estimateTextWidth(text, fontSize) {
@@ -448,7 +526,7 @@
   function loadLocalStorage() {
     try {
       const savedTheme = localStorage.getItem(STORAGE_KEYS.THEME);
-      if (savedTheme === 'dark' || savedTheme === 'light') {
+      if (savedTheme && Object.prototype.hasOwnProperty.call(THEME_META, savedTheme)) {
         state.theme = savedTheme;
       }
       const rawUser = localStorage.getItem(STORAGE_KEYS.USER_STATE);
@@ -484,13 +562,50 @@
     } catch {}
   }
 
+  function renderThemeOptions() {
+    if (!dom.themeOptions) return;
+    dom.themeOptions.innerHTML = Object.values(THEME_META)
+      .map((meta) => {
+        const active = state.theme === meta.id;
+        const swatchesHtml = meta.swatches
+          .map((hex) => `<span class="theme-swatch-dot" style="background:${hex};"></span>`)
+          .join('');
+        return `
+          <button type="button" class="theme-option${active ? ' is-active' : ''}" data-pick-theme="${meta.id}">
+            <span class="theme-swatches">${swatchesHtml}</span>
+            <span class="theme-opt-text">
+              <span class="theme-opt-name">${escapeHtml(meta.name)}</span>
+              <span class="theme-opt-sub">${escapeHtml(meta.sub)}</span>
+            </span>
+            ${active ? '<span class="theme-opt-check" aria-hidden="true">✓</span>' : ''}
+          </button>
+        `;
+      })
+      .join('');
+  }
+
+  function closeTopbarPopovers() {
+    if (dom.pathsPopover) {
+      dom.pathsPopover.classList.add('is-hidden');
+      dom.btnPathsPopover.setAttribute('aria-expanded', 'false');
+    }
+    if (dom.filterPopover) {
+      dom.filterPopover.classList.add('is-hidden');
+      dom.btnFilterPopover.setAttribute('aria-expanded', 'false');
+    }
+    if (dom.themePopover) {
+      dom.themePopover.classList.add('is-hidden');
+      dom.btnThemeToggle.setAttribute('aria-expanded', 'false');
+    }
+  }
+
   function applyTheme(theme) {
-    state.theme = theme;
-    dom.html.setAttribute('data-theme', theme);
-    dom.iconThemeSun.classList.toggle('is-hidden', theme === 'light');
-    dom.iconThemeMoon.classList.toggle('is-hidden', theme === 'dark');
+    const nextTheme = Object.prototype.hasOwnProperty.call(THEME_META, theme) ? theme : 'dark';
+    state.theme = nextTheme;
+    dom.html.setAttribute('data-theme', nextTheme);
+    renderThemeOptions();
     try {
-      localStorage.setItem(STORAGE_KEYS.THEME, theme);
+      localStorage.setItem(STORAGE_KEYS.THEME, nextTheme);
     } catch {}
   }
 
@@ -1151,7 +1266,7 @@
   }
 
   function renderTimelineView(pillarPapers) {
-    const sidebarW = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--sidebar-w'), 10) || 162;
+    const sidebarW = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--sidebar-w'), 10) || 214;
     const viewportW = Math.max(640, dom.timelineViewport.clientWidth || window.innerWidth - 22);
     const bodyH = Math.max(360, dom.timelineBody.clientHeight || window.innerHeight - 104);
 
@@ -1913,9 +2028,9 @@
       return;
     }
     const dpr = 2;
-    const sidebarW = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--sidebar-w'), 10) || 162;
-    const headerH = 46;
-    const rulerH = 30;
+    const sidebarW = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--sidebar-w'), 10) || 214;
+    const headerH = 48;
+    const rulerH = 40;
     const totalW = sidebarW + currentCanvasWidth;
     const totalH = headerH + rulerH + currentBodyHeight;
 
@@ -1925,20 +2040,15 @@
     const ctx = canvas.getContext('2d');
     ctx.scale(dpr, dpr);
 
-    const isDark = state.theme === 'dark';
+    const tm = THEME_META[state.theme] || THEME_META.dark;
+    const isDark = tm.isDark;
     const fontSans = getComputedStyle(document.body).fontFamily || 'sans-serif';
 
     // 1. Background
     const bgGrad = ctx.createLinearGradient(0, 0, totalW, totalH);
-    if (isDark) {
-      bgGrad.addColorStop(0, '#0E1730');
-      bgGrad.addColorStop(0.55, '#070B16');
-      bgGrad.addColorStop(1, '#05070E');
-    } else {
-      bgGrad.addColorStop(0, '#E5EEFA');
-      bgGrad.addColorStop(0.5, '#EEF4FC');
-      bgGrad.addColorStop(1, '#E7F3F7');
-    }
+    bgGrad.addColorStop(0, tm.exportBg[0]);
+    bgGrad.addColorStop(0.55, tm.exportBg[1]);
+    bgGrad.addColorStop(1, tm.exportBg[2]);
     ctx.fillStyle = bgGrad;
     ctx.fillRect(0, 0, totalW, totalH);
 
@@ -1950,8 +2060,8 @@
       ctx.fillStyle = g;
       ctx.fillRect(0, 0, totalW, totalH);
     };
-    drawOrb(totalW * 0.14, totalH * 0.12, totalW * 0.4, isDark ? 'rgba(56,189,248,0.16)' : 'rgba(56,189,248,0.20)');
-    drawOrb(totalW * 0.88, totalH * 0.14, totalW * 0.38, isDark ? 'rgba(139,92,246,0.15)' : 'rgba(139,92,246,0.15)');
+    drawOrb(totalW * 0.14, totalH * 0.12, totalW * 0.4, tm.exportOrbs[0]);
+    drawOrb(totalW * 0.88, totalH * 0.14, totalW * 0.38, tm.exportOrbs[1]);
 
     // 2. Title Bar
     const activePillarObj = pillarById.get(state.activePillar);
@@ -1959,31 +2069,31 @@
     const titleStr = activePath
       ? `前沿科研演进图谱 · ${activePath.title} (${state.yearStart}–${state.yearEnd})`
       : `前沿科研演进图谱 · ${activePillarObj ? activePillarObj.name : ''} (${state.yearStart}–${state.yearEnd})`;
-    ctx.fillStyle = isDark ? 'rgba(15,23,42,0.82)' : 'rgba(255,255,255,0.84)';
+    ctx.fillStyle = tm.exportBar;
     ctx.fillRect(0, 0, totalW, headerH);
-    ctx.fillStyle = isDark ? '#F1F5F9' : '#0F172A';
+    ctx.fillStyle = tm.exportText[0];
     ctx.font = `700 16px ${fontSans}`;
     ctx.textBaseline = 'middle';
     ctx.fillText(titleStr, 18, headerH / 2);
-    ctx.fillStyle = isDark ? '#94A3B8' : '#64748B';
+    ctx.fillStyle = tm.exportText[1];
     ctx.font = `500 11.5px ${fontSans}`;
     ctx.textAlign = 'right';
     ctx.fillText(`Research Atlas · ${allPapers.length} 篇里程碑论文`, totalW - 18, headerH / 2);
     ctx.textAlign = 'left';
 
     // 3. Ruler & Year Lines
-    ctx.fillStyle = isDark ? 'rgba(15,23,42,0.72)' : 'rgba(255,255,255,0.74)';
+    ctx.fillStyle = tm.exportRuler;
     ctx.fillRect(0, headerH, totalW, rulerH);
     const bodyTop = headerH + rulerH;
     for (let y = state.yearStart; y <= state.yearEnd; y++) {
       const x = sidebarW + Math.round(yearStartToX(y, currentCanvasWidth));
-      ctx.strokeStyle = isDark ? 'rgba(148,163,184,0.16)' : 'rgba(100,116,139,0.18)';
+      ctx.strokeStyle = isDark ? 'rgba(148,163,184,0.16)' : 'rgba(51,65,85,0.20)';
       ctx.lineWidth = 1;
       ctx.beginPath();
       ctx.moveTo(x + 0.5, headerH);
       ctx.lineTo(x + 0.5, totalH);
       ctx.stroke();
-      ctx.fillStyle = isDark ? '#CBD5E1' : '#334155';
+      ctx.fillStyle = tm.exportText[2];
       ctx.font = `600 11px monospace`;
       ctx.fillText(String(y), x + 5, headerH + rulerH / 2);
     }
@@ -1996,16 +2106,16 @@
     domains.forEach((d, idx) => {
       const y0 = bodyTop + idx * rowStep;
       const color = getDomainColor(d.id);
-      ctx.fillStyle = isDark ? 'rgba(13,20,38,0.86)' : 'rgba(255,255,255,0.82)';
+      ctx.fillStyle = tm.exportSidebar;
       ctx.fillRect(0, y0, sidebarW, rowStep);
       ctx.fillStyle = color;
       ctx.fillRect(0, y0 + 8, 3.5, rowStep - 16);
-      ctx.strokeStyle = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(148,163,184,0.22)';
+      ctx.strokeStyle = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(15,23,42,0.14)';
       ctx.beginPath();
       ctx.moveTo(0, y0 + rowStep);
       ctx.lineTo(totalW, y0 + rowStep);
       ctx.stroke();
-      ctx.fillStyle = isDark ? '#F1F5F9' : '#0F172A';
+      ctx.fillStyle = tm.exportText[0];
       ctx.font = `700 12.5px ${fontSans}`;
       ctx.fillText(d.name, 12, y0 + rowStep / 2);
     });
@@ -2053,7 +2163,7 @@
       for (let i = 1; i < activePath.steps.length; i++) {
         const r1 = currentNodeRects.get(activePath.steps[i - 1]);
         const r2 = currentNodeRects.get(activePath.steps[i]);
-        if (r1 && r2) drawBezier(r1, r2, isDark ? '#FBBF24' : '#B45309', 2.4, 0.95);
+        if (r1 && r2) drawBezier(r1, r2, tm.exportGold, 2.4, 0.95);
       }
     }
 
@@ -2088,24 +2198,24 @@
       const y = bodyTop + rect.y;
       const rad = p.tier === 3 ? rect.height / 2 : 7;
       roundRect(x, y, rect.width, rect.height, rad);
-      ctx.fillStyle = isDark ? (p.tier === 1 ? 'rgba(30,41,66,0.92)' : 'rgba(22,31,52,0.85)') : 'rgba(255,255,255,0.90)';
+      ctx.fillStyle = p.tier === 1 ? tm.exportChip[0] : tm.exportChip[1];
       ctx.fill();
-      ctx.strokeStyle = isStep ? (isDark ? '#FBBF24' : '#B45309') : accent;
+      ctx.strokeStyle = isStep ? tm.exportGold : accent;
       ctx.lineWidth = isStep ? 1.8 : p.tier === 1 ? 1.4 : 0.9;
       ctx.stroke();
 
-      ctx.fillStyle = isDark ? '#F1F5F9' : '#0F172A';
+      ctx.fillStyle = tm.exportText[0];
       ctx.font = `${p.tier === 1 ? 700 : 500} 10.5px ${fontSans}`;
       ctx.textBaseline = 'middle';
       const txt = `${p.shortLabel}${p.award ? ' ★' : ''}`;
       ctx.fillText(txt, x + 6, y + rect.height / 2, rect.width - 10);
 
       if (isStep) {
-        ctx.fillStyle = isDark ? '#FBBF24' : '#B45309';
+        ctx.fillStyle = tm.exportGold;
         ctx.beginPath();
         ctx.arc(x, y, 8, 0, Math.PI * 2);
         ctx.fill();
-        ctx.fillStyle = isDark ? '#060913' : '#FFFFFF';
+        ctx.fillStyle = tm.exportGoldText;
         ctx.font = '800 9.5px monospace';
         ctx.textAlign = 'center';
         ctx.fillText(String(stepMap.get(pid)), x, y + 0.5);
@@ -2711,7 +2821,10 @@
     updateToolbarUI();
     const pillarPapers = getActivePillarPapers();
     const totalActivePillar = allPapers.filter((p) => p.pillar === state.activePillar).length;
-    dom.liveCount.textContent = `${pillarPapers.length} / ${totalActivePillar} 篇 (总库 ${allPapers.length})`;
+    dom.liveCount.textContent =
+      pillarPapers.length === totalActivePillar
+        ? `${totalActivePillar} 篇 · 总库 ${allPapers.length}`
+        : `筛选 ${pillarPapers.length} / ${totalActivePillar} 篇`;
 
     if (state.view === 'timeline') {
       renderTimelineView(pillarPapers);
@@ -2750,10 +2863,12 @@
     // Curated Reading Paths popover
     dom.btnPathsPopover.addEventListener('click', (e) => {
       e.stopPropagation();
-      dom.filterPopover.classList.add('is-hidden');
       const willShow = dom.pathsPopover.classList.contains('is-hidden');
-      dom.pathsPopover.classList.toggle('is-hidden', !willShow);
-      dom.btnPathsPopover.setAttribute('aria-expanded', String(willShow));
+      closeTopbarPopovers();
+      if (willShow) {
+        dom.pathsPopover.classList.remove('is-hidden');
+        dom.btnPathsPopover.setAttribute('aria-expanded', 'true');
+      }
     });
     dom.pathsList.addEventListener('click', (e) => {
       const opt = e.target.closest('[data-pick-path]');
@@ -2765,12 +2880,6 @@
     dom.btnClearPath.addEventListener('click', () => {
       dom.pathsPopover.classList.add('is-hidden');
       exitReadingPath();
-    });
-    document.addEventListener('click', (e) => {
-      if (!dom.pathsPopover.classList.contains('is-hidden') && !e.target.closest('.popover-anchor')) {
-        dom.pathsPopover.classList.add('is-hidden');
-        dom.btnPathsPopover.setAttribute('aria-expanded', 'false');
-      }
     });
 
     // Search + Cross-Pillar Command-K Instant Jump Palette
@@ -2909,13 +3018,15 @@
     dom.btnFilterPopover.addEventListener('click', (e) => {
       e.stopPropagation();
       const willShow = dom.filterPopover.classList.contains('is-hidden');
-      dom.filterPopover.classList.toggle('is-hidden', !willShow);
-      dom.btnFilterPopover.setAttribute('aria-expanded', String(willShow));
+      closeTopbarPopovers();
+      if (willShow) {
+        dom.filterPopover.classList.remove('is-hidden');
+        dom.btnFilterPopover.setAttribute('aria-expanded', 'true');
+      }
     });
     document.addEventListener('click', (e) => {
-      if (!dom.filterPopover.classList.contains('is-hidden') && !e.target.closest('.popover-anchor')) {
-        dom.filterPopover.classList.add('is-hidden');
-        dom.btnFilterPopover.setAttribute('aria-expanded', 'false');
+      if (!e.target.closest('.popover-anchor')) {
+        closeTopbarPopovers();
       }
     });
 
@@ -2993,12 +3104,29 @@
       });
     });
 
-    // Theme toggle
-    dom.btnThemeToggle.addEventListener('click', () => {
-      applyTheme(state.theme === 'dark' ? 'light' : 'dark');
-      render();
-      showToast(state.theme === 'dark' ? '已切换至深空极光毛玻璃' : '已切换至浅色液态毛玻璃');
+    // Theme palette popover
+    dom.btnThemeToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willShow = dom.themePopover.classList.contains('is-hidden');
+      closeTopbarPopovers();
+      if (willShow) {
+        renderThemeOptions();
+        dom.themePopover.classList.remove('is-hidden');
+        dom.btnThemeToggle.setAttribute('aria-expanded', 'true');
+      }
     });
+    if (dom.themeOptions) {
+      dom.themeOptions.addEventListener('click', (e) => {
+        const opt = e.target.closest('[data-pick-theme]');
+        if (!opt) return;
+        const themeId = opt.dataset.pickTheme;
+        applyTheme(themeId);
+        render();
+        closeTopbarPopovers();
+        const meta = THEME_META[themeId];
+        if (meta) showToast(meta.toast);
+      });
+    }
 
     // Exit solo domain focus & reset year-range focus chip
     dom.btnExitFocus.addEventListener('click', () => {
@@ -3435,8 +3563,9 @@
         } else if (bpState.open) closeBestPaperBoard();
         else if (!dom.modalBackdrop.classList.contains('is-hidden')) closeModal();
         else if (dom.detailDrawer.classList.contains('is-open')) closeDetailDrawer();
-        else if (!dom.pathsPopover.classList.contains('is-hidden')) dom.pathsPopover.classList.add('is-hidden');
-        else if (!dom.filterPopover.classList.contains('is-hidden')) dom.filterPopover.classList.add('is-hidden');
+        else if (!dom.pathsPopover.classList.contains('is-hidden') || !dom.filterPopover.classList.contains('is-hidden') || !dom.themePopover.classList.contains('is-hidden')) {
+          closeTopbarPopovers();
+        }
         else if (state.activePathId) exitReadingPath();
         else if (state.crossBridgeCohort) {
           state.crossBridgeCohort = null;

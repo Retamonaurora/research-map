@@ -66,7 +66,7 @@
           "id": "vision-vlm",
           "name": "视觉、VLM 与 VL-JEPA",
           "nameEn": "Vision, VLMs & VL-JEPA",
-          "color": "#D97706",
+          "color": "#C2410C",
           "colorDark": "#FBBF24",
           "tracks": [
             { "id": "cv-core", "name": "视觉骨干 · SSL · I/LeJEPA", "nameEn": "Backbones, SSL & I-JEPA / LeJEPA" },
@@ -153,7 +153,7 @@
           "id": "energy",
           "name": "可控核聚变与新能源",
           "nameEn": "Nuclear Fusion & Clean Energy",
-          "color": "#CA8A04",
+          "color": "#A16207",
           "colorDark": "#FACC15",
           "tracks": [
             { "id": "en-fusion", "name": "惯性与磁约束核聚变突破", "nameEn": "ICF & MCF Fusion Breakthroughs" },
@@ -164,7 +164,7 @@
           "id": "materials",
           "name": "前沿新材料与凝聚态",
           "nameEn": "Advanced Materials & Condensed Matter",
-          "color": "#65A30D",
+          "color": "#4D7C0F",
           "colorDark": "#A3E635",
           "tracks": [
             { "id": "mat-super", "name": "魔角二维材料与非常规超导", "nameEn": "Moiré 2D & Unconventional Superconductors" },

@@ -29,7 +29,7 @@
 ![Research Atlas — Dark Aurora Glass](./docs/screenshots/atlas-dark.png)
 
 <details>
-<summary><strong>点击查看更多界面：Best Paper 追踪看板、专题阅读主线 &amp; 浅色液态毛玻璃主题</strong></summary>
+<summary><strong>点击查看更多界面：Best Paper 追踪看板、高对比日间 &amp; 赛博霓虹 / 幽林森罗多主题</strong></summary>
 
 #### 🏅 顶会 Best Paper 追踪看板（`2015–2026` 覆盖矩阵 + 已读进度追踪 + 一键定位图谱）
 ![Research Atlas — Best Paper Tracker](./docs/screenshots/atlas-bestpaper.png)
@@ -37,8 +37,14 @@
 #### 专题阅读主线（`1 → N` 序号徽标 + 金色演进箭头 + 底部步进器）
 ![Research Atlas — Reading Path](./docs/screenshots/atlas-reading-path.png)
 
-#### 浅色液态毛玻璃（一键切换）
-![Research Atlas — Light Liquid Glass](./docs/screenshots/atlas-light.png)
+#### 晴昼琉璃（高对比日间磨砂主题）
+![Research Atlas — High-Contrast Daylight](./docs/screenshots/atlas-light.png)
+
+#### 赛博霓虹（Cyber Neon 主题）
+![Research Atlas — Cyber Neon](./docs/screenshots/atlas-neon.png)
+
+#### 幽林森罗（Emerald Forest 主题 + 4 主题调色盘）
+![Research Atlas — Emerald Forest](./docs/screenshots/atlas-forest.png)
 
 </details>
 
@@ -60,7 +66,8 @@
   - 一键复制 **BibTeX** 引用与 **Markdown 笔记卡片**；
   - 零依赖离线导出 **2× Retina 高清 PNG** 图谱海报；
   - 本地离线研读笔记、已读/星标持久化与 JSON 备份导入导出。
-- **零外部依赖 · 离线可用 PWA**：编译为单文件 `index.html`（~987 KB），支持浏览器“安装到桌面”、断网离线访问，也可双击本地直接打开。
+- **四套高对比毛玻璃主题（调色盘一键切换）**：内置 **深空极光 (`dark`)**、**晴昼琉璃 (`light`, 高对比日间磨砂)**、**赛博霓虹 (`neon`, 暗夜激光青粉)** 与 **幽林森罗 (`forest`, 墨翠翡翠与琥珀萤火)**，顶栏点击调色盘弹窗一键直选，并完整联动 `2× Retina PNG` 导出。
+- **零外部依赖 · 离线可用 PWA**：编译为单文件 `index.html`（~1.0 MB），支持浏览器“安装到桌面”、断网离线访问，也可双击本地直接打开。
 
 ---
 
