@@ -43,7 +43,7 @@
     "links": [
       { "label": "arXiv 原文", "url": "https://arxiv.org/abs/2502.09992", "type": "paper" }
     ],
-    "parents": ["llama3-2024"]
+    "parents": ["llama3-2024", "sedd-2024"]
   },
   {
     "id": "block-diffusion-2025",

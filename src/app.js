@@ -31,6 +31,22 @@
   // Curated Flagship Reading Paths (every ID verified in merged dataset)
   const READING_PATHS = [
     {
+      id: 'ncs-ai-hall',
+      pillar: 'foundation',
+      hot: true,
+      title: '大模型与 AI 殿堂级 NCS（Nature·Science·Cell）主线',
+      desc: 'AlphaGo → AlphaZero → Pluribus → AlphaFold 2/3 → AlphaTensor → CICERO → 语义熵 → DeepSeek-R1 → Centaur → AlphaGenome',
+      steps: ['alphago-2016', 'alphazero-2017', 'pluribus-2019', 'alphafold2-2021', 'alphatensor-2022', 'cicero-2022', 'alphafold3-2024', 'semantic-entropy-2024', 'deepseek-r1-2025', 'centaur-2025', 'alphagenome-2026'],
+    },
+    {
+      id: 'ccfa-best-papers',
+      pillar: 'foundation',
+      hot: true,
+      title: '近十年 CCF-A 最佳论文与 T-PAMI 经典主线',
+      desc: 'ResNet → 深度学习泛化反思 → FCN (TPAMI) → Mask R-CNN → Neural ODE → 彩票假设 → GPT-3 → Swin → 3DGS → SEDD → VAR → VGGT → GatedAttn → Nemotron',
+      steps: ['resnet-2015', 'rethinking-generalization-2017', 'fcn-tpami-2017', 'mask-rcnn-2017', 'neural-odes-2018', 'lottery-ticket-2019', 'gpt3-2020', 'swin-transformer-2021', '3dgs-2023', 'sedd-2024', 'var-2024', 'vggt-2025', 'gated-attention-2025', 'nemotron-cascade-2026'],
+    },
+    {
       id: 'jepa-world',
       pillar: 'visual-embodied',
       hot: true,

@@ -428,6 +428,7 @@
     "domain": "3d-spatial",
     "track": "3d-recon",
     "tier": 2,
+    "award": "ICLR 2023 杰出论文奖 (Outstanding Paper)",
     "authors": "Ben Poole, Ajay Jain, Jonathan T. Barron, Ben Mildenhall",
     "org": "Google Research / UC Berkeley",
     "venue": "ICLR 2023",

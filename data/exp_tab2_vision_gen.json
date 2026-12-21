@@ -126,6 +126,11 @@
         "label": "arXiv 原文",
         "url": "https://arxiv.org/abs/1506.01497",
         "type": "paper"
+      },
+      {
+        "label": "IEEE T-PAMI (2017)",
+        "url": "https://doi.org/10.1109/TPAMI.2016.2577031",
+        "type": "venue"
       }
     ],
     "parents": [

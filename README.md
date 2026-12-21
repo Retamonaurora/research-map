@@ -9,8 +9,8 @@
     <a href="https://github.com/Retamonaurora/research-map/actions/workflows/deploy.yml">
       <img src="https://img.shields.io/github/actions/workflow/status/Retamonaurora/research-map/deploy.yml?branch=main&style=for-the-badge&label=CI%2FCD" alt="CI/CD Status" />
     </a>
-    <img src="https://img.shields.io/badge/Papers-531_Verified-0F766E?style=for-the-badge" alt="531 Papers" />
-    <img src="https://img.shields.io/badge/Lineage-927_Edges-6D28D9?style=for-the-badge" alt="927 Lineage Edges" />
+    <img src="https://img.shields.io/badge/Papers-587_Verified-0F766E?style=for-the-badge" alt="587 Papers" />
+    <img src="https://img.shields.io/badge/Lineage-1010_Edges-6D28D9?style=for-the-badge" alt="1010 Lineage Edges" />
     <a href="./LICENSE">
       <img src="https://img.shields.io/badge/License-MIT-334155?style=for-the-badge" alt="MIT License" />
     </a>
@@ -43,20 +43,20 @@
 
 ## 核心特性
 
-- **531 篇经联网核验的里程碑论文（2012–2026.12）**：含 **136 篇 2026 全年前沿工作**、**927 条 DAG 技术血缘连线**（其中 161 条跨领域桥接），覆盖 Best Paper、Test-of-Time 时间检验奖、ICLR/NeurIPS/CoRL/SOSP 2026 各赛道前沿与诺贝尔奖级成果。
+- **587 篇经联网核验的里程碑论文（2012–2026.12）**：含 **136 篇 2026 全年前沿工作**、**1010 条 DAG 技术血缘连线**（其中 **189 条**跨领域桥接）与 **96 篇官方奖项论文**，系统补齐近十年 CCF-A 类顶会 Best Paper（ICLR / ICML / NeurIPS / CVPR / ICCV Marr Prize / ECCV / ACL / EMNLP / MLSys）、Test-of-Time 时间检验奖、大模型/AI 殿堂级 **Nature · Science · Cell (NCS)** 成果与 **IEEE T-PAMI / JMLR / IEEE T-RO** 里程碑期刊论文。
 - **三大板块 · 14 核心领域 · 28 子方向**：
-  - **基础模型与系统（179 篇）**：LLM、扩散模型与 RLM（dLLM LLaDA 1/2/2.1 / Block Diffusion / Mercury / Ouro LoopLM / Gated DeltaNet / RLM） · 对齐、自验证推理与 RL（DeepSeekMath-V2 / Aletheia / 神经流形几何 / Nemotron-Cascade） · 智能体、记忆 RL 与 A2A（MCP / A2A / Mem0 / Memory-R1 / CAMG-RL） · AI Infra、FP4 与高效系统（FlashAttention-4 / BitDecoding-FP4 / DFlash / TensorDex）
-  - **视觉、3D 与具身（188 篇）**：视觉、VLM 与 VL-JEPA（I-JEPA / LeJEPA / SigLIP 2 / InternVL3 / Qwen3-VL / VL-JEPA） · 生成、视频与 JEPA 世界模型（V-JEPA 1/2/2.1 / LeVJEPA / DINO-WM / Genie 4 / Cosmos 3） · 3D 视觉、前馈重建与 SLAM（COLMAP / ORB-SLAM / 3DGS / CUT3R / π³ / VGGT / StreamVGGT / SAM 3D / VIGS-SLAM / VGGT-GS SLAM） · 具身智能、VLA 与 RUA 代理（π0~π0.7 / GR00T 2 / OpenRUA / SpecRUA / Unified-RUA / RoboJEPA）
-  - **前沿科学（164 篇）**：AI for Science（4D 极简虚拟细胞 / BoltzGen / AlphaGenome / RFdiffusion3） · 生命科学与生物医药（SynTnpB / Prime Assembly / 体内 CAR-T） · 量子计算与量子信息（$^{229}\text{Th}$ 光学核光钟 / 双轨擦除纠缠门 / Willow） · 可控核聚变与新能源（广义劳森聚变判据 / LM26 磁靶压缩 / 分子锁锂钙钛矿 / 固态界面抑空洞） · 前沿新材料与凝聚态（MatterGen / MatterSim / 自主闭环钙钛矿 / 转角 $\text{MoTe}_2$ 相图） · 脑机接口与神经工程（内心独白解码 / 经颅超声闭环 BCI）
+  - **基础模型与系统（206 篇）**：LLM、扩散模型与 RLM（GPT-3 / SEDD / Gated Attention / LLaDA 1/2/2.1 / Block Diffusion / Mercury / Ouro LoopLM / Gated DeltaNet / RLM） · 对齐、自验证推理与 RL（DPO / Pluribus / Semantic Entropy / DeepSeek-R1 Nature / DeepSeekMath-V2 / Aletheia / Centaur / Artificial Hivemind / Nemotron-Cascade） · 智能体、记忆 RL 与 A2A（CICERO Science / MCP / A2A / Mem0 / Memory-R1 / CAMG-RL） · AI Infra、系统编译与高效引擎（Ray / TVM / Lottery Ticket / AlphaChip / Alpa / Orca / FlashInfer / FlashAttention-4 / BitDecoding-FP4 / DFlash / TensorDex）
+  - **视觉、3D 与具身（211 篇）**：视觉、T-PAMI 与 VLM/VL-JEPA（FCN / DeepLab / SENet / HRNet / ArcFace / Taskonomy / RETFound / Prov-GigaPath / I-JEPA / LeJEPA / SigLIP 2 / InternVL3 / Qwen3-VL / VL-JEPA） · 生成、视频与 JEPA 世界模型（Neural ODE / EDM / Genie ICML Best Paper / VAR / Generative Image Dynamics / V-JEPA 1/2/2.1 / LeVJEPA / DINO-WM / Genie 4 / Cosmos 3） · 3D 视觉、前馈重建与 SLAM（COLMAP / ORB-SLAM / VINS-Mono / RAFT / DreamFusion / 3DGS / BrickGPT ICCV Marr Prize / CUT3R / π³ / VGGT / StreamVGGT / SAM 3D / VIGS-SLAM） · 具身智能、VLA 与 RUA 代理（UniAD / Swift Nature / 1000-Layer RL / π0~π0.7 / GR00T 2 / OpenRUA / SpecRUA / Unified-RUA / RoboJEPA）
+  - **前沿科学（170 篇）**：AI for Science（AlphaFold 2/3 / Halicin & De Novo Antibiotics Cell / AlphaTensor / AlphaDev / Geneformer / CHIEF / 4D 极简虚拟细胞 / BoltzGen / AlphaGenome / RFdiffusion3） · 生命科学与生物医药（SynTnpB / Prime Assembly / 体内 CAR-T） · 量子计算与量子信息（$^{229}\text{Th}$ 光学核光钟 / 双轨擦除纠缠门 / Willow） · 可控核聚变与新能源（广义劳森聚变判据 / LM26 磁靶压缩 / 分子锁锂钙钛矿 / 固态界面抑空洞） · 前沿新材料与凝聚态（MatterGen / MatterSim / 自主闭环钙钛矿 / 转角 $\text{MoTe}_2$ 相图） · 脑机接口与神经工程（内心独白解码 / 经颅超声闭环 BCI）
 - **一屏 `100vh` 零卡顿毛玻璃画布**：Canvas 精确测宽排布实现 0 截断 / 0 重叠；`requestAnimationFrame` + GPU `translate3d` 悬停渲染（平均 `0.01ms`），无巨型模糊层与重排卡顿。
 - **渐进式非线性时间标尺 & 年份快聚**：近年高密度区自动拉伸，**点击标尺上的任意年份**（如 `2026`）可全宽展开聚焦并展示季度/月度刻度。
-- **14 条精选学习主线（Reading Paths）**：置顶涵盖 **JEPA 世界模型**、**VLM → VLA → RUA**、**dLLM 扩散与 RLM**、**Agent 记忆与 A2A**、**前馈 3D 与流式 GS-SLAM**、**量子核光钟与聚变能源** 等全部热点路线，自带 `1→N` 编号、金色顺序连线、阅读进度条与键盘 `← / →` 步进学习，并支持跨板块血缘一键跳转。
+- **16 条精选学习主线（Reading Paths）**：置顶涵盖 **大模型与 AI 殿堂级 NCS 主线**、**近十年 CCF-A 最佳论文与 T-PAMI 经典主线**、**JEPA 世界模型**、**VLM → VLA → RUA**、**dLLM 扩散与 RLM**、**Agent 记忆与 A2A**、**前馈 3D 与流式 GS-SLAM**、**量子核光钟与聚变能源** 等全部热点路线，自带 `1→N` 编号、金色顺序连线、阅读进度条与键盘 `← / →` 步进学习，并支持跨板块血缘一键跳转。
 - **效率工具全家桶**：
   - 全局 `Ctrl+K` / `/` 跨板块瞬时搜索，支持上下键直接跳转；详情抽屉内点击机构/顶会即可一键过滤；
   - 一键复制 **BibTeX** 引用与 **Markdown 笔记卡片**；
   - 零依赖离线导出 **2× Retina 高清 PNG** 图谱海报；
   - 本地离线研读笔记、已读/星标持久化与 JSON 备份导入导出。
-- **零外部依赖 · 离线可用 PWA**：编译为单文件 `index.html`（~706 KB），支持浏览器“安装到桌面”、断网离线访问，也可双击本地直接打开。
+- **零外部依赖 · 离线可用 PWA**：编译为单文件 `index.html`（~837 KB），支持浏览器“安装到桌面”、断网离线访问，也可双击本地直接打开。
 
 ---
 
@@ -66,7 +66,7 @@
 
 ```mermaid
 flowchart LR
-    A["data/*.json<br/>531 篇论文 + taxonomy"] --> B["python3 build.py --strict --dist dist"]
+    A["data/*.json<br/>587 篇论文 + taxonomy"] --> B["python3 build.py --strict --dist dist"]
     C["src/<br/>template.html · styles.css · app.js"] --> B
     D["add_arxiv.py<br/>arXiv API / Zotero 导入"] -.-> A
     B --> E["verify_data.py<br/>Schema & DAG 校验"]
@@ -145,7 +145,7 @@ research-map/
 │   └── logos/                    # 品牌 Logo SVG / PNG / Windows ICO
 ├── data/
 │   ├── taxonomy.json             # 3 板块 / 14 领域 / 28 子方向分类树
-│   └── *.json                    # 按板块与年份拆分的 11 份论文数据（共 531 篇）
+│   └── *.json                    # 按板块与主题拆分的 12 份论文数据（共 587 篇）
 ├── docs/screenshots/             # README 高清界面截图
 ├── src/
 │   ├── template.html             # 单文件页面骨架与 PWA 注册

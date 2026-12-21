@@ -4,6 +4,23 @@ All notable changes to **Research Atlas (前沿科研演进图谱)** are documen
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [1.3.0] - 2026-12-21
+
+### Added
+- **56 Verified CCF-A Best Papers, AI/LLM NCS Landmarks & Top-Journal Classics** (`data/exp_awards_ncs_journals.json`), expanding the atlas to **587 verified papers** (`foundation=206`, `visual-embodied=211`, `science=170`), **1010 DAG lineage edges** (**189 cross-domain**), and **96 awarded entries**:
+  - **2016–2025/2026 CCF-A Best & Outstanding Papers**:
+    - *ICLR*: `Rethinking Generalization` (ICLR 2017 Best Paper), `The Lottery Ticket Hypothesis` (ICLR 2019 Best Paper), `Analytic-DPM` (ICLR 2022 Outstanding Paper), `Deep Safety Alignment` & `AlphaEdit` (ICLR 2025 Outstanding Papers).
+    - *ICML*: `Influence Functions` (ICML 2017 Best Paper), `Obfuscated Gradients` (ICML 2018 Best Paper), `Challenging Disentangled Representations` (ICML 2019 Best Paper), `LLM Watermarking` (ICML 2023 Outstanding Paper), `SEDD Discrete Diffusion` (ICML 2024 Best Paper).
+    - *NeurIPS*: `Neural ODEs` (NeurIPS 2018 Best Paper), `EDM` (NeurIPS 2022 Outstanding Paper), `Are Emergent Abilities a Mirage?` (NeurIPS 2023 Outstanding Paper), `Scaling Data-Constrained LLMs` (NeurIPS 2023 Outstanding Runner-Up), `VAR` (NeurIPS 2024 Best Paper), `Gated Attention`, `1000-Layer Self-Supervised RL` & `Artificial Hivemind` (NeurIPS 2025 Best Papers).
+    - *CVPR / ICCV / ECCV / ACL / EMNLP / MLSys*: `Taskonomy` (CVPR 2018), `RAFT` (ECCV 2020), `CheckList` (ACL 2020), `VisProg` & `UniAD` (CVPR 2023), `Label Words are Anchors` (EMNLP 2023), `Generative Image Dynamics` (CVPR 2024), `BrickGPT` (ICCV 2025 Marr Prize), `FlashInfer` (MLSys 2025), and `Infini-gram mini` (EMNLP 2025).
+  - **AI / Foundation Model *Nature · Science · Cell* (NCS) Hallmarks**: `Pluribus` (*Science* 2019), `Halicin` (*Cell* 2020), `AlphaChip` (*Nature* 2021), `AlphaTensor` (*Nature* 2022), `CICERO` (*Science* 2022), `Geneformer`, `AlphaDev`, `Swift` & `RETFound` (*Nature* 2023), `Semantic Entropy`, `Prov-GigaPath`, `CHIEF` & `Larger LLMs Become Less Reliable` (*Nature* 2024), `Centaur` (*Nature* 2025), and `Generative De Novo Antibiotics` (*Cell* 2025).
+  - **Classic AI Systems (OSDI) & Milestone Journals (IEEE T-PAMI / JMLR / IEEE T-RO)**: `Ray`, `TVM`, `Alpa`, `Orca` (OSDI classics), `FCN`, `DeepLab`, `Multimodal Machine Learning Survey`, `SENet`, `HRNet`, `ArcFace`, `Transformer-Based Visual Segmentation Survey` (*IEEE T-PAMI*), `VINS-Mono` (*IEEE T-RO*), and `GFlowNet Foundations` (*JMLR*).
+- **2 New Top-Pinned Curated Reading Paths** (now **16 total**): *大模型与 AI 殿堂级 NCS（Nature·Science·Cell）主线* (`11 steps`) and *近十年 CCF-A 最佳论文与 T-PAMI 经典主线* (`14 steps`).
+
+### Changed
+- Added official award badges / tier upgrades to existing landmark entries: `gpt3-2020` (NeurIPS 2020 Best Paper), `dpo-2023` (NeurIPS 2023 Best Paper Runner-Up), `genie-2024` (upgraded to `L2` + ICML 2024 Best Paper), `dreamfusion-2023` (ICLR 2023 Outstanding Paper), and `deepseek-r1-2025` (*Nature* 2025 peer-reviewed publication).
+- Enriched journal and lineage metadata on `faster-rcnn-2015` (IEEE T-PAMI 2017 link), `vllm-2023` (linked `orca-2022` parent), and `llada-2025` (linked `sedd-2024` parent).
+
 ## [1.2.0] - 2026-12-19
 
 ### Added

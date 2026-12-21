@@ -441,7 +441,7 @@
       { "label": "arXiv 原文", "url": "https://arxiv.org/abs/2309.06180", "type": "paper" },
       { "label": "GitHub 仓库", "url": "https://github.com/vllm-project/vllm", "type": "code" }
     ],
-    "parents": ["flashattention-2022", "llama-2023"]
+    "parents": ["flashattention-2022", "llama-2023", "orca-2022"]
   },
   {
     "id": "streamingllm-2023",
